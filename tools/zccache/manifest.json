@@ -1,108 +1,108 @@
 {
   "schema": 1,
   "name": "zccache",
-  "version": "1.15.22",
+  "version": "1.15.23",
   "repository": "forge-ci/zccache",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/forge-ci/zccache/releases/download/1.15.22/zccache-v1.15.22-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "11bf3c33a55c9032f6e153faa21c06d35f137e9ccbe13a91c3a7daa24f56f65d",
-      "size": 12869016,
+      "url": "https://github.com/forge-ci/zccache/releases/download/1.15.23/zccache-v1.15.23-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "1a6280511f30471d3a7b0c900f5964694013cce81f277cd636df5cf86ebccfea",
+      "size": 12876038,
       "format": "tar.gz",
-      "releaseTag": "1.15.22",
+      "releaseTag": "1.15.23",
       "binaries": {
         "zccache": {
-          "path": "zccache-v1.15.22-x86_64-unknown-linux-musl/zccache",
-          "sha256": "bbc6193aeb8a99319bf3e15ac5f9a07874145e4ef3df590ad7502dc6cbf6a944"
+          "path": "zccache-v1.15.23-x86_64-unknown-linux-musl/zccache",
+          "sha256": "f0b39343f71d285fcdcf581c8c7c9fa4b7e1ed87b1fc0de5b23e081ddd654e9c"
         },
         "zccache-fp": {
-          "path": "zccache-v1.15.22-x86_64-unknown-linux-musl/zccache-fp",
-          "sha256": "0708f0f8dc3963c2882eb26648426736308abf6565ae8cbfcc4243470aca06b4"
+          "path": "zccache-v1.15.23-x86_64-unknown-linux-musl/zccache-fp",
+          "sha256": "bea76f74a776b5a59b36adaec4b93e296e30c6d04545559121b782954c55f29a"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/forge-ci/zccache/releases/download/1.15.22/zccache-v1.15.22-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "e4cd3f7123e890f04ef157be375c6c0a90203a675e373cc68a87e14b03f671a4",
-      "size": 12478930,
+      "url": "https://github.com/forge-ci/zccache/releases/download/1.15.23/zccache-v1.15.23-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "1208e8dbf8f8f746e70762cc9897c829d6ef3196a1720b2c5b941f2b6898426e",
+      "size": 12464967,
       "format": "tar.gz",
-      "releaseTag": "1.15.22",
+      "releaseTag": "1.15.23",
       "binaries": {
         "zccache": {
-          "path": "zccache-v1.15.22-aarch64-unknown-linux-musl/zccache",
-          "sha256": "7ea609ad38686633c344926fafb0d91bf77405638cd4eba681eeec539478bb6b"
+          "path": "zccache-v1.15.23-aarch64-unknown-linux-musl/zccache",
+          "sha256": "67e8a7184e35b7ac3486ba352144c7480458ec1708db0c0c20bb1f35f8a3bb30"
         },
         "zccache-fp": {
-          "path": "zccache-v1.15.22-aarch64-unknown-linux-musl/zccache-fp",
-          "sha256": "e5f24620c8320f6e38c097dd9b55be93340b416ff13b745ca9ec6e62519cf082"
+          "path": "zccache-v1.15.23-aarch64-unknown-linux-musl/zccache-fp",
+          "sha256": "c5a94e28196832e93e501a897391222cc089fcd18daf8e2d5f21587bbadd096a"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/forge-ci/zccache/releases/download/1.15.22/zccache-v1.15.22-x86_64-apple-darwin.tar.gz",
-      "sha256": "00e45190572324ba738587f30d0e0ed5412abdae8798c8d2c724536851a9081e",
-      "size": 12335651,
+      "url": "https://github.com/forge-ci/zccache/releases/download/1.15.23/zccache-v1.15.23-x86_64-apple-darwin.tar.gz",
+      "sha256": "713ee20fe8792f86d83cca7e08d79ab14a7382638c51520822cd4e328a4b0824",
+      "size": 12360883,
       "format": "tar.gz",
-      "releaseTag": "1.15.22",
+      "releaseTag": "1.15.23",
       "binaries": {
         "zccache": {
-          "path": "zccache-v1.15.22-x86_64-apple-darwin/zccache",
-          "sha256": "2bbc4a9b05f9f004c85d36164cd14bdb4f1707ab85185d11a78dab263e2dea8e"
+          "path": "zccache-v1.15.23-x86_64-apple-darwin/zccache",
+          "sha256": "6e363b30446b400b06851f1638259771045dc179e93ff145edeff73cd77945bd"
         },
         "zccache-fp": {
-          "path": "zccache-v1.15.22-x86_64-apple-darwin/zccache-fp",
-          "sha256": "59ebd252c0b6b6d17b5785863443231fd7c69f0da04a7732e8add3ce04a5db4b"
+          "path": "zccache-v1.15.23-x86_64-apple-darwin/zccache-fp",
+          "sha256": "e95ab454e132f1b5a326781f3170c16d9256ec1f9a6b72627a0e6ee2b0a8f833"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/forge-ci/zccache/releases/download/1.15.22/zccache-v1.15.22-aarch64-apple-darwin.tar.gz",
-      "sha256": "80679b1bb9e246ef309617b999fffd54934975374abce0b99def325ef61114ca",
-      "size": 11812677,
+      "url": "https://github.com/forge-ci/zccache/releases/download/1.15.23/zccache-v1.15.23-aarch64-apple-darwin.tar.gz",
+      "sha256": "a8e6ac4bb860e871d7f5a86f4fcb57019eca5ad554c51ab95dd7435bbae57cf2",
+      "size": 11813916,
       "format": "tar.gz",
-      "releaseTag": "1.15.22",
+      "releaseTag": "1.15.23",
       "binaries": {
         "zccache": {
-          "path": "zccache-v1.15.22-aarch64-apple-darwin/zccache",
-          "sha256": "75736435d33f4317134a42a0b475c75e4e41b5d6eeb7a3a86105fa77f01ef30f"
+          "path": "zccache-v1.15.23-aarch64-apple-darwin/zccache",
+          "sha256": "d758966906e583f9abde6b2092fdbfaa35fd762d3243688bc939bc8031a80f87"
         },
         "zccache-fp": {
-          "path": "zccache-v1.15.22-aarch64-apple-darwin/zccache-fp",
-          "sha256": "e771ef62b8836ac60944ec7ecd0e7071e92820dadbb7332d00c3a9ceb69bf378"
+          "path": "zccache-v1.15.23-aarch64-apple-darwin/zccache-fp",
+          "sha256": "83a05b75aac57405ae48b18cc11d28e324835ae1d0ca52857169981b35655e9e"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/forge-ci/zccache/releases/download/1.15.22/zccache-v1.15.22-x86_64-pc-windows-msvc.zip",
-      "sha256": "0ff5ce6d8f219c222b64243ff072e919ea8a8a569241930b6f3deac4be00361b",
-      "size": 10950689,
+      "url": "https://github.com/forge-ci/zccache/releases/download/1.15.23/zccache-v1.15.23-x86_64-pc-windows-msvc.zip",
+      "sha256": "d06272f33b06217ec72acb98523bd559742d7ffa5f1c67332f13d346c5754c65",
+      "size": 10953529,
       "format": "zip",
-      "releaseTag": "1.15.22",
+      "releaseTag": "1.15.23",
       "binaries": {
         "zccache.exe": {
-          "path": "zccache-v1.15.22-x86_64-pc-windows-msvc/zccache.exe",
-          "sha256": "3d45721139c2705987626101be31452cb18f0bf1f54784ad4fb7a34bcc784a30"
+          "path": "zccache-v1.15.23-x86_64-pc-windows-msvc/zccache.exe",
+          "sha256": "54d52a66b2e707ad65794edd9bdb8d81084bfc96973f726f9f971dbb42fbff5a"
         },
         "zccache-fp.exe": {
-          "path": "zccache-v1.15.22-x86_64-pc-windows-msvc/zccache-fp.exe",
-          "sha256": "8417bd9024c2af06d4d156f3768662c2f4fd66ecc3640b1d4b90027b9eba1680"
+          "path": "zccache-v1.15.23-x86_64-pc-windows-msvc/zccache-fp.exe",
+          "sha256": "9e561b74f5e7700d1c52b4dbf8972cab16755de277724d649defa9fada318675"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/forge-ci/zccache/releases/download/1.15.22/zccache-v1.15.22-aarch64-pc-windows-msvc.zip",
-      "sha256": "b3e408c7446750d815f26966b00288256c2265368712d5f90dbedc69eabceb30",
-      "size": 10225768,
+      "url": "https://github.com/forge-ci/zccache/releases/download/1.15.23/zccache-v1.15.23-aarch64-pc-windows-msvc.zip",
+      "sha256": "4a0a91ca6b8e3d2d26f7d842eeb68a8b751f28666106bfa8b931743a7e1a6980",
+      "size": 10235821,
       "format": "zip",
-      "releaseTag": "1.15.22",
+      "releaseTag": "1.15.23",
       "binaries": {
         "zccache.exe": {
-          "path": "zccache-v1.15.22-aarch64-pc-windows-msvc/zccache.exe",
-          "sha256": "5378bc0d3073bd6ee9a8d179c0448585e9cc821fc77bf6a03b3270770dcb621d"
+          "path": "zccache-v1.15.23-aarch64-pc-windows-msvc/zccache.exe",
+          "sha256": "a5bee224428c73d06f6b20e863bfc58af435ba1fe2860fa47caf2c8f1bdff5f3"
         },
         "zccache-fp.exe": {
-          "path": "zccache-v1.15.22-aarch64-pc-windows-msvc/zccache-fp.exe",
-          "sha256": "7531fc3a02b52e6e40eb74b4bfef1fff6b164628a29608b0205758f71e9e5cd4"
+          "path": "zccache-v1.15.23-aarch64-pc-windows-msvc/zccache-fp.exe",
+          "sha256": "b3e05b5f264a6a9b53112d0f2b3f481512340c5b23db3468ffd43dd9996e39df"
         }
       }
     }
