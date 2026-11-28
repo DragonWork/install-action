@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "aprender-simulate",
+  "version": "0.75.4",
+  "repository": "paiml/aprender",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/paiml/aprender/releases/download/v0.75.4/aprender-simulate-v0.75.4-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "5464a5fe892a1951583b3da41a6abfa51f22eb0b75f26e99603161b14e9ef878",
+      "size": 1743219,
+      "format": "tar.gz",
+      "releaseTag": "v0.75.4",
+      "binaries": {
+        "aprender-simulate": {
+          "path": "aprender-simulate-v0.75.4-x86_64-unknown-linux-gnu/aprender-simulate",
+          "sha256": "4fda9ba0cc65b43eea5bb2d7d5ef8d2e64bf49ec3874c170b16972ab0cea64f6"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/paiml/aprender/releases/download/v0.75.4/aprender-simulate-v0.75.4-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "0c202a06cff7b81004d924b28f797de2f8a1c5083f446fbd7feb994a8166cddc",
+      "size": 1653534,
+      "format": "tar.gz",
+      "releaseTag": "v0.75.4",
+      "binaries": {
+        "aprender-simulate": {
+          "path": "aprender-simulate-v0.75.4-aarch64-unknown-linux-gnu/aprender-simulate",
+          "sha256": "14e457829f0ea642fd683b6143f2f01094422930b22f01f9ebcc983ddef6bbbd"
+        }
+      }
+    }
+  }
+}
