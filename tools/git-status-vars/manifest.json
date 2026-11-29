@@ -1,58 +1,84 @@
 {
   "schema": 1,
   "name": "git-status-vars",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "repository": "danielparks/git-status-vars",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/danielparks/git-status-vars/releases/download/v1.3.0/git-status-vars-x86_64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v1.3.0",
-      "sha256": "a8887b389f5255a48dcb8d96f63c50977cfa6fbe02d4f897ecedf909f5f0c865",
-      "size": 1054117,
+      "url": "https://github.com/danielparks/git-status-vars/releases/download/v1.3.1/git-status-vars-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "a545b90d04a940855d7c0317b7aec5f1fa5abf6e7964b1dd1d505ece4399533a",
+      "size": 1005263,
       "format": "tar.gz",
+      "releaseTag": "v1.3.1",
       "binaries": {
         "git-status-vars": {
           "path": "git-status-vars",
-          "sha256": "af75cb9cd592e13debee81f07d9da809558277e9312c88f78410afba30b564b7"
+          "sha256": "e40b29a763ec48337b25a3a7bcd8873b66d11fc7e036ab650a40144ccb471c53"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/danielparks/git-status-vars/releases/download/v1.3.0/git-status-vars-aarch64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v1.3.0",
-      "sha256": "592b512af0fc913d60e8298313b3dd63b5f6cebfad625520acfd936febe1ea24",
-      "size": 1044048,
+      "url": "https://github.com/danielparks/git-status-vars/releases/download/v1.3.1/git-status-vars-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "385e46ab2c01a498c6292f7a528ec3ecdd8bb85164cc3d47ec02aba6c9107218",
+      "size": 983998,
       "format": "tar.gz",
+      "releaseTag": "v1.3.1",
       "binaries": {
         "git-status-vars": {
           "path": "git-status-vars",
-          "sha256": "320f468934c493781728e362dfdcdfb564d35d8ce148b99a9fab4973c1ad603b"
+          "sha256": "60f28fde9240f8edf16f563a44ae8b665db3a6c1e38561e1b1dd8626ae2c085e"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/danielparks/git-status-vars/releases/download/v1.3.0/git-status-vars-x86_64-apple-darwin.tar.gz",
-      "releaseTag": "v1.3.0",
-      "sha256": "963d45fdcb18c574d6162e150861145e69f06f04bf1159a1ff034de916525155",
-      "size": 881109,
+      "url": "https://github.com/danielparks/git-status-vars/releases/download/v1.3.1/git-status-vars-x86_64-apple-darwin.tar.gz",
+      "sha256": "18d0c1df3a09da7e09b2344e73686fd23d77247aa8f9a13c9743c2f24b6a8568",
+      "size": 840420,
       "format": "tar.gz",
+      "releaseTag": "v1.3.1",
       "binaries": {
         "git-status-vars": {
           "path": "git-status-vars",
-          "sha256": "51a35668db4a4137a02d7eacf2bca1b936a50b4882d7d44e87581f946d82ba08"
+          "sha256": "9530e0eb93cba24727241052afbbde63b1a34eaf86b6de6d7f35363d64a78f1c"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/danielparks/git-status-vars/releases/download/v1.3.0/git-status-vars-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v1.3.0",
-      "sha256": "e7cbbd761cbbb2bb6bcc17ae99abd285fdc79a3a4807e90b59566d53a7384b69",
-      "size": 839901,
+      "url": "https://github.com/danielparks/git-status-vars/releases/download/v1.3.1/git-status-vars-aarch64-apple-darwin.tar.gz",
+      "sha256": "6c3aa6f054771fa1a6826900ff274b278f752df863b41eb43bcb8248daad540c",
+      "size": 791603,
       "format": "tar.gz",
+      "releaseTag": "v1.3.1",
       "binaries": {
         "git-status-vars": {
           "path": "git-status-vars",
-          "sha256": "80f0e185eaa8ceae2d734f836d2f8e77bd7d3da43b9c13755f3b594a6cc27659"
+          "sha256": "81fbd9f7775836850ee5f71367042d40ad08d22e2b44ba68c5397cc7fd995f47"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/danielparks/git-status-vars/releases/download/v1.3.1/git-status-vars-x86_64-pc-windows-msvc.zip",
+      "sha256": "395c844a0e78f735657c771e0f4e893f03d95c783eac6ccb1a289adf58ad08e7",
+      "size": 1037523,
+      "format": "zip",
+      "releaseTag": "v1.3.1",
+      "binaries": {
+        "git-status-vars.exe": {
+          "path": "git-status-vars.exe",
+          "sha256": "e580eac5dccce779ea021022bb5c77c8f884af206acfad7010950128a7e8c383"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/danielparks/git-status-vars/releases/download/v1.3.1/git-status-vars-aarch64-pc-windows-msvc.zip",
+      "sha256": "2d4513acf67c46400f9369acf30edd8d0ade96b30ad0edc63164db83fdca9d97",
+      "size": 962302,
+      "format": "zip",
+      "releaseTag": "v1.3.1",
+      "binaries": {
+        "git-status-vars.exe": {
+          "path": "git-status-vars.exe",
+          "sha256": "bae6cd26b1db22a3050662eeb223ca51338c371340fa76fa66bc4ff93e128684"
         }
       }
     }
