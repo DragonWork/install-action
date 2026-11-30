@@ -1,32 +1,84 @@
 {
   "schema": 1,
   "name": "kdash",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "repository": "kdash-rs/kdash",
   "artifacts": {
-    "darwin-arm64": {
-      "url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-macos-arm64.tar.gz",
-      "releaseTag": "v2.1.1",
-      "sha256": "9090a94d6fdd31c1142238330aa9a175fa5e3020706d5ed503ba32e9e8a15abf",
-      "size": 5692576,
+    "linux-x64": {
+      "url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-linux.tar.gz",
+      "sha256": "bb30231367c8909aa4165f0bdec007a01a78a7e284fa3793ed9a4f85526b029c",
+      "size": 6729717,
       "format": "tar.gz",
+      "releaseTag": "v2.1.2",
       "binaries": {
         "kdash": {
           "path": "kdash",
-          "sha256": "4f7ea284809e3d9e69c204615632be0d066ec91d61bf1e05ae336205bbeb1d62"
+          "sha256": "c5027193f18835992acbec5335f6751acaed63f64754da1ec4992d7ee91bb989"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-aarch64-gnu.tar.gz",
+      "sha256": "2731342a5c346e41db43a604ba1983b126fe1191a5b6ed01a785055a1066da9a",
+      "size": 6245775,
+      "format": "tar.gz",
+      "releaseTag": "v2.1.2",
+      "binaries": {
+        "kdash": {
+          "path": "kdash",
+          "sha256": "e76e15a034234cde68407febfc25a2419b0dfb29e6a4b0f7b1037dd6ec83301d"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-macos.tar.gz",
+      "sha256": "c9eec8df6a25f4a1b28de9a06b42e1f617d313e0521c6cac2e87727ac131154d",
+      "size": 6375844,
+      "format": "tar.gz",
+      "releaseTag": "v2.1.2",
+      "binaries": {
+        "kdash": {
+          "path": "kdash",
+          "sha256": "99356bab9df7694a7cbb1c4dcb2b9d29533b8d0fc0a3547e6e8d9bd318b4e357"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-macos-arm64.tar.gz",
+      "sha256": "6b0aa17820d45bbe2d35d02236166e60189c3da007015df27eeaff8392334506",
+      "size": 5918926,
+      "format": "tar.gz",
+      "releaseTag": "v2.1.2",
+      "binaries": {
+        "kdash": {
+          "path": "kdash",
+          "sha256": "30942647fa2e440285b4cae51418b2311a8c0ffe4ffed2c10898c3dcdd4dc3ce"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-windows.tar.gz",
+      "sha256": "8a847a8f581697129bee102acbb55582a8f8bcf14a4fd4d52e962f41df0aaab3",
+      "size": 6731460,
+      "format": "tar.gz",
+      "releaseTag": "v2.1.2",
+      "binaries": {
+        "kdash.exe": {
+          "path": "kdash.exe",
+          "sha256": "245a51f0fbfb2de61c8d51150b2fe2269f8b26ec14283d32ce9d277d38dc6438"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-windows-aarch64.tar.gz",
-      "releaseTag": "v2.1.1",
-      "sha256": "17187aef22ef5c3a23a82490b726d66ed3a802e008bfeb7762fb98d64e9a60bd",
-      "size": 5987715,
+      "url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-windows-aarch64.tar.gz",
+      "sha256": "8d91ffc07e11476598bbadabe2cee18bfb6fb8b9744977b724a4afe718a4797d",
+      "size": 6209296,
       "format": "tar.gz",
+      "releaseTag": "v2.1.2",
       "binaries": {
         "kdash.exe": {
           "path": "kdash.exe",
-          "sha256": "3516107b1be0fbe04884f5947e558bd8056516302ddcf411c13a5eadbc30bacf"
+          "sha256": "1c2de997f7a02617d8ac46a8291906e63303b836b4b7199f241f00b57574f5bb"
         }
       }
     }
