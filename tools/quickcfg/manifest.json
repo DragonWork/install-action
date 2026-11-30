@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "quickcfg",
+  "version": "0.7.0",
+  "repository": "udoprog/quickcfg",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/udoprog/quickcfg/releases/download/0.7.0/quickcfg-0.7.0-x86_64-linux.tar.gz",
+      "sha256": "f80eb242011b874a2a4249d814ba38b5234ae58c1a79040dc629e61da6f29963",
+      "size": 5573206,
+      "format": "tar.gz",
+      "releaseTag": "0.7.0",
+      "binaries": {
+        "qc": {
+          "path": "qc",
+          "sha256": "baf92bcb498818dbf80c2ceba185cccd94e70c06ceb8dfe37c24c001d9f46c5e"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/udoprog/quickcfg/releases/download/0.7.0/quickcfg-0.7.0-aarch64-macos.tar.gz",
+      "sha256": "472f2cc673f785b6a2865060bc2a52f0b62d47db0b21f07e64a77f61187d2a4d",
+      "size": 5039118,
+      "format": "tar.gz",
+      "releaseTag": "0.7.0",
+      "binaries": {
+        "qc": {
+          "path": "qc",
+          "sha256": "58d87265b17ded6019e98260e59432591f526ed26871cf67da726d2d9d60fea1"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/udoprog/quickcfg/releases/download/0.7.0/quickcfg-0.7.0-x86_64-windows.zip",
+      "sha256": "ca50505bdfb9b849782d0ca9fbcbee333b6633b8ffda070a41b319464ae4db47",
+      "size": 4859342,
+      "format": "zip",
+      "releaseTag": "0.7.0",
+      "binaries": {
+        "qc.exe": {
+          "path": "qc.exe",
+          "sha256": "e30c7530d5cde2b34af3755e5e591d795ca11381215ae499e3177d157b90d186"
+        }
+      }
+    }
+  }
+}
