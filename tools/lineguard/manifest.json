@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "lineguard",
-  "version": "0.2.1",
+  "version": "0.2.3",
   "repository": "hydai/lineguard",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/hydai/lineguard/releases/download/v0.2.1/lineguard-x86_64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v0.2.1",
-      "sha256": "215d0f54ef097edffccd4b6b554b62222e36652919db915d0ebd8a33addfabf1",
-      "size": 1331035,
+      "url": "https://github.com/hydai/lineguard/releases/download/v0.2.3/lineguard-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "e45afcf0804e51941a5b4e569a6d79c13985c9c52bdd8d41da789a73a2e2278a",
+      "size": 1335988,
       "format": "tar.gz",
+      "releaseTag": "v0.2.3",
       "binaries": {
         "lineguard": {
           "path": "lineguard",
-          "sha256": "d95e63a846b034657feb4ed85946edc194423b4d74f47daaec444e99ded803e0"
+          "sha256": "ce0b6fefbf2c0d4c742f040fd66ac5c4e7486b7ec11577129dde218868315ac8"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/hydai/lineguard/releases/download/v0.2.1/lineguard-aarch64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v0.2.1",
-      "sha256": "7e367b1e290ff1ce9c8ba1dcc41e835b121b31645e0610e7bbb1425b316cd35e",
-      "size": 1236910,
+      "url": "https://github.com/hydai/lineguard/releases/download/v0.2.3/lineguard-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "989523a47b8960c040d1f6a4a22d4e1b1ccf46a6cc93695a3860f36d29403b50",
+      "size": 1242996,
       "format": "tar.gz",
+      "releaseTag": "v0.2.3",
       "binaries": {
         "lineguard": {
           "path": "lineguard",
-          "sha256": "0434b752192f29bdaf00daad62f91d6770f368c575d6f19971b79e7137077594"
+          "sha256": "393db4a031f59978233a55c3c03b97fa8bf092e1c453a19dca1b36eea979f822"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/hydai/lineguard/releases/download/v0.2.1/lineguard-x86_64-apple-darwin.tar.gz",
-      "releaseTag": "v0.2.1",
-      "sha256": "e47b140bb9acae5294755a34be1bb3ad1c15bb11579021784c2fe990e22341bf",
-      "size": 1121964,
+      "url": "https://github.com/hydai/lineguard/releases/download/v0.2.3/lineguard-x86_64-apple-darwin.tar.gz",
+      "sha256": "939529ec0402e5598851421dac68493ffcc02ea2c2a17d6a2eaa9092e92bb14f",
+      "size": 1131173,
       "format": "tar.gz",
+      "releaseTag": "v0.2.3",
       "binaries": {
         "lineguard": {
           "path": "lineguard",
-          "sha256": "8ba491bd5dece8e696b1092a190979f31f85397fde1d2fb3ff18823b8ea27394"
+          "sha256": "3a62a6f7ce14e1ca42155fb9b6eed84ebf0e7381878456915afedf36154b7def"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/hydai/lineguard/releases/download/v0.2.1/lineguard-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v0.2.1",
-      "sha256": "ad13d0b1d8350ca5e02fe22ec2a17f3efa7e6b9cf830aacf0d225354e6cbe2b7",
-      "size": 1025367,
+      "url": "https://github.com/hydai/lineguard/releases/download/v0.2.3/lineguard-aarch64-apple-darwin.tar.gz",
+      "sha256": "f957aa580085f0e3f25c9f00c8a650c791708b42f0fe8840a750673fe639b256",
+      "size": 1033600,
       "format": "tar.gz",
+      "releaseTag": "v0.2.3",
       "binaries": {
         "lineguard": {
           "path": "lineguard",
-          "sha256": "5d57c4b9a4e25e74024998ed6b362f19c72864237da82af8d388baef2930f45b"
+          "sha256": "de9ef7df02417e63d61360f81838f41b3fd5c6104b5441c302f1d594c921d6dc"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/hydai/lineguard/releases/download/v0.2.1/lineguard-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v0.2.1",
-      "sha256": "0ff795d672d7ac630453b970442648c1fdcbca9398f33c20d39ccdc255d053e2",
-      "size": 1177620,
+      "url": "https://github.com/hydai/lineguard/releases/download/v0.2.3/lineguard-x86_64-pc-windows-msvc.zip",
+      "sha256": "eab7e9e29ffabda4cb1567302b6a8e4884228950bc71485d202a3d73d5e0e6a6",
+      "size": 1193519,
       "format": "zip",
+      "releaseTag": "v0.2.3",
       "binaries": {
         "lineguard.exe": {
           "path": "lineguard.exe",
-          "sha256": "7e9d6940316945eb800411ebd38a5e7e508922cf1dfda9b715ed45cf5d0cfb21"
+          "sha256": "60d927c1165ae0e7cf8a2b0d9d52075d5c379c9e2028c80215245f54ce718208"
         }
       }
     }
