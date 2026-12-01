@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "reddb-io-types",
+  "version": "1.43.19",
+  "repository": "reddb-io/reddb",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/reddb-io/reddb/releases/download/v1.43.19/red-linux-x86_64",
+      "sha256": "fdc7fc21bfb63db9be5b6324e4e83fdf1644b8b6eae408ef6ea568021d7fc0eb",
+      "size": 46900720,
+      "format": "binary",
+      "releaseTag": "v1.43.19",
+      "binaries": {
+        "measure_value_layout": {
+          "path": "red-linux-x86_64",
+          "sha256": "fdc7fc21bfb63db9be5b6324e4e83fdf1644b8b6eae408ef6ea568021d7fc0eb"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/reddb-io/reddb/releases/download/v1.43.19/red-linux-aarch64",
+      "sha256": "30607c6a1ce0a2a5dcd71d6ebcf78dd591ab9721aedcd0e68518341cd3aab210",
+      "size": 49555736,
+      "format": "binary",
+      "releaseTag": "v1.43.19",
+      "binaries": {
+        "measure_value_layout": {
+          "path": "red-linux-aarch64",
+          "sha256": "30607c6a1ce0a2a5dcd71d6ebcf78dd591ab9721aedcd0e68518341cd3aab210"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/reddb-io/reddb/releases/download/v1.43.19/red-windows-x86_64.exe",
+      "sha256": "cf27da4c2044c92924dd1d8f0d1c6aaa2f03852a3783561d8b46c4a78ab702a9",
+      "size": 38339584,
+      "format": "binary",
+      "releaseTag": "v1.43.19",
+      "binaries": {
+        "measure_value_layout.exe": {
+          "path": "red-windows-x86_64.exe",
+          "sha256": "cf27da4c2044c92924dd1d8f0d1c6aaa2f03852a3783561d8b46c4a78ab702a9"
+        }
+      }
+    }
+  }
+}
