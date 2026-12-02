@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "galah",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "repository": "wwood/galah",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/wwood/galah/releases/download/v0.7.0/galah-x86_64-unknown-linux-musl.tar.xz",
-      "sha256": "393ea101be24f5442eb214a8bd2ff626c34198ef2d2888bd9830f35bc0f6572b",
-      "size": 1560504,
+      "url": "https://github.com/wwood/galah/releases/download/v0.8.0/galah-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "8f8cba46ea15794d38fd8c2bdf1eb5e5a497a511345c49238160362e3fc1bb66",
+      "size": 1571536,
       "format": "tar.xz",
-      "releaseTag": "v0.7.0",
+      "releaseTag": "v0.8.0",
       "binaries": {
         "galah": {
           "path": "galah-x86_64-unknown-linux-musl/galah",
-          "sha256": "33863f656f724ac22ad8d0f3b5dea93dd4a894a039a8d6bff95bd38b3c3c8ab6"
+          "sha256": "d1c708648e4f1bacd927293560b000744c0b47fa77f11c7b17feab7183081ca1"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/wwood/galah/releases/download/v0.7.0/galah-aarch64-unknown-linux-gnu.tar.xz",
-      "sha256": "3e5a5bf7c62a37d1040694e26d04244e4c9bad7c7f71e70cc54d20e45cfdf79d",
-      "size": 1316436,
+      "url": "https://github.com/wwood/galah/releases/download/v0.8.0/galah-aarch64-unknown-linux-gnu.tar.xz",
+      "sha256": "9cfb205bba4506f918cebcc697b7aad2552d81d9659178228b759f5549e23358",
+      "size": 1332416,
       "format": "tar.xz",
-      "releaseTag": "v0.7.0",
+      "releaseTag": "v0.8.0",
       "binaries": {
         "galah": {
           "path": "galah-aarch64-unknown-linux-gnu/galah",
-          "sha256": "a3360d32ef9363b518390dfc4b7ac6b7dd3ba15e73ed50433c7d207bf30fddb3"
+          "sha256": "5157b46df73a961f66c35d3fb3001904e41bc8ef411a1d57576a0c9920158c3a"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/wwood/galah/releases/download/v0.7.0/galah-x86_64-apple-darwin.tar.xz",
-      "sha256": "11c10fd16168bea964250a5fd5335cf3f47c83cd8321844223e5ae8ed0d2e18c",
-      "size": 1369612,
+      "url": "https://github.com/wwood/galah/releases/download/v0.8.0/galah-x86_64-apple-darwin.tar.xz",
+      "sha256": "db9d1fc719c6c2a060a2ef97f7f924b8ea9a0e359bf294bea261f64f7b2364c5",
+      "size": 1380708,
       "format": "tar.xz",
-      "releaseTag": "v0.7.0",
+      "releaseTag": "v0.8.0",
       "binaries": {
         "galah": {
           "path": "galah-x86_64-apple-darwin/galah",
-          "sha256": "74822427b1fbb95e7f8c803e365eae6a86a12a1b5cee439f3f0ad60c6b7c2018"
+          "sha256": "634704a3b658672a5337019fdb1fea6a2ca805eba63d553c0dac42318b096614"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/wwood/galah/releases/download/v0.7.0/galah-aarch64-apple-darwin.tar.xz",
-      "sha256": "35d6cdf08cb8281311bd3cfd41d25688ca2ea780c6bf49bfa07b3d5f1e75b374",
-      "size": 1196760,
+      "url": "https://github.com/wwood/galah/releases/download/v0.8.0/galah-aarch64-apple-darwin.tar.xz",
+      "sha256": "bba1eb33a0c014905a55c976f61d1150354fdb78e8e36a7f92f6cdacedb070fb",
+      "size": 1208260,
       "format": "tar.xz",
-      "releaseTag": "v0.7.0",
+      "releaseTag": "v0.8.0",
       "binaries": {
         "galah": {
           "path": "galah-aarch64-apple-darwin/galah",
-          "sha256": "f3511a3360b3c6b93c4b132bad6a856b0e3aa73d4fd205c3ef5f23a6000b2de7"
+          "sha256": "2159f528d9202c04e0e4837f131c4fed32418dd7ca682d07e42e54bbe93637d2"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/wwood/galah/releases/download/v0.7.0/galah-x86_64-pc-windows-msvc.zip",
-      "sha256": "cc343f84bad08c9e38ced7b7af1ba23d67e3fd0f2857ab7e3f48b16bb250d5f6",
-      "size": 1822540,
+      "url": "https://github.com/wwood/galah/releases/download/v0.8.0/galah-x86_64-pc-windows-msvc.zip",
+      "sha256": "949f3a5d2e76d438574075854fd86052cdda0ba68b0eac545c5e11c764d0cac4",
+      "size": 1851862,
       "format": "zip",
-      "releaseTag": "v0.7.0",
+      "releaseTag": "v0.8.0",
       "binaries": {
         "galah.exe": {
           "path": "galah.exe",
-          "sha256": "39e45150b288ff34c70ed786c69b9927d8458eaf07d8440ed6b91110b02b5c31"
+          "sha256": "7b997b78a7c1a24c93308de84100e011a46180323e8b2ccf89e91242c9332247"
         }
       }
     }
