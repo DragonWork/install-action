@@ -1,64 +1,64 @@
 {
   "schema": 1,
   "name": "dragonfly-client",
-  "version": "1.5.14",
+  "version": "1.5.15",
   "repository": "dragonflyoss/client",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/dragonflyoss/client/releases/download/v1.5.14/dragonfly-client-v1.5.14-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "d514da77d57dd77e02ac903a0072e921aa19350bbef273f5be36ae41b235653a",
-      "size": 34760185,
+      "url": "https://github.com/dragonflyoss/client/releases/download/v1.5.15/dragonfly-client-v1.5.15-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "801221b141dfdfd57f0e4ef8eb90c0cba8d50ed0c606cd3ae9cda19ebb375be4",
+      "size": 34828999,
       "format": "tar.gz",
-      "releaseTag": "v1.5.14",
+      "releaseTag": "v1.5.15",
       "binaries": {
         "dfcache": {
-          "path": "dragonfly-client-v1.5.14-x86_64-unknown-linux-musl/dfcache",
-          "sha256": "faff4c7805760fa22857f639d7c455292a71cb71aaa10af4b495894bb28c1b9e"
+          "path": "dragonfly-client-v1.5.15-x86_64-unknown-linux-musl/dfcache",
+          "sha256": "80bbecdf6fd98dfbaa38c8665a108327d0bcf8851fcf574fe1b6a19d56f8e30a"
         },
         "dfctl": {
-          "path": "dragonfly-client-v1.5.14-x86_64-unknown-linux-musl/dfctl",
-          "sha256": "54c8f06ea42dbadb913ed6cf5b3f5c22fbc4b4e7217f9eb0911bcb96838c9983"
+          "path": "dragonfly-client-v1.5.15-x86_64-unknown-linux-musl/dfctl",
+          "sha256": "c71e0d98c4d762c306ccbcbfb8d40bed75bfd0f74b926423b98658710b18bae4"
         },
         "dfdaemon": {
-          "path": "dragonfly-client-v1.5.14-x86_64-unknown-linux-musl/dfdaemon",
-          "sha256": "11a3feeaca6de282fd1bd7c00b77d16e14c5cb66d11f28f4c53a53e97586e962"
+          "path": "dragonfly-client-v1.5.15-x86_64-unknown-linux-musl/dfdaemon",
+          "sha256": "8ba25a91f077f921c3be84243256178692b000c482b775cb41741d235d6f810a"
         },
         "dfget": {
-          "path": "dragonfly-client-v1.5.14-x86_64-unknown-linux-musl/dfget",
-          "sha256": "d1ef833befeb85a2a788fa7b475c58220687d6fbe9532143ab04373d39f19eca"
+          "path": "dragonfly-client-v1.5.15-x86_64-unknown-linux-musl/dfget",
+          "sha256": "3e1b6db3fe742552887647c57394ee86214dd4fa1c678b24278dacfcd73cb34f"
         },
         "dfstore": {
-          "path": "dragonfly-client-v1.5.14-x86_64-unknown-linux-musl/dfstore",
-          "sha256": "258eabb053a7bf1b75fec27e2e0754734a49434a4bfa227673591887154d0269"
+          "path": "dragonfly-client-v1.5.15-x86_64-unknown-linux-musl/dfstore",
+          "sha256": "4458fca19f0f7d37395462c9eb625ba8ec9133c415d37804aee3fe45b013f3b5"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/dragonflyoss/client/releases/download/v1.5.14/dragonfly-client-v1.5.14-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "361eee34f7a203c3b3ed435e93839cc8c383f07721110c8ad54e03f0a22fb49c",
-      "size": 31198010,
+      "url": "https://github.com/dragonflyoss/client/releases/download/v1.5.15/dragonfly-client-v1.5.15-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "600b8b4c00088b2caff50c657912ef7798169e85d92268e6c454d9e3b7335ab8",
+      "size": 31289834,
       "format": "tar.gz",
-      "releaseTag": "v1.5.14",
+      "releaseTag": "v1.5.15",
       "binaries": {
         "dfcache": {
-          "path": "dragonfly-client-v1.5.14-aarch64-unknown-linux-musl/dfcache",
-          "sha256": "d50dfa944b13dbcbaa3a9f9cc2bc91b2965bfcd5425ae76d475c7973fa51ea6c"
+          "path": "dragonfly-client-v1.5.15-aarch64-unknown-linux-musl/dfcache",
+          "sha256": "86751a702c8281315bea1a4733d1b9a621f17d24ba2ca43f59cf937a217c0a15"
         },
         "dfctl": {
-          "path": "dragonfly-client-v1.5.14-aarch64-unknown-linux-musl/dfctl",
-          "sha256": "248da1686acd5b59a2af11f82ca4f8840d7c37a51703a0269e077b4408aff308"
+          "path": "dragonfly-client-v1.5.15-aarch64-unknown-linux-musl/dfctl",
+          "sha256": "9d4068ac5374b3c8db0b56eac9d16e4bdf7face176f78f17bf2c2e2715417b60"
         },
         "dfdaemon": {
-          "path": "dragonfly-client-v1.5.14-aarch64-unknown-linux-musl/dfdaemon",
-          "sha256": "0d431b990e509224b06968caf244a29ef0252d4c86a4cd62a1bec7c30b3a88ec"
+          "path": "dragonfly-client-v1.5.15-aarch64-unknown-linux-musl/dfdaemon",
+          "sha256": "b3dff68368016e58474601ac1502f077847f55a8f2e5e13707a28f5d8ca188ac"
         },
         "dfget": {
-          "path": "dragonfly-client-v1.5.14-aarch64-unknown-linux-musl/dfget",
-          "sha256": "6994fcc2dc56679e918c181ffc71a209cc96261b3ec5636cf22f3dcfb868bca2"
+          "path": "dragonfly-client-v1.5.15-aarch64-unknown-linux-musl/dfget",
+          "sha256": "87ea7729b2077131bb6dee4c753209d7b3ac18e525dac63d96ff00bbcc7c0d03"
         },
         "dfstore": {
-          "path": "dragonfly-client-v1.5.14-aarch64-unknown-linux-musl/dfstore",
-          "sha256": "300d7c1acbf5a65397335c6a6f4f65b0413b92cda276f2eb4c1c84933b9d109d"
+          "path": "dragonfly-client-v1.5.15-aarch64-unknown-linux-musl/dfstore",
+          "sha256": "e5fce4c2e38e3226f34f492df2cece9800073f97268260bfdc42a96ab6d7beb7"
         }
       }
     }
