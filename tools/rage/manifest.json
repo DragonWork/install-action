@@ -1,27 +1,95 @@
 {
   "schema": 1,
   "name": "rage",
-  "version": "0.12.1",
+  "version": "0.13.0",
   "repository": "str4d/rage",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/str4d/rage/releases/download/v0.12.1/rage-v0.12.1-x86_64-linux.tar.gz",
-      "releaseTag": "v0.12.1",
-      "sha256": "c5d7ab41fbf1213590e89721fd2b8eb122e84518c155ce35866f1c5759a3a29f",
-      "size": 5188611,
+      "url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage_0.13.0-1_amd64.deb",
+      "sha256": "996f1468bb90c846bff3fda2a407d65907faecca859586b5a6d8a6ae80316566",
+      "size": 2086584,
+      "format": "deb",
+      "releaseTag": "v0.13.0",
+      "binaries": {
+        "rage": {
+          "path": "./usr/bin/rage",
+          "sha256": "795e61bfb5c4ee10959c14bfb1d8facd168fdb19df1782e3cd33d2f896f8b820"
+        },
+        "rage-keygen": {
+          "path": "./usr/bin/rage-keygen",
+          "sha256": "60779223ec57ce4271920ce02d5f8c96d7644a015120d72c0987533156f8372c"
+        },
+        "rage-mount": {
+          "path": "./usr/bin/rage-mount",
+          "sha256": "56d27c51f186dde33d4957d6bd10250f3a63413c37741139b42b2a78749a0d65"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage_0.13.0-1_arm64.deb",
+      "sha256": "5328a8906a2014b246d655ae1c87b24327730fb825a492fe6e7ed43ee0e2c7ba",
+      "size": 1366784,
+      "format": "deb",
+      "releaseTag": "v0.13.0",
+      "binaries": {
+        "rage": {
+          "path": "./usr/bin/rage",
+          "sha256": "0e456131c136fbc8c09402c5f03a546ad7ccbd1ad24ab88839db57e6c6e2ec97"
+        },
+        "rage-keygen": {
+          "path": "./usr/bin/rage-keygen",
+          "sha256": "f6919b8f3ad61937491df44228d1936c3238bfabcf22912b3461dad70404ca82"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-darwin.tar.gz",
+      "sha256": "e36bb5a4034032831bb1ad0cd25bb52436ee63ff428413842666488204355674",
+      "size": 3187231,
       "format": "tar.gz",
+      "releaseTag": "v0.13.0",
       "binaries": {
         "rage": {
           "path": "rage/rage",
-          "sha256": "144460ec608d7a007e1307a3e261df59ba1a28a838156d19955d91e0b1d56802"
+          "sha256": "bd76ec90dda8f112f3cf7f70f27b586064dec9fef2620503bc150749c6277c11"
         },
         "rage-keygen": {
           "path": "rage/rage-keygen",
-          "sha256": "f2d9dfecc1b21c52053e5018eab90f695c5f559665cf648647edf6bf1c9a51de"
+          "sha256": "98adcb64c2043be0c5a97235dada6bbdc30a2ddeb7ef25a671c3f57fda26ca24"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-arm64-darwin.tar.gz",
+      "sha256": "d2a49d2b30ad8827a0e6f0d8f6932d7bc9126462fdfb214ad7a73758be524a7a",
+      "size": 3007365,
+      "format": "tar.gz",
+      "releaseTag": "v0.13.0",
+      "binaries": {
+        "rage": {
+          "path": "rage/rage",
+          "sha256": "2ada286c7e4e4104b06bb05f437ee9463f05633ea318258b49e8b039b2ea8ac7"
         },
-        "rage-mount": {
-          "path": "rage/rage-mount",
-          "sha256": "9280e9162d84697094e13dd8117ca36348b0db4e96b80340b8cada0024ac8f3e"
+        "rage-keygen": {
+          "path": "rage/rage-keygen",
+          "sha256": "91660579acd051ceb1424a21da69c09f7cabca1fbbfb8ee07650e2fca8ba0121"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/str4d/rage/releases/download/v0.13.0/rage-v0.13.0-x86_64-windows.zip",
+      "sha256": "61db312eafa0f8a3e15a027fb99016060da6587105c2cef8752f53979d4de42d",
+      "size": 2675572,
+      "format": "zip",
+      "releaseTag": "v0.13.0",
+      "binaries": {
+        "rage.exe": {
+          "path": "rage/rage.exe",
+          "sha256": "48c62f9a490f2f048107d95bc5ca1ce6d7a2de2c3dffac162128a2c28608e43f"
+        },
+        "rage-keygen.exe": {
+          "path": "rage/rage-keygen.exe",
+          "sha256": "0c71a7527957afa823a8503696138e266c60a3d8d29b217434622986b89f2956"
         }
       }
     }
