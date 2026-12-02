@@ -1,19 +1,58 @@
 {
   "schema": 1,
   "name": "xiu",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "repository": "harlanc/xiu",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/harlanc/xiu/releases/download/v0.14.0/xiu-0.14.0-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "v0.14.0",
-      "sha256": "03cb12016e07a7b5499c8669b79de46e82c6b824d5bc0b83213d8ab0cf6d9ab3",
-      "size": 7182848,
+    "linux-x64": {
+      "url": "https://github.com/harlanc/xiu/releases/download/v0.15.0/xiu-0.15.0-x86_64-unknown-linux-musl",
+      "sha256": "58ce9f88e80ec785dda3f07d51bd3f00caefc5167deaf612bede076eb4732fa7",
+      "size": 8678900,
       "format": "binary",
+      "releaseTag": "v0.15.0",
+      "binaries": {
+        "xiu": {
+          "path": "xiu-0.15.0-x86_64-unknown-linux-musl",
+          "sha256": "58ce9f88e80ec785dda3f07d51bd3f00caefc5167deaf612bede076eb4732fa7"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/harlanc/xiu/releases/download/v0.15.0/xiu-0.15.0-aarch64-unknown-linux-gnu",
+      "sha256": "ae082db154a5dd6ab1dddb9d1eb4ac664f9c5a4eb22f29556f6c35bd8c8656d6",
+      "size": 7121924,
+      "format": "binary",
+      "releaseTag": "v0.15.0",
+      "binaries": {
+        "xiu": {
+          "path": "xiu-0.15.0-aarch64-unknown-linux-gnu",
+          "sha256": "ae082db154a5dd6ab1dddb9d1eb4ac664f9c5a4eb22f29556f6c35bd8c8656d6"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/harlanc/xiu/releases/download/v0.15.0/xiu-0.15.0-x86_64-apple-darwin",
+      "sha256": "0a8a9f52a523334f15e87215520a5b0b309217fd5753c68640032fdb87e69bfc",
+      "size": 28985280,
+      "format": "binary",
+      "releaseTag": "v0.15.0",
+      "binaries": {
+        "xiu": {
+          "path": "xiu-0.15.0-x86_64-apple-darwin",
+          "sha256": "0a8a9f52a523334f15e87215520a5b0b309217fd5753c68640032fdb87e69bfc"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/harlanc/xiu/releases/download/v0.15.0/xiu-0.15.0-x86_64-pc-windows-msvc.exe",
+      "sha256": "41885a60da36465c87eda2146c086a30f8fb16f84d018ce35589868fc0c60d18",
+      "size": 7943680,
+      "format": "binary",
+      "releaseTag": "v0.15.0",
       "binaries": {
         "xiu.exe": {
-          "path": "xiu-0.14.0-x86_64-pc-windows-msvc.exe",
-          "sha256": "03cb12016e07a7b5499c8669b79de46e82c6b824d5bc0b83213d8ab0cf6d9ab3"
+          "path": "xiu-0.15.0-x86_64-pc-windows-msvc.exe",
+          "sha256": "41885a60da36465c87eda2146c086a30f8fb16f84d018ce35589868fc0c60d18"
         }
       }
     }
