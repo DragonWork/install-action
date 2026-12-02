@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "boxlite",
+  "version": "0.9.3",
+  "repository": "boxlite-ai/boxlite",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/boxlite-ai/boxlite/releases/download/v0.9.3/boxlite-runtime-v0.9.3-linux-x64-gnu.tar.gz",
+      "sha256": "848f9052144017dfd514a2241f5a6c61aceb990ce1ba3ed9fd308ae9674fabb3",
+      "size": 24459555,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.3",
+      "binaries": {
+        "boxlite-shim": {
+          "path": "boxlite-runtime/boxlite-shim",
+          "sha256": "4d8efbd80d2034920ae5d599eda33ac207c32b5d9f62e5b4d2db32b522096032"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/boxlite-ai/boxlite/releases/download/v0.9.3/boxlite-runtime-v0.9.3-linux-arm64-gnu.tar.gz",
+      "sha256": "481e5056c284c488598cd638e2fc1e9d074260437a299326261f53a02b81db22",
+      "size": 28263779,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.3",
+      "binaries": {
+        "boxlite-shim": {
+          "path": "boxlite-runtime/boxlite-shim",
+          "sha256": "e4423103dfd5d3331bc19b58299f02380e6a2fc33d59c58e818371da4cbc0adf"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/boxlite-ai/boxlite/releases/download/v0.9.3/boxlite-runtime-v0.9.3-darwin-arm64.tar.gz",
+      "sha256": "a76613d22e44aa9a9eead9abe957a9f6b0a7bec718ac21f79a5c9f200a4d3400",
+      "size": 26033862,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.3",
+      "binaries": {
+        "boxlite-shim": {
+          "path": "boxlite-runtime/boxlite-shim",
+          "sha256": "ef36033fbfa43d7554e3ee9a8786d0b079de4ba29d0ae1256dfebec44e739d53"
+        }
+      }
+    }
+  }
+}
