@@ -1,58 +1,71 @@
 {
   "schema": 1,
   "name": "oxyromon",
-  "version": "0.25.0",
+  "version": "0.26.0",
   "repository": "alucryd/oxyromon",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/alucryd/oxyromon/releases/download/0.25.0/oxyromon.x86_64-linux-gnu.tar.xz",
-      "sha256": "29bb73548be402e42b02179116c1846c0eb69ebd349351e315f6426e1ace95b1",
-      "size": 8158832,
+      "url": "https://github.com/alucryd/oxyromon/releases/download/0.26.0/oxyromon.x86_64-linux-gnu.tar.xz",
+      "sha256": "b44779dc450a4405736bdc3b8093c8f05467efa4bbbb8f256a6339816a9af2e5",
+      "size": 9006528,
       "format": "tar.xz",
-      "releaseTag": "0.25.0",
+      "releaseTag": "0.26.0",
       "binaries": {
         "oxyromon": {
-          "path": "target/x86_64-unknown-linux-gnu/release/oxyromon",
-          "sha256": "2cd37e8b2a67fc266649adc7e701c2cebd8b707c566f80d1b434da694a8e03b4"
+          "path": "oxyromon",
+          "sha256": "7de8c8bea4792e612712936c566b50a4e6361e2cf75364d9ef1d2d148a38d3ad"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/alucryd/oxyromon/releases/download/0.25.0/oxyromon.aarch64-linux-gnu.tar.xz",
-      "sha256": "e6cfc6bb5bbc798a90b78e1d04ff2ba4ad2c30c161b1da03ad9b9c5bc60787f8",
-      "size": 7067572,
+      "url": "https://github.com/alucryd/oxyromon/releases/download/0.26.0/oxyromon.aarch64-linux-gnu.tar.xz",
+      "sha256": "f3e6399555be857c53ff8af0f6eabbb0b153b357d0973ae136991a4aafdb5dfb",
+      "size": 7793472,
       "format": "tar.xz",
-      "releaseTag": "0.25.0",
+      "releaseTag": "0.26.0",
       "binaries": {
         "oxyromon": {
-          "path": "target/aarch64-unknown-linux-gnu/release/oxyromon",
-          "sha256": "2ec410fa119f535b2920a536993b3ba02776b0fa3f392453b89bf6133dc5bbe4"
+          "path": "oxyromon",
+          "sha256": "cfd0e643f40504af1b132702f6f7e2cfe8ece5a84ebf2e6cd1455c31ff0c1915"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/alucryd/oxyromon/releases/download/0.25.0/oxyromon.x86_64-apple-darwin.tar.xz",
-      "sha256": "8cd9e6d7dcd004e599263929e06e59a2bb3ddb9ec8154116709af5f84ced251b",
-      "size": 8111472,
+      "url": "https://github.com/alucryd/oxyromon/releases/download/0.26.0/oxyromon.x86_64-apple-darwin.tar.xz",
+      "sha256": "bf41d7275d4b91493af705cbe8ceab3956a0ee753792bea2f1fc0ff4894b7590",
+      "size": 8950712,
       "format": "tar.xz",
-      "releaseTag": "0.25.0",
+      "releaseTag": "0.26.0",
       "binaries": {
         "oxyromon": {
-          "path": "target/x86_64-apple-darwin/release/oxyromon",
-          "sha256": "39a49c14282593fa6edfa6a2397c1b567aa7bfa8df98e112c492c1cfe7ae202b"
+          "path": "oxyromon",
+          "sha256": "92ef2c5ef58598214a42d5ccf261df13824f27a3da2924f288bc91456e6a36fa"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/alucryd/oxyromon/releases/download/0.25.0/oxyromon.aarch64-apple-darwin.tar.xz",
-      "sha256": "a7652e3ae447958518d08cdfcc6e3451547f1e4c296b3f85933f00415441e39a",
-      "size": 6765992,
+      "url": "https://github.com/alucryd/oxyromon/releases/download/0.26.0/oxyromon.aarch64-apple-darwin.tar.xz",
+      "sha256": "1e5dc0184cb6e02348d88ec347bc98c8569a94e86486fb1fc98d50456d372b7e",
+      "size": 7431836,
       "format": "tar.xz",
-      "releaseTag": "0.25.0",
+      "releaseTag": "0.26.0",
       "binaries": {
         "oxyromon": {
-          "path": "target/aarch64-apple-darwin/release/oxyromon",
-          "sha256": "52b1db0664fe632d292f47e5f3d85ac5bb4e1d453e2f190e77a1be0333130521"
+          "path": "oxyromon",
+          "sha256": "e50de542257f9476f19cb3f0700cf1593338362b60d665c174d06f1a8829a9ef"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/alucryd/oxyromon/releases/download/0.26.0/oxyromon.x86_64-windows-gnullvm.zip",
+      "sha256": "f53c915b626147ba4e51ad6d73d32f407abeec1157b3a251f1764493327dc306",
+      "size": 11207088,
+      "format": "zip",
+      "releaseTag": "0.26.0",
+      "binaries": {
+        "oxyromon.exe": {
+          "path": "oxyromon.exe",
+          "sha256": "7d4d8c87b1380e9a7788ed4d1feb5901bd80ac2ae98d4ae61192904941ca8db5"
         }
       }
     }
