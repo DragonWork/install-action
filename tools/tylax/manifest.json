@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "name": "tylax",
+  "version": "0.3.8",
+  "repository": "scipenai/tylax",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/scipenai/tylax/releases/download/v0.3.8/t2l-v0.3.8-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "e9833f2b1f5f7c55ce0afad1834cc8baaa011ede55e6307f908ebd217c084409",
+      "size": 1619383,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.8",
+      "binaries": {
+        "t2l": {
+          "path": "t2l",
+          "sha256": "5a4416796b11a9e1011c8a39e309d0f163da77d7981d0d1fb1a3eef0399e652c"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/scipenai/tylax/releases/download/v0.3.8/t2l-v0.3.8-x86_64-apple-darwin.tar.gz",
+      "sha256": "e41ffe7f1db5c424895788cff23721fc0f6da0f2a9c6fe9af3eda0e293d56fc4",
+      "size": 1580665,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.8",
+      "binaries": {
+        "t2l": {
+          "path": "t2l",
+          "sha256": "d315cd819202847ab4f44c675da20ccae4d95b3508821c267ca6b077e3aa5f78"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/scipenai/tylax/releases/download/v0.3.8/t2l-v0.3.8-aarch64-apple-darwin.tar.gz",
+      "sha256": "cf7aa652f81c8c26b34de86394b7ccede52f7e7881642c5955bc7424f67cecfe",
+      "size": 1505614,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.8",
+      "binaries": {
+        "t2l": {
+          "path": "t2l",
+          "sha256": "7ccd58d6ca34dbf102314e38c2175b88803f76e940096cbe6ef45571ec1e4525"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/scipenai/tylax/releases/download/v0.3.8/t2l-v0.3.8-x86_64-pc-windows-msvc.zip",
+      "sha256": "8a26fffe8bb79e776e9063f4af78df1b2cbc17c1e6bf56b8bb4e22d37e24c151",
+      "size": 1647445,
+      "format": "zip",
+      "releaseTag": "v0.3.8",
+      "binaries": {
+        "t2l.exe": {
+          "path": "t2l.exe",
+          "sha256": "3cdb32f7695d6664d51e4f401b7321f9b9f65e9a27debc3fb5305aec7975c70b"
+        }
+      }
+    }
+  }
+}
