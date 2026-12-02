@@ -1,84 +1,58 @@
 {
   "schema": 1,
   "name": "compcol",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "repository": "KarpelesLab/compcol",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/KarpelesLab/compcol/releases/download/v0.8.0/compcol-v0.8.0-linux-x86_64.tar.gz",
-      "sha256": "5d7fbe041ef9fd3e26a6051c239753ee25d0c91956762d4771741edd59759c73",
-      "size": 994243,
+      "url": "https://github.com/KarpelesLab/compcol/releases/download/v0.8.1/compcol-v0.8.1-linux-x86_64.tar.gz",
+      "sha256": "88d2f047f624f377139f4fdb271c08d118de0dd2befd11c16f175b395ff73650",
+      "size": 999450,
       "format": "tar.gz",
-      "releaseTag": "v0.8.0",
+      "releaseTag": "v0.8.1",
       "binaries": {
         "compcol": {
           "path": "./bin/compcol",
-          "sha256": "26860fcd4ed9fb7e5e4936cd5928de3c0c09c06f6fda68990187e2f721693d1d"
+          "sha256": "d610ef7c6a9f57f5fe819293c063d967dfe84696a8a54637afec207bc68a61f0"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/KarpelesLab/compcol/releases/download/v0.8.0/compcol-v0.8.0-linux-aarch64.tar.gz",
-      "sha256": "35e20f5c49a1e7c992d3367f7ac5ae4b032d5882b8fa61b3f0d320b7ed6744e2",
-      "size": 966981,
+      "url": "https://github.com/KarpelesLab/compcol/releases/download/v0.8.1/compcol-v0.8.1-linux-aarch64.tar.gz",
+      "sha256": "74ed3203254d526e418e469dc6bfbce0e84a21d7324593b3fac369866ffeccb3",
+      "size": 971531,
       "format": "tar.gz",
-      "releaseTag": "v0.8.0",
+      "releaseTag": "v0.8.1",
       "binaries": {
         "compcol": {
           "path": "./bin/compcol",
-          "sha256": "2689659cc632e87a7f1dc9639dae3c08faeb05a2d4ac39413dfaa24aee15c061"
-        }
-      }
-    },
-    "darwin-x64": {
-      "url": "https://github.com/KarpelesLab/compcol/releases/download/v0.8.0/compcol-v0.8.0-macos-universal.tar.gz",
-      "sha256": "a0224ee951906b9ae58510256638cf58906887b94724ab50dd8fc255d2941770",
-      "size": 1858324,
-      "format": "tar.gz",
-      "releaseTag": "v0.8.0",
-      "binaries": {
-        "compcol": {
-          "path": "./bin/compcol",
-          "sha256": "95ef3d6ffdc0eb70d3abb1a5683360708c0ca937191decdadeef2f67bcf4f048"
-        }
-      }
-    },
-    "darwin-arm64": {
-      "url": "https://github.com/KarpelesLab/compcol/releases/download/v0.8.0/compcol-v0.8.0-macos-universal.tar.gz",
-      "sha256": "a0224ee951906b9ae58510256638cf58906887b94724ab50dd8fc255d2941770",
-      "size": 1858324,
-      "format": "tar.gz",
-      "releaseTag": "v0.8.0",
-      "binaries": {
-        "compcol": {
-          "path": "./bin/compcol",
-          "sha256": "95ef3d6ffdc0eb70d3abb1a5683360708c0ca937191decdadeef2f67bcf4f048"
+          "sha256": "9d23b6c8262f16f763c67a81f543fd911b10e470a177d045aa482b954dcdd846"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/KarpelesLab/compcol/releases/download/v0.8.0/compcol-v0.8.0-windows-x86_64.zip",
-      "sha256": "9a92790b4f3c1f6f4a6b4a22f2cf85204db6d36df8ba2258577ea6878db89201",
-      "size": 804558,
+      "url": "https://github.com/KarpelesLab/compcol/releases/download/v0.8.1/compcol-v0.8.1-windows-x86_64.zip",
+      "sha256": "0368e81cce1c8c0ac8ca5af960b1e1b1c14a3ce8f97b8699e9551d821e4ccb24",
+      "size": 813282,
       "format": "zip",
-      "releaseTag": "v0.8.0",
+      "releaseTag": "v0.8.1",
       "binaries": {
         "compcol.exe": {
           "path": "bin/compcol.exe",
-          "sha256": "9e84419462d88d3fd91bc0fefd1f729264efd9dc586a35b9fd2c4808008ad189"
+          "sha256": "9922dce01abf66ba8883c292adf95bcbf5ba3ef07732308f2d0bdc529cb4b2cf"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/KarpelesLab/compcol/releases/download/v0.8.0/compcol-v0.8.0-windows-aarch64.zip",
-      "sha256": "4b2d316b6a7ba6ab11de5e83056a55cf2d67b50e4973ddda34cfcda76ce63159",
-      "size": 769907,
+      "url": "https://github.com/KarpelesLab/compcol/releases/download/v0.8.1/compcol-v0.8.1-windows-aarch64.zip",
+      "sha256": "e06a4a192f2abc3329d6ff22e6edf738588ffa26c9e1a86dd2f1d5864259a2f2",
+      "size": 776668,
       "format": "zip",
-      "releaseTag": "v0.8.0",
+      "releaseTag": "v0.8.1",
       "binaries": {
         "compcol.exe": {
           "path": "bin/compcol.exe",
-          "sha256": "3c506145ea54adc14e8b2c0777fa9ef8141bddd1a1a5c72c030f96c1365d519e"
+          "sha256": "5c003f231504f08fe4e8c01f6911d22d579091d9afa8fa4227da114ea77620c8"
         }
       }
     }
