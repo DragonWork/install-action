@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "name": "asak",
+  "version": "0.5.0",
+  "repository": "chaosprint/asak",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-unknown-linux-gnu.tar.xz",
+      "sha256": "267fd3a2389954288cd1e06e5724711b26eb7cc4e0961eede8ba3e37f4cd1306",
+      "size": 1238716,
+      "format": "tar.xz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "asak": {
+          "path": "asak-x86_64-unknown-linux-gnu/asak",
+          "sha256": "a59e5734811cf875eedb012e60d0bc4baa4add55d06b1d4382f03a6b2e1e5189"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-apple-darwin.tar.xz",
+      "sha256": "0368f33cb2c188ced5edea57c5d598929fdde0049f19cc908e51479328be779c",
+      "size": 1197252,
+      "format": "tar.xz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "asak": {
+          "path": "asak-x86_64-apple-darwin/asak",
+          "sha256": "b3a533b499052ca3cb1d6f8010694b7b411bb31ab57c0f7865bec9071127b48a"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-aarch64-apple-darwin.tar.xz",
+      "sha256": "ae878b7736b6104636cf7fa69ae19626f08a98e0cea46277b00fc5e30fb82995",
+      "size": 1094668,
+      "format": "tar.xz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "asak": {
+          "path": "asak-aarch64-apple-darwin/asak",
+          "sha256": "7f6e727b40e63aefd485d5687acbca2d085c8d1f3d9e652b7c32b2b6448742bb"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-pc-windows-msvc.zip",
+      "sha256": "00f1d887d4dd5daad16dd4d143486b7318e32d5de4f1be97746de8278817fda8",
+      "size": 3913546,
+      "format": "zip",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "asak.exe": {
+          "path": "asak.exe",
+          "sha256": "b790ca9f62e339550d583eee75614a56a34660da8ea22d7d2c77746cc4bd6af4"
+        }
+      }
+    }
+  }
+}
