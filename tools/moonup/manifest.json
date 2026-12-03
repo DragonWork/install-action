@@ -1,74 +1,74 @@
 {
   "schema": 1,
   "name": "moonup",
-  "version": "0.6.1",
+  "version": "0.7.0",
   "repository": "chawyehsu/moonup",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/chawyehsu/moonup/releases/download/v0.6.1/moonup-x86_64-unknown-linux-gnu.tar.gz",
-      "releaseTag": "v0.6.1",
-      "sha256": "219177ebd1f29528ead60489742eb7a18193ee60fe80316118f48b93c249bbe8",
-      "size": 3769254,
+      "url": "https://github.com/chawyehsu/moonup/releases/download/v0.7.0/moonup-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "8dfcf170e0cf64949be9a993d28eb42b9f3126dd1a611272919179a6a60a52ba",
+      "size": 3999679,
       "format": "tar.gz",
+      "releaseTag": "v0.7.0",
       "binaries": {
         "moonup": {
           "path": "moonup",
-          "sha256": "b64546d58b566301da0f2fe6c99c1935c97f90b1068e9ea9e8259d57e792e234"
+          "sha256": "73ff4248ee50b888a679f6e5d4e97e8a8d2f361862d60995655a68287e6b57c4"
         },
         "moonup-shim": {
           "path": "moonup-shim",
-          "sha256": "b960948e3b87730d4df3879307f162715d65bfbe662065e4541c4dbc4f5cd000"
+          "sha256": "732c50967939c96792ce1f038171d172ecd3d783c30cc0ca405bb955a9915dec"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/chawyehsu/moonup/releases/download/v0.6.1/moonup-aarch64-unknown-linux-gnu.tar.gz",
-      "releaseTag": "v0.6.1",
-      "sha256": "b6966a790ce38540c134ace2f5f9727df5c5a3a15c08d0da04c8ca90b29c895f",
-      "size": 3475359,
+      "url": "https://github.com/chawyehsu/moonup/releases/download/v0.7.0/moonup-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "d110560845d0529804d2bb90791d8a776ee42dec70a376b72f43eb0959c6a81a",
+      "size": 3752296,
       "format": "tar.gz",
+      "releaseTag": "v0.7.0",
       "binaries": {
         "moonup": {
           "path": "moonup",
-          "sha256": "4d70587dd01424b461eab10eb78af6b13217b895666771731c6f1f12f8cb280f"
+          "sha256": "d6afbb6ca186d1e94ffc92e2c7166e1e50a1d5f8f52530a4a474e064730dfbf4"
         },
         "moonup-shim": {
           "path": "moonup-shim",
-          "sha256": "f9c6a53f86f3a7f12ef8aa793108e1123d9027b0ef40bf61f61b985cb049e461"
+          "sha256": "0446934585f519d5a41403de72cab4179a92535a1d75f1c8f90ab625d39cb15c"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/chawyehsu/moonup/releases/download/v0.6.1/moonup-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v0.6.1",
-      "sha256": "1d9bb08c655b348f4d9f3efbe19a5ea839a697a22e80ecb703aa16a42ff5a3b1",
-      "size": 3300844,
+      "url": "https://github.com/chawyehsu/moonup/releases/download/v0.7.0/moonup-aarch64-apple-darwin.tar.gz",
+      "sha256": "2393105c007783d2129300d3680079b0601016cf94becef305676661f4626a56",
+      "size": 3733858,
       "format": "tar.gz",
+      "releaseTag": "v0.7.0",
       "binaries": {
         "moonup": {
           "path": "moonup",
-          "sha256": "281fcab984583c20beb91b612cc1d3112563a8c5b3c5c0d6000db4d85101b4b4"
+          "sha256": "9a0e019f488d4e8fcc7c4b8b6c207a10e6d1d2917d5b0696ab12e64f34237158"
         },
         "moonup-shim": {
           "path": "moonup-shim",
-          "sha256": "dd9528ac12c63617d697d61b85fa541aec41639a11c048991cf25125a8e35c5f"
+          "sha256": "464024935a39473f4c6e30ab5b3982273caa3a21b4bdb582029148ac9b478815"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/chawyehsu/moonup/releases/download/v0.6.1/moonup-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v0.6.1",
-      "sha256": "f45cb96b0a997cc713fa703e3d952182dd315c85b5e1ff2e7d1c7e8a7abf60cd",
-      "size": 3284995,
+      "url": "https://github.com/chawyehsu/moonup/releases/download/v0.7.0/moonup-x86_64-pc-windows-msvc.zip",
+      "sha256": "b1eb6f29a0b21e2453f516927d5608ac624a1a71f7903a31de5b909fd4ba39e3",
+      "size": 3743221,
       "format": "zip",
+      "releaseTag": "v0.7.0",
       "binaries": {
         "moonup.exe": {
           "path": "moonup.exe",
-          "sha256": "9fff8cbf3555349cccb1f91a223d14fe68aadc563db7f782129a3293053a375d"
+          "sha256": "75a24c71159148fc6677f403f3828b0965da06040f44ee18d77310757495d6ff"
         },
         "moonup-shim.exe": {
           "path": "moonup-shim.exe",
-          "sha256": "361e98bf97118952d2541eaefb0de012db978e6494385032c1b5e123920cb954"
+          "sha256": "aee3debc4bedf78942db51e28157a0fb3c807b35d150d14352b8da2f01763567"
         }
       }
     }
