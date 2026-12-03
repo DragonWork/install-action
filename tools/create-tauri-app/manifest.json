@@ -1,32 +1,84 @@
 {
   "schema": 1,
   "name": "create-tauri-app",
-  "version": "4.8.0",
+  "version": "4.8.1",
   "repository": "tauri-apps/create-tauri-app",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.0/create-tauri-app-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "create-tauri-app-v4.8.0",
-      "sha256": "92a99292b66226510f131f6dc20e1fbe01165c6ba6b3dc82644a7dacfac80a63",
-      "size": 862720,
+    "linux-x64": {
+      "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.1/create-tauri-app-x86_64-unknown-linux-musl",
+      "sha256": "94b4a48de01a3c8644b5fe4a34571bf16482146fa81e81a408ae48b365db5902",
+      "size": 1069928,
       "format": "binary",
+      "releaseTag": "create-tauri-app-v4.8.1",
+      "binaries": {
+        "cargo-create-tauri-app": {
+          "path": "create-tauri-app-x86_64-unknown-linux-musl",
+          "sha256": "94b4a48de01a3c8644b5fe4a34571bf16482146fa81e81a408ae48b365db5902"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.1/create-tauri-app-aarch64-unknown-linux-musl",
+      "sha256": "d00dd4bc75d1bb17d7ff9814707e5de6b0dd203fef8b4799e169969d87a5163c",
+      "size": 922416,
+      "format": "binary",
+      "releaseTag": "create-tauri-app-v4.8.1",
+      "binaries": {
+        "cargo-create-tauri-app": {
+          "path": "create-tauri-app-aarch64-unknown-linux-musl",
+          "sha256": "d00dd4bc75d1bb17d7ff9814707e5de6b0dd203fef8b4799e169969d87a5163c"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.1/create-tauri-app-x86_64-apple-darwin",
+      "sha256": "f0285c80b0740aff1150b76e984f8dad3caec80a45f536f9fa7701ddb4e96694",
+      "size": 854336,
+      "format": "binary",
+      "releaseTag": "create-tauri-app-v4.8.1",
+      "binaries": {
+        "cargo-create-tauri-app": {
+          "path": "create-tauri-app-x86_64-apple-darwin",
+          "sha256": "f0285c80b0740aff1150b76e984f8dad3caec80a45f536f9fa7701ddb4e96694"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.1/create-tauri-app-aarch64-apple-darwin",
+      "sha256": "131a2f203adf074abefd85d07bb2e3a9e9a426e9383c19511c2fe1a7d30051cd",
+      "size": 868928,
+      "format": "binary",
+      "releaseTag": "create-tauri-app-v4.8.1",
+      "binaries": {
+        "cargo-create-tauri-app": {
+          "path": "create-tauri-app-aarch64-apple-darwin",
+          "sha256": "131a2f203adf074abefd85d07bb2e3a9e9a426e9383c19511c2fe1a7d30051cd"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.1/create-tauri-app-x86_64-pc-windows-msvc.exe",
+      "sha256": "af42c0b71f2c8dcfa9b09fe7e6a2a149d1606c241da7f971f77ea229029ff354",
+      "size": 865280,
+      "format": "binary",
+      "releaseTag": "create-tauri-app-v4.8.1",
       "binaries": {
         "cargo-create-tauri-app.exe": {
           "path": "create-tauri-app-x86_64-pc-windows-msvc.exe",
-          "sha256": "92a99292b66226510f131f6dc20e1fbe01165c6ba6b3dc82644a7dacfac80a63"
+          "sha256": "af42c0b71f2c8dcfa9b09fe7e6a2a149d1606c241da7f971f77ea229029ff354"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.0/create-tauri-app-aarch64-pc-windows-msvc.exe",
-      "releaseTag": "create-tauri-app-v4.8.0",
-      "sha256": "61cd91aacc7b53b25d9554e43f9fd099f31dd75056ae98ae0d8ea004f46cff5d",
-      "size": 837120,
+      "url": "https://github.com/tauri-apps/create-tauri-app/releases/download/create-tauri-app-v4.8.1/create-tauri-app-aarch64-pc-windows-msvc.exe",
+      "sha256": "26014e6c39d95623793757b5e5d4bd05ce4a2a67eb2dc6eab426c39188b06384",
+      "size": 840704,
       "format": "binary",
+      "releaseTag": "create-tauri-app-v4.8.1",
       "binaries": {
         "cargo-create-tauri-app.exe": {
           "path": "create-tauri-app-aarch64-pc-windows-msvc.exe",
-          "sha256": "61cd91aacc7b53b25d9554e43f9fd099f31dd75056ae98ae0d8ea004f46cff5d"
+          "sha256": "26014e6c39d95623793757b5e5d4bd05ce4a2a67eb2dc6eab426c39188b06384"
         }
       }
     }
