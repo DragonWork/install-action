@@ -1,45 +1,84 @@
 {
   "schema": 1,
   "name": "age-plugin-yubikey",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "repository": "str4d/age-plugin-yubikey",
   "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/str4d/age-plugin-yubikey/releases/download/v0.6.0/age-plugin-yubikey_0.6.0-1_amd64.deb",
+      "sha256": "0041b196a98cb8f1da1b802a2bff50cd3408d2b3f1f21ef7f4d9a9c6093f7f60",
+      "size": 1154020,
+      "format": "deb",
+      "releaseTag": "v0.6.0",
+      "binaries": {
+        "age-plugin-yubikey": {
+          "path": "./usr/bin/age-plugin-yubikey",
+          "sha256": "0e659f0c00234c636fb812148d02b00858d6a9025c03550ef9a826c998fc109b"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/str4d/age-plugin-yubikey/releases/download/v0.6.0/age-plugin-yubikey_0.6.0-1_arm64.deb",
+      "sha256": "933805a21fe3e3f28c01436f3235b76716b7767f00a17e2d4ef7b6e3a36e6eb6",
+      "size": 998312,
+      "format": "deb",
+      "releaseTag": "v0.6.0",
+      "binaries": {
+        "age-plugin-yubikey": {
+          "path": "./usr/bin/age-plugin-yubikey",
+          "sha256": "8a69b818a5bd5b8774b828cba30ec9ef7cc72771f2c7c345b70202c5c30e961d"
+        }
+      }
+    },
     "darwin-x64": {
-      "url": "https://github.com/str4d/age-plugin-yubikey/releases/download/v0.5.1/age-plugin-yubikey-v0.5.1-x86_64-darwin.tar.gz",
-      "releaseTag": "v0.5.1",
-      "sha256": "857a120837f60f5c02018466f57e90718857686b31d56d319ae10c737835b52a",
-      "size": 1512522,
+      "url": "https://github.com/str4d/age-plugin-yubikey/releases/download/v0.6.0/age-plugin-yubikey-v0.6.0-x86_64-darwin.tar.gz",
+      "sha256": "35f71a97fbcbb10d406ca750b439f67614afd5107afdd7fc64a60fcde3e5eefa",
+      "size": 1608489,
       "format": "tar.gz",
+      "releaseTag": "v0.6.0",
       "binaries": {
         "age-plugin-yubikey": {
           "path": "age-plugin-yubikey/age-plugin-yubikey",
-          "sha256": "0bbb1588ff0a921c12f0362e05444a663973aa4f3934a73755b6eafb4c4102d1"
+          "sha256": "d184b0c0d7116714446d60c82a00e9e1dbb361b1221cd50a547d38129b3eb302"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/str4d/age-plugin-yubikey/releases/download/v0.5.1/age-plugin-yubikey-v0.5.1-arm64-darwin.tar.gz",
-      "releaseTag": "v0.5.1",
-      "sha256": "c83f3ec50921778bdaa555ef2d70fbaf32374a8527eeb4f3171d819c29236243",
-      "size": 1510645,
+      "url": "https://github.com/str4d/age-plugin-yubikey/releases/download/v0.6.0/age-plugin-yubikey-v0.6.0-arm64-darwin.tar.gz",
+      "sha256": "263b4e0275d7b43eca1d5f799f2fcb9e46a0f6c91370b3c916d24c25fdda044e",
+      "size": 1494065,
       "format": "tar.gz",
+      "releaseTag": "v0.6.0",
       "binaries": {
         "age-plugin-yubikey": {
           "path": "age-plugin-yubikey/age-plugin-yubikey",
-          "sha256": "9230a18460a3dcb387d0049b3235abb48ada9604d67fc5636221bb831a00f32c"
+          "sha256": "b9ed297de8f8947ecf2f1fe2e8fc095a47712e1d74ddbf9ab0d642a23d8a114d"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/str4d/age-plugin-yubikey/releases/download/v0.5.1/age-plugin-yubikey-v0.5.1-x86_64-windows.zip",
-      "releaseTag": "v0.5.1",
-      "sha256": "ba00ebd999b928994dc1f1ee0a83562f97b538f8ece75945aa6caf3695bfe3aa",
-      "size": 1326747,
+      "url": "https://github.com/str4d/age-plugin-yubikey/releases/download/v0.6.0/age-plugin-yubikey-v0.6.0-x86_64-windows.zip",
+      "sha256": "686b80d92aeb83b73bc04b634dce2bcf3c5e41f01b139952f94620b6b297a71a",
+      "size": 1388198,
       "format": "zip",
+      "releaseTag": "v0.6.0",
       "binaries": {
         "age-plugin-yubikey.exe": {
           "path": "age-plugin-yubikey/age-plugin-yubikey.exe",
-          "sha256": "8e3b3b4f7deaa92116194d543f8828a4de6fa8aa4f98e62643374b2a777ad026"
+          "sha256": "d1fc8b75e93f61c7b3406770ad5d96912523ce82f1b9632125993e809bcf1662"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/str4d/age-plugin-yubikey/releases/download/v0.6.0/age-plugin-yubikey-v0.6.0-arm64-windows.zip",
+      "sha256": "95631f533a78dbe4204dc5e2d32c8a1544dff21029fcc69a7a93c429e755142d",
+      "size": 1299654,
+      "format": "zip",
+      "releaseTag": "v0.6.0",
+      "binaries": {
+        "age-plugin-yubikey.exe": {
+          "path": "age-plugin-yubikey/age-plugin-yubikey.exe",
+          "sha256": "402ec083ecdf4b3bd724e3ef503b874aa4bd328df379d346d5a05e08a96437a3"
         }
       }
     }
