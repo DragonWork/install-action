@@ -1,45 +1,58 @@
 {
   "schema": 1,
   "name": "gfatk",
-  "version": "0.7.0",
+  "version": "0.9.0",
   "repository": "tolkit/gfatk",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/tolkit/gfatk/releases/download/0.7.0/gfatk_0.7.0_x86_64-unknown-linux-musl.tar.zst",
-      "sha256": "db59f0d6f618dddf49682c15ca8d83e757e61b3996ca8e60b2f030c8162a1387",
-      "size": 1342530,
-      "format": "tar.zst",
-      "releaseTag": "0.7.0",
+      "url": "https://github.com/tolkit/gfatk/releases/download/0.9.0/gfatk-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "b1a6cbfc7ae6e1094982269176f7d47d5305f42ee790d7ceece6fa6b30f723bb",
+      "size": 746200,
+      "format": "tar.xz",
+      "releaseTag": "0.9.0",
       "binaries": {
         "gfatk": {
-          "path": "gfatk",
-          "sha256": "55e3df001f79e5646c6e81d73c9aad46a620d114add13ada269cf860be3758e9"
+          "path": "gfatk-x86_64-unknown-linux-musl/gfatk",
+          "sha256": "3bc39778519b2a1fec8bb3bac445b231a7edf9ef4a8cf3634ea52120fa53066e"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/tolkit/gfatk/releases/download/0.7.0/gfatk_0.7.0_x86_64-apple-darwin.zip",
-      "sha256": "9e231e781112ea4b406a6d0d95ff3420fb5bdf3c5337b2f573d23f2900415a03",
-      "size": 1246816,
-      "format": "zip",
-      "releaseTag": "0.7.0",
+      "url": "https://github.com/tolkit/gfatk/releases/download/0.9.0/gfatk-x86_64-apple-darwin.tar.xz",
+      "sha256": "c6258e30b5a68649796aa0e1e639ccc9970b0c99c9f17969b57175e9b6668cec",
+      "size": 651340,
+      "format": "tar.xz",
+      "releaseTag": "0.9.0",
       "binaries": {
         "gfatk": {
-          "path": "gfatk",
-          "sha256": "a8563d90e1a1d5eed9603dd4f89897180535e1e9aa0df7c71d484365702ec9d5"
+          "path": "gfatk-x86_64-apple-darwin/gfatk",
+          "sha256": "8e06ba70b06f769bf0645fd193d126ae5c42577333f4d9e34ae84251ecbf9991"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/tolkit/gfatk/releases/download/0.9.0/gfatk-aarch64-apple-darwin.tar.xz",
+      "sha256": "d899d322e3175c204d0e206c552c52b2cd19ae7a587d1a60fa660e966912e6df",
+      "size": 574636,
+      "format": "tar.xz",
+      "releaseTag": "0.9.0",
+      "binaries": {
+        "gfatk": {
+          "path": "gfatk-aarch64-apple-darwin/gfatk",
+          "sha256": "18a22505c2569457a039380f88944cc8f89a15245fb1bd7cfa73b7dd6fdda20c"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/tolkit/gfatk/releases/download/0.7.0/gfatk_0.7.0_x86_64-pc-windows-gnu.zip",
-      "sha256": "1be0b0e98d6da1a75d6297bfac0c4fbccef936f59d7d4c477edd299a2e020f88",
-      "size": 1852568,
+      "url": "https://github.com/tolkit/gfatk/releases/download/0.9.0/gfatk-x86_64-pc-windows-msvc.zip",
+      "sha256": "5fff8d0ecd8440903c1a73cd31933fceeb32ae2983b50b06b478667dc6d2c441",
+      "size": 807367,
       "format": "zip",
-      "releaseTag": "0.7.0",
+      "releaseTag": "0.9.0",
       "binaries": {
         "gfatk.exe": {
           "path": "gfatk.exe",
-          "sha256": "825df080cf86d3a0d4ad7181d660179a29fb40277700b1815795f534620bf041"
+          "sha256": "fc660e706fb6585ba81dc739b5fc919087852d3aacdf538d353170f7ab5e2659"
         }
       }
     }
