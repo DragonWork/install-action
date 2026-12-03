@@ -1,71 +1,84 @@
 {
   "schema": 1,
   "name": "atuin",
-  "version": "18.25.1",
+  "version": "18.26.0",
   "repository": "atuinsh/atuin",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/atuinsh/atuin/releases/download/v18.25.1/atuin-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "f2bc97588d5aa91f49b992298544e13776df044cb4baf606875c7cc8444e9e00",
-      "size": 24757481,
+      "url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "3a5dfc6c8d627c3e21721c68f4705c6c50c579b6df5ca7c833d22b72a0e41c1f",
+      "size": 25655498,
       "format": "tar.gz",
-      "releaseTag": "v18.25.1",
+      "releaseTag": "v18.26.0",
       "binaries": {
         "atuin": {
           "path": "atuin-x86_64-unknown-linux-musl/atuin",
-          "sha256": "8e6a5004abc2ec42af372a510d680b2b9659c33f508db106bed78d8b75985145"
+          "sha256": "83ed7eb65f810e2c51b439ede1b4e5f7cc438c7e943298bbe71574c03f6c18f1"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/atuinsh/atuin/releases/download/v18.25.1/atuin-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "a76aff915be408f15eca033dfbd555bb8d1237e83b09562f7481636f7894555f",
-      "size": 23201582,
+      "url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "00869644839922675c5ab9533a4a982bc0256d62d627f84b55ead35ebba4b911",
+      "size": 24046782,
       "format": "tar.gz",
-      "releaseTag": "v18.25.1",
+      "releaseTag": "v18.26.0",
       "binaries": {
         "atuin": {
           "path": "atuin-aarch64-unknown-linux-musl/atuin",
-          "sha256": "b6a084e86c48cd0a24357879a2e5b57b132fdc5df6dafec4c2e7f34991553691"
+          "sha256": "ec8c4e8ee4f8e4ca0304b225bfa379ad6cb83a1864187ee3bf5c4640f1cd1620"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/atuinsh/atuin/releases/download/v18.25.1/atuin-x86_64-apple-darwin.tar.gz",
-      "sha256": "ef02c01ba521475be872dc7e725dfa6ad3b3459162a7d642633239f9dfc570eb",
-      "size": 21276203,
+      "url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-apple-darwin.tar.gz",
+      "sha256": "35d31a07a02a94851ed23d91cced196f997c34f0967170a2f9697b6f0f804724",
+      "size": 22135927,
       "format": "tar.gz",
-      "releaseTag": "v18.25.1",
+      "releaseTag": "v18.26.0",
       "binaries": {
         "atuin": {
           "path": "atuin-x86_64-apple-darwin/atuin",
-          "sha256": "8c0a30c986f01fafe322170be00cf7f35bfbd912cbcf39ab2e5ad3aefca95339"
+          "sha256": "18f62f3bd81823d3ae312509951db0a06130b8d0d53618b0c4a960962ad5d5d9"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/atuinsh/atuin/releases/download/v18.25.1/atuin-aarch64-apple-darwin.tar.gz",
-      "sha256": "c2d94ae74da55c644de08ce3eedb0abd5f4a32340f3e9b8e2dade29764ac524c",
-      "size": 19625251,
+      "url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-apple-darwin.tar.gz",
+      "sha256": "d339516ed61ea550b0bfd3c5376f54d1b33a76aadaa3afb8485720b9abdd1c97",
+      "size": 20462050,
       "format": "tar.gz",
-      "releaseTag": "v18.25.1",
+      "releaseTag": "v18.26.0",
       "binaries": {
         "atuin": {
           "path": "atuin-aarch64-apple-darwin/atuin",
-          "sha256": "4901ec71e5dea3106b9f463fd7a5ecb6ca3029559f0f12b9e4e597195449af97"
+          "sha256": "92cb2a6ea3a7ad748b7863f52ce0a6a35908e590d5cd6754afefe1872f0bc0bc"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/atuinsh/atuin/releases/download/v18.25.1/atuin-x86_64-pc-windows-msvc.zip",
-      "sha256": "8c1a4c51251fd79f93551dcb66d23e8e34b3d49df56e47dbf853418cfadc167a",
-      "size": 23265502,
+      "url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-pc-windows-msvc.zip",
+      "sha256": "1f2f5f2fdefa558841b11f34414679fafefb4537debe7087530e36b3b1f2ffeb",
+      "size": 24251788,
       "format": "zip",
-      "releaseTag": "v18.25.1",
+      "releaseTag": "v18.26.0",
       "binaries": {
         "atuin.exe": {
           "path": "atuin.exe",
-          "sha256": "211db3ca81b2ec3c3d25ef8f76cf765e65f145018f64b31b5cc5cd7f7fe45cac"
+          "sha256": "be06167732ff55faab77e4f58198ceb8f290f743f5acde72e27abbaf98c15832"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-pc-windows-msvc.zip",
+      "sha256": "ff3c7c3f4a4dbc07f9e815fd46757f69c7e8ad87f62a6e35e58fae2ca71a506d",
+      "size": 22089572,
+      "format": "zip",
+      "releaseTag": "v18.26.0",
+      "binaries": {
+        "atuin.exe": {
+          "path": "atuin.exe",
+          "sha256": "74e66a1bfc27748581b1e1fb3df4625361af3c51f1053a0ef57090cce6e93d59"
         }
       }
     }
