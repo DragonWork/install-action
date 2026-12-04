@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "json-schema-sort",
+  "version": "0.1.0",
+  "repository": "kjanat/json-schema-sort-rs",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/kjanat/json-schema-sort-rs/releases/download/v0.1.0/json-schema-sort-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "058a14f6cd1b62d3f577a530e6edaba7f4d9cf848bbdff26646c6697c2fa7f9a",
+      "size": 455592,
+      "format": "tar.gz",
+      "releaseTag": "v0.1.0",
+      "binaries": {
+        "json-schema-sort": {
+          "path": "json-schema-sort",
+          "sha256": "5c327dd3a14a47274030140e5a6ef3fa6aa0b32d2e7ca7d42b1076debcd57fdd"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/kjanat/json-schema-sort-rs/releases/download/v0.1.0/json-schema-sort-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "725d3af0c31a8a65ab1790c0e85ca521a053c0e1bc70263164b1950a0d9d8c06",
+      "size": 416540,
+      "format": "tar.gz",
+      "releaseTag": "v0.1.0",
+      "binaries": {
+        "json-schema-sort": {
+          "path": "json-schema-sort",
+          "sha256": "adf8d8bfb9b20f3bbc34538cd8f125c47d32b33040514e5a7076752f7615987f"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/kjanat/json-schema-sort-rs/releases/download/v0.1.0/json-schema-sort-x86_64-apple-darwin.tar.gz",
+      "sha256": "5562841e496457cc5d7c3cb2a363c6f319f0c219e3f651c479cf46d5c60730f4",
+      "size": 436950,
+      "format": "tar.gz",
+      "releaseTag": "v0.1.0",
+      "binaries": {
+        "json-schema-sort": {
+          "path": "json-schema-sort",
+          "sha256": "e0743465a432f5d2c1a6356a3ff98f464888410625924d24336dec2dea12960b"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/kjanat/json-schema-sort-rs/releases/download/v0.1.0/json-schema-sort-aarch64-apple-darwin.tar.gz",
+      "sha256": "01c1cb73cc6f0a94f210e8ca03eccf4ec626624c18456304df3d97bd69e530fd",
+      "size": 404315,
+      "format": "tar.gz",
+      "releaseTag": "v0.1.0",
+      "binaries": {
+        "json-schema-sort": {
+          "path": "json-schema-sort",
+          "sha256": "d63acbb3c2b200f91e7f42e1637af77ceea9e0a5659447135884f61a27c17e20"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/kjanat/json-schema-sort-rs/releases/download/v0.1.0/json-schema-sort-x86_64-pc-windows-msvc.zip",
+      "sha256": "e004c50834accc0ef1185408fdd8e55c5c1027c152a467b7ba376065008225af",
+      "size": 394115,
+      "format": "zip",
+      "releaseTag": "v0.1.0",
+      "binaries": {
+        "json-schema-sort.exe": {
+          "path": "json-schema-sort.exe",
+          "sha256": "c7828b956b722c7341dcc83b97f48e7381cebc2e947759a38f28e5a9863a711a"
+        }
+      }
+    }
+  }
+}
