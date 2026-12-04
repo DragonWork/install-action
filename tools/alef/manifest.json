@@ -1,71 +1,58 @@
 {
   "schema": 1,
   "name": "alef",
-  "version": "0.133.1",
+  "version": "0.134.0",
   "repository": "xberg-io/alef",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/xberg-io/alef/releases/download/v0.133.1/alef-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "1d1a9c947fe3a51bf84eee5451a83b3aef1c57f3420541e5789de6e0ee5caf1a",
-      "size": 25393675,
+      "url": "https://github.com/xberg-io/alef/releases/download/v0.134.0/alef-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "cda1b98ea20f3f6aae742013a79b11ecbfb0add619d748bc7af748bf93e08378",
+      "size": 25359469,
       "format": "tar.gz",
-      "releaseTag": "v0.133.1",
+      "releaseTag": "v0.134.0",
       "binaries": {
         "alef": {
           "path": "alef-x86_64-unknown-linux-musl/alef",
-          "sha256": "aaf305175cffd25e641876b07b00621b07fb9e924ca333a5126e37002cdae0a6"
+          "sha256": "68256bb81e62f5ad3497e763a5bd2c47f50387a0641fea47075c1d7a51debc39"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/xberg-io/alef/releases/download/v0.133.1/alef-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "51a429e95d2a4120e36001337465b499ad61ed940cc6e879068404658b09cb5a",
-      "size": 23369437,
+      "url": "https://github.com/xberg-io/alef/releases/download/v0.134.0/alef-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "837520d7cbdf40535cc6873a47ce47ce38238351da13b2d8fe2dbd3ca2bdbc91",
+      "size": 23409193,
       "format": "tar.gz",
-      "releaseTag": "v0.133.1",
+      "releaseTag": "v0.134.0",
       "binaries": {
         "alef": {
           "path": "alef-aarch64-unknown-linux-musl/alef",
-          "sha256": "af73a0e67ed6e09e2d987372f81b6237c85111da10820287e0235c72daf079f1"
-        }
-      }
-    },
-    "darwin-x64": {
-      "url": "https://github.com/xberg-io/alef/releases/download/v0.133.1/alef-x86_64-apple-darwin.tar.gz",
-      "sha256": "51315dc5540703e50fffd73d0df62262c74a4dc197e9fad7e969070bd4f54339",
-      "size": 23824945,
-      "format": "tar.gz",
-      "releaseTag": "v0.133.1",
-      "binaries": {
-        "alef": {
-          "path": "alef-x86_64-apple-darwin/alef",
-          "sha256": "d78921fc05b26253f90c9c4e3ccf732e8bad817aceb9e1d571aaad3280f24c5e"
+          "sha256": "f92dd17ebbcc90166dece703afbea0d2cc7b82562408e337cb86d2548fc407fa"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/xberg-io/alef/releases/download/v0.133.1/alef-aarch64-apple-darwin.tar.gz",
-      "sha256": "6a6f7cd7c16db9c6656121561bc57974bdbff63d968196fe11feacebcc69f090",
-      "size": 21956086,
+      "url": "https://github.com/xberg-io/alef/releases/download/v0.134.0/alef-aarch64-apple-darwin.tar.gz",
+      "sha256": "a02600e8490f44456867e7b2d36a98fed88c40d2eec73bb580ac5b5d5d2117b8",
+      "size": 21956058,
       "format": "tar.gz",
-      "releaseTag": "v0.133.1",
+      "releaseTag": "v0.134.0",
       "binaries": {
         "alef": {
           "path": "alef-aarch64-apple-darwin/alef",
-          "sha256": "7288caedf63604e9bf0dc203d3e598a36b249e379a06ca2c04419937ec6a2dd3"
+          "sha256": "9b7cf2b5e788f050118fac1b328c9173de053e0d68c91297c3b7c406c27a881c"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/xberg-io/alef/releases/download/v0.133.1/alef-x86_64-pc-windows-msvc.zip",
-      "sha256": "0d8730a1e52e5b42f825febede129a32efaad5afda52c59378d45fae6cced9d0",
-      "size": 23621603,
+      "url": "https://github.com/xberg-io/alef/releases/download/v0.134.0/alef-x86_64-pc-windows-msvc.zip",
+      "sha256": "267f5ec8194335cd1fc82e7ae918bff7ceed3a8469b26deeee1509eb2bd97ec2",
+      "size": 23575463,
       "format": "zip",
-      "releaseTag": "v0.133.1",
+      "releaseTag": "v0.134.0",
       "binaries": {
         "alef.exe": {
           "path": "alef-x86_64-pc-windows-msvc/alef.exe",
-          "sha256": "8ad0cb6432270f43ee2a2284de1de8beb726ba420b4d38aae0df56ffb47bb9bd"
+          "sha256": "aebecf80d81c496f3039844f1e5b6accdb76ea466b654e54eb31658c11e1ff9b"
         }
       }
     }
