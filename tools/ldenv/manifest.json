@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "name": "ldenv",
+  "version": "0.8.0",
+  "repository": "wighawag/ldenv",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/wighawag/ldenv/releases/download/v0.8.0/ldenv-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "ff8290376d32393caa9edf9120dd78936df4d2265ad8ca4fac06360a7072da48",
+      "size": 707100,
+      "format": "tar.xz",
+      "releaseTag": "v0.8.0",
+      "binaries": {
+        "ldenv": {
+          "path": "ldenv-x86_64-unknown-linux-musl/ldenv",
+          "sha256": "71c019eddf4f1996d0e978e99727c4e2f9dda9a24ab5c41ab7893edc1441a7a9"
+        },
+        "ldrun": {
+          "path": "ldenv-x86_64-unknown-linux-musl/ldrun",
+          "sha256": "9cc26789fa6acbe4e23099a259df4f1c004c195740745749ece5985fb27826dd"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/wighawag/ldenv/releases/download/v0.8.0/ldenv-aarch64-unknown-linux-musl.tar.xz",
+      "sha256": "c25a48b0b421d6597826286d716ac40a4a4252a9d6e58d79a64b91121735e89b",
+      "size": 588640,
+      "format": "tar.xz",
+      "releaseTag": "v0.8.0",
+      "binaries": {
+        "ldenv": {
+          "path": "ldenv-aarch64-unknown-linux-musl/ldenv",
+          "sha256": "1b8483cd77126950af4665a41958e97a8d95f944660273bf67a5f883941619f7"
+        },
+        "ldrun": {
+          "path": "ldenv-aarch64-unknown-linux-musl/ldrun",
+          "sha256": "4c23489715f030059d40e8daae688d48d2c2111352c9425bd0f067c1c30f8554"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/wighawag/ldenv/releases/download/v0.8.0/ldenv-x86_64-apple-darwin.tar.xz",
+      "sha256": "2200971b37bdb1f80d41af1ebf1eb7dac9810c92f52553e0e8bd03e22aebb8da",
+      "size": 614992,
+      "format": "tar.xz",
+      "releaseTag": "v0.8.0",
+      "binaries": {
+        "ldenv": {
+          "path": "ldenv-x86_64-apple-darwin/ldenv",
+          "sha256": "c117a099f32be5077fe35068ab9650247b20f41aaed39cb4e84ac76958aadac3"
+        },
+        "ldrun": {
+          "path": "ldenv-x86_64-apple-darwin/ldrun",
+          "sha256": "bbaadbc6cd1d02c92a9a35ec0cdb7e80b250c2f15e4276c3eadc9af6508cec92"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/wighawag/ldenv/releases/download/v0.8.0/ldenv-aarch64-apple-darwin.tar.xz",
+      "sha256": "f90ee3b0f5a5f5b93484cb455dc8569b120fc97fae073482fb2dfcd48f4ab018",
+      "size": 526024,
+      "format": "tar.xz",
+      "releaseTag": "v0.8.0",
+      "binaries": {
+        "ldenv": {
+          "path": "ldenv-aarch64-apple-darwin/ldenv",
+          "sha256": "0a7025eacfa823dfd6e7f1dfc95e21ae75ccdcf627e04a08661b0b761c82bf58"
+        },
+        "ldrun": {
+          "path": "ldenv-aarch64-apple-darwin/ldrun",
+          "sha256": "8804b9502e9c336a3cb8e66fc6a329806b657af9e958f109e3a3cc0b5c752b76"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/wighawag/ldenv/releases/download/v0.8.0/ldenv-x86_64-pc-windows-msvc.zip",
+      "sha256": "52f34fa2d88c87841deb8553d24577808a28b092d63c806daa88eec515f10237",
+      "size": 1058269,
+      "format": "zip",
+      "releaseTag": "v0.8.0",
+      "binaries": {
+        "ldenv.exe": {
+          "path": "ldenv.exe",
+          "sha256": "a577946e3aa5e110fa2f970ee4a222df5d12bdc49240fc579e56bfa9810c8eb7"
+        },
+        "ldrun.exe": {
+          "path": "ldrun.exe",
+          "sha256": "e8f23188b27d2cd5af850713283f11e2510ec3d517d10fe3e6da0cd0024f22be"
+        }
+      }
+    }
+  }
+}
