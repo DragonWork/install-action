@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "name": "check-config",
+  "version": "0.9.14",
+  "repository": "mrijken/check-config",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/mrijken/check-config/releases/download/v0.9.14/check-config-Linux-musl-x86_64.tar.gz",
+      "sha256": "4c14957ffa3c57a1d65c672fd42a2ab0e56266c77cbca6c1046ffd14a2aaf3fe",
+      "size": 4236206,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.14",
+      "binaries": {
+        "check-config": {
+          "path": "check-config",
+          "sha256": "712f800ad4fc88778101e7ad33844529715c82bd99146e86f77c3eb25bfc9ac9"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/mrijken/check-config/releases/download/v0.9.14/check-config-Linux-musl-arm64.tar.gz",
+      "sha256": "d57d2b97e6a6f7adfc76c2e436b1eace027f6f4c69a20288b96076a8b27a432c",
+      "size": 4121586,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.14",
+      "binaries": {
+        "check-config": {
+          "path": "check-config",
+          "sha256": "5a1f6fed292964f0e2c06cf2accf89d2eff6dd4159da412c8b675e413c89933a"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/mrijken/check-config/releases/download/v0.9.14/check-config-macOS-x86_64.tar.gz",
+      "sha256": "ac8082c088cc34aac4d06cd42b780cb6878f7fd74e6a9426bad3b23023be7dc8",
+      "size": 3926098,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.14",
+      "binaries": {
+        "check-config": {
+          "path": "check-config",
+          "sha256": "6a863c1efd5e1b61b77748e6d63bf860c1e78aa467000f5e4f58e1a908de5836"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/mrijken/check-config/releases/download/v0.9.14/check-config-macOS-arm64.tar.gz",
+      "sha256": "8c61b8563eb4a6ab0be1a897c5070844e5d4b709fb186ee77f4c3658f35eef46",
+      "size": 3513342,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.14",
+      "binaries": {
+        "check-config": {
+          "path": "check-config",
+          "sha256": "39caf2507325a35a97af1adb86ce6d758342876e190580700f7e760c303babac"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/mrijken/check-config/releases/download/v0.9.14/check-config-Windows-msvc-x86_64.zip",
+      "sha256": "cabd28bba5cfc951f49285c65c3aec6cab02a4905ea74153391a7b9a9c3768d7",
+      "size": 3623393,
+      "format": "zip",
+      "releaseTag": "v0.9.14",
+      "binaries": {
+        "check-config.exe": {
+          "path": "check-config.exe",
+          "sha256": "c435292b2f93796d0652196ce1340416094bb74cbe4c032e77155640af2b99b7"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/mrijken/check-config/releases/download/v0.9.14/check-config-Windows-msvc-arm64.zip",
+      "sha256": "5c6180e49785244a8e0d74fdc4ffd6d061ddc55e7976d8205ee399330bf34545",
+      "size": 3503913,
+      "format": "zip",
+      "releaseTag": "v0.9.14",
+      "binaries": {
+        "check-config.exe": {
+          "path": "check-config.exe",
+          "sha256": "ea7ad34a264605233ebb6e282b74045113ce9b7e3f5cf306611bee4eb60837d8"
+        }
+      }
+    }
+  }
+}
