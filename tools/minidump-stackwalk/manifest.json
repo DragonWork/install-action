@@ -1,58 +1,58 @@
 {
   "schema": 1,
   "name": "minidump-stackwalk",
-  "version": "0.28.0",
+  "version": "0.28.1",
   "repository": "rust-minidump/rust-minidump",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/rust-minidump/rust-minidump/releases/download/v0.28.0/minidump-stackwalk-x86_64-unknown-linux-musl.tar.xz",
-      "sha256": "d0653434d61b9abf9c2756e5c34cfabe1cd017c0621396f0bd52d313e89899e1",
-      "size": 3782576,
+      "url": "https://github.com/rust-minidump/rust-minidump/releases/download/v0.28.1/minidump-stackwalk-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "8ed65435b6fc4110e53ff4a6ec475b9f198b92dd51924fc9cee00d0c44c872c0",
+      "size": 3789040,
       "format": "tar.xz",
-      "releaseTag": "v0.28.0",
+      "releaseTag": "v0.28.1",
       "binaries": {
         "minidump-stackwalk": {
           "path": "minidump-stackwalk-x86_64-unknown-linux-musl/minidump-stackwalk",
-          "sha256": "1b9300f783f9e419315f04ac8f4973a37d151b7f29a834538a1a27ef528061a5"
+          "sha256": "5552d834037fe8255a18aae8690abdaa38ba99e4f6d666f739635baba7b6bcf5"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/rust-minidump/rust-minidump/releases/download/v0.28.0/minidump-stackwalk-x86_64-apple-darwin.tar.xz",
-      "sha256": "c328533c6a87bf6cb9ff9b39efc89e9499586d10d43a4cd0ec5a9bf50a3af79e",
-      "size": 3512884,
+      "url": "https://github.com/rust-minidump/rust-minidump/releases/download/v0.28.1/minidump-stackwalk-x86_64-apple-darwin.tar.xz",
+      "sha256": "53285a9248fc1912feafe8a573d3a5f33aca63af5fbe4765bdd894723aa703d3",
+      "size": 3515224,
       "format": "tar.xz",
-      "releaseTag": "v0.28.0",
+      "releaseTag": "v0.28.1",
       "binaries": {
         "minidump-stackwalk": {
           "path": "minidump-stackwalk-x86_64-apple-darwin/minidump-stackwalk",
-          "sha256": "19ed3363b9ba7b91c2e83f3e85e4c748874c4f95b6effcff0430ef8f53a272d3"
+          "sha256": "bb27aafee77018f9977b889d301491ecd2f9d974cd43a343908b99a56f84e3bb"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/rust-minidump/rust-minidump/releases/download/v0.28.0/minidump-stackwalk-aarch64-apple-darwin.tar.xz",
-      "sha256": "99fa27af4295e7ec656ce4eabdc6f8dde279294ddf1ae3e3141254a625696fc8",
-      "size": 3171428,
+      "url": "https://github.com/rust-minidump/rust-minidump/releases/download/v0.28.1/minidump-stackwalk-aarch64-apple-darwin.tar.xz",
+      "sha256": "884e092cec98b6b6af04ec0e83c523259def13e178480b765d0306a1524166ef",
+      "size": 3178416,
       "format": "tar.xz",
-      "releaseTag": "v0.28.0",
+      "releaseTag": "v0.28.1",
       "binaries": {
         "minidump-stackwalk": {
           "path": "minidump-stackwalk-aarch64-apple-darwin/minidump-stackwalk",
-          "sha256": "c80cdc3a3686d426e7ab101c2341282af39d9ae1fc55b29d871236a6fd6d0b26"
+          "sha256": "953215f8a876971d5e54427087051a23a590a0741e8dcc2758e55b7abdb19c43"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/rust-minidump/rust-minidump/releases/download/v0.28.0/minidump-stackwalk-x86_64-pc-windows-msvc.zip",
-      "sha256": "40839959a45585862787c7294cceaf75174cbc62835dee19590d9cee78544e59",
-      "size": 4794994,
+      "url": "https://github.com/rust-minidump/rust-minidump/releases/download/v0.28.1/minidump-stackwalk-x86_64-pc-windows-msvc.zip",
+      "sha256": "704e8f464dbb7f7437f1ef254d1b160eacaafca25c91dbe6d0c101409fd72fc3",
+      "size": 4803990,
       "format": "zip",
-      "releaseTag": "v0.28.0",
+      "releaseTag": "v0.28.1",
       "binaries": {
         "minidump-stackwalk.exe": {
           "path": "minidump-stackwalk.exe",
-          "sha256": "f1e609974020ed4d1be595e684c65e17ee6bef37490c7d62a6cc7ee1b789e198"
+          "sha256": "46e914a0b359c966dbcaed57f78f4f7324f8809b5e1a7478656db09b48670701"
         }
       }
     }
