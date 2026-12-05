@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "bacup",
+  "version": "0.3.2",
+  "repository": "galeone/bacup",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/galeone/bacup/releases/download/v0.3.2/bacup-x86_64-unknown-linux-gnu",
+      "sha256": "cce16f49720f028fca7458414bcd2bb59a5107fcc7c02981ea012a6895d488ab",
+      "size": 34897096,
+      "format": "binary",
+      "releaseTag": "v0.3.2",
+      "binaries": {
+        "bacup": {
+          "path": "bacup-x86_64-unknown-linux-gnu",
+          "sha256": "cce16f49720f028fca7458414bcd2bb59a5107fcc7c02981ea012a6895d488ab"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/galeone/bacup/releases/download/v0.3.2/bacup-aarch64-unknown-linux-gnu",
+      "sha256": "053bfe7bbb6a7f090763e00e7028252e0d50df8302636ac50a1ab2a0feb93858",
+      "size": 33026552,
+      "format": "binary",
+      "releaseTag": "v0.3.2",
+      "binaries": {
+        "bacup": {
+          "path": "bacup-aarch64-unknown-linux-gnu",
+          "sha256": "053bfe7bbb6a7f090763e00e7028252e0d50df8302636ac50a1ab2a0feb93858"
+        }
+      }
+    }
+  }
+}
