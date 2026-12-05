@@ -1,32 +1,32 @@
 {
   "schema": 1,
   "name": "sozu",
-  "version": "2.3.7",
+  "version": "2.3.8",
   "repository": "sozu-proxy/sozu",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/sozu-proxy/sozu/releases/download/2.3.7/sozu-2.3.7-x86_64-unknown-linux-musl-crypto-ring.tar.gz",
-      "sha256": "d8384948d22e2da4d25b3a2d68ec3941c0539d1b1295abd1495e62c511cf3c09",
-      "size": 7416735,
+      "url": "https://github.com/sozu-proxy/sozu/releases/download/2.3.8/sozu-2.3.8-x86_64-unknown-linux-musl-crypto-ring.tar.gz",
+      "sha256": "89170c9d039eeffe647b38ac754063b7535fe4f6072b21eff97c0be4e0c76c29",
+      "size": 7566705,
       "format": "tar.gz",
-      "releaseTag": "2.3.7",
+      "releaseTag": "2.3.8",
       "binaries": {
         "sozu": {
-          "path": "sozu-2.3.7-x86_64-unknown-linux-musl-crypto-ring/sozu",
-          "sha256": "61f72712bb2c383333e7bf7d749c7ea92ae92713295d8934abb5a340e3786f3f"
+          "path": "sozu-2.3.8-x86_64-unknown-linux-musl-crypto-ring/sozu",
+          "sha256": "d90bb6e907fb5f4efcb977b5ef7a861449a826f6ee03a731883ca1faaca03fe6"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/sozu-proxy/sozu/releases/download/2.3.7/sozu-2.3.7-aarch64-unknown-linux-gnu-fips.tar.gz",
-      "sha256": "46321d8987a74dcb569c331df68206741d807c79cfaad809b43e3f11daa6f3b4",
-      "size": 7431664,
+      "url": "https://github.com/sozu-proxy/sozu/releases/download/2.3.8/sozu-2.3.8-aarch64-unknown-linux-gnu-fips.tar.gz",
+      "sha256": "41b8fb5f2a4016e6786cfd884e9f9d16b05476d8bb2d499be3b6017f1f8a3c10",
+      "size": 7553111,
       "format": "tar.gz",
-      "releaseTag": "2.3.7",
+      "releaseTag": "2.3.8",
       "binaries": {
         "sozu": {
-          "path": "sozu-2.3.7-aarch64-unknown-linux-gnu-fips/sozu",
-          "sha256": "cf228e559bf73b523f6362c0f176d47c7980682bea7a9acec0f83c84971d46de"
+          "path": "sozu-2.3.8-aarch64-unknown-linux-gnu-fips/sozu",
+          "sha256": "70d9d38a01af9f187fa014055bc7daf9dff531f96da8e2fc8ba9c5beedd7182e"
         }
       }
     }
