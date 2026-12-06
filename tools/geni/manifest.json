@@ -1,45 +1,71 @@
 {
   "schema": 1,
   "name": "geni",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "repository": "emilpriver/geni",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/emilpriver/geni/releases/download/v1.3.3/geni-linux-386",
-      "sha256": "f307e060dc31c0e22012b7436c7e7502d76ba0b53f6668a686d6e36277037a96",
-      "size": 16010800,
+      "url": "https://github.com/emilpriver/geni/releases/download/v1.3.4/geni-linux-amd64",
+      "sha256": "da6ae719a68e817510a08628ec1a700ade992e0e1e63be684b6f80bb86f39f91",
+      "size": 16106544,
       "format": "binary",
-      "releaseTag": "v1.3.3",
+      "releaseTag": "v1.3.4",
       "binaries": {
         "geni": {
-          "path": "geni-linux-386",
-          "sha256": "f307e060dc31c0e22012b7436c7e7502d76ba0b53f6668a686d6e36277037a96"
+          "path": "geni-linux-amd64",
+          "sha256": "da6ae719a68e817510a08628ec1a700ade992e0e1e63be684b6f80bb86f39f91"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/emilpriver/geni/releases/download/v1.3.4/geni-linux-arm64",
+      "sha256": "79a0df2c00628c6448c88648b2e754e6a7a97664ea3cfa5d3b4fe6e68b0c2628",
+      "size": 13822240,
+      "format": "binary",
+      "releaseTag": "v1.3.4",
+      "binaries": {
+        "geni": {
+          "path": "geni-linux-arm64",
+          "sha256": "79a0df2c00628c6448c88648b2e754e6a7a97664ea3cfa5d3b4fe6e68b0c2628"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/emilpriver/geni/releases/download/v1.3.4/geni-macos-amd64",
+      "sha256": "13fc73b95022cedc74a69a89ea98950f22b300dbfd1b0d5f92d5d0a952dda86c",
+      "size": 13737992,
+      "format": "binary",
+      "releaseTag": "v1.3.4",
+      "binaries": {
+        "geni": {
+          "path": "geni-macos-amd64",
+          "sha256": "13fc73b95022cedc74a69a89ea98950f22b300dbfd1b0d5f92d5d0a952dda86c"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/emilpriver/geni/releases/download/v1.3.3/geni-macos-arm64",
-      "sha256": "3befe3f2b5575b9d54b70c430e2bcc2624d7af295756f0ff93881953502284c9",
-      "size": 10319872,
+      "url": "https://github.com/emilpriver/geni/releases/download/v1.3.4/geni-macos-arm64",
+      "sha256": "3a3168836c306eb911e3651cca4cad39444ad00238676e97c28e456d4a30e8ae",
+      "size": 10993680,
       "format": "binary",
-      "releaseTag": "v1.3.3",
+      "releaseTag": "v1.3.4",
       "binaries": {
         "geni": {
           "path": "geni-macos-arm64",
-          "sha256": "3befe3f2b5575b9d54b70c430e2bcc2624d7af295756f0ff93881953502284c9"
+          "sha256": "3a3168836c306eb911e3651cca4cad39444ad00238676e97c28e456d4a30e8ae"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/emilpriver/geni/releases/download/v1.3.3/geni-windows-amd64",
-      "sha256": "476c85b1fb039fa6d5b4bf067d2947225b2d31db166ddd38bd5e1a02141b7d10",
-      "size": 13745664,
+      "url": "https://github.com/emilpriver/geni/releases/download/v1.3.4/geni-windows-amd64",
+      "sha256": "11484e393f32cd09076f6343abf98e0ede337308f48de93d12b8dee68f8f735f",
+      "size": 13946368,
       "format": "binary",
-      "releaseTag": "v1.3.3",
+      "releaseTag": "v1.3.4",
       "binaries": {
         "geni.exe": {
           "path": "geni-windows-amd64",
-          "sha256": "476c85b1fb039fa6d5b4bf067d2947225b2d31db166ddd38bd5e1a02141b7d10"
+          "sha256": "11484e393f32cd09076f6343abf98e0ede337308f48de93d12b8dee68f8f735f"
         }
       }
     }
