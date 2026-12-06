@@ -1,45 +1,71 @@
 {
   "schema": 1,
   "name": "sufr",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "repository": "TravisWheelerLab/sufr",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/TravisWheelerLab/sufr/releases/download/sufr-v0.8.0/sufr-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "20d0d3a63202b4d4b3f6acf01ee4e61bc56177c53ab113fa2ccfc22af0143f69",
-      "size": 1747528,
+      "url": "https://github.com/TravisWheelerLab/sufr/releases/download/sufr-v0.9.0/sufr-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "73fdaa3e65a796eca61aa2375f791f0ab63f0efc788274d48e85ca3abf90bbce",
+      "size": 1593657,
       "format": "tar.gz",
-      "releaseTag": "sufr-v0.8.0",
+      "releaseTag": "sufr-v0.9.0",
       "binaries": {
         "sufr": {
-          "path": "sufr",
-          "sha256": "77a1ee934528f057d55f482bf473c38ae1f2ddb3c39de24f37ff1b5269f3eb97"
+          "path": "sufr-x86_64-unknown-linux-gnu/sufr",
+          "sha256": "257e6e986dce1a67c912ccb4e239472e2fccfa8aa4959304b62b27e8eb652ed1"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/TravisWheelerLab/sufr/releases/download/sufr-v0.9.0/sufr-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "0f43838418f6859c965012a3da5590d151c136db256d887834b37b982ecf32eb",
+      "size": 1487059,
+      "format": "tar.gz",
+      "releaseTag": "sufr-v0.9.0",
+      "binaries": {
+        "sufr": {
+          "path": "sufr-aarch64-unknown-linux-gnu/sufr",
+          "sha256": "8bb54da210048879770c290f2de379b49c3318e8dceba594164ffdda2a7c1c06"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/TravisWheelerLab/sufr/releases/download/sufr-v0.8.0/sufr-x86_64-apple-darwin.tar.gz",
-      "sha256": "522c4a7b9bf8866034c173bb5e04e08605c40d89dbb7d029185b2d644eadcd51",
-      "size": 1677384,
+      "url": "https://github.com/TravisWheelerLab/sufr/releases/download/sufr-v0.9.0/sufr-x86_64-apple-darwin.tar.gz",
+      "sha256": "2afe0a618e3d6dcd8d1635ada1728e7f794f8ce2e13c4a49abcf19d4ccef8dc9",
+      "size": 1499744,
       "format": "tar.gz",
-      "releaseTag": "sufr-v0.8.0",
+      "releaseTag": "sufr-v0.9.0",
       "binaries": {
         "sufr": {
-          "path": "sufr",
-          "sha256": "1ba037153fab00d6dc703b1ddfac8cb2abb37ded1c6c19effed213702feba651"
+          "path": "sufr-x86_64-apple-darwin/sufr",
+          "sha256": "e4b2a5aa6d7f9e14bb7a0f1caf4336923136bf108105e278231e99116ac7e19b"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/TravisWheelerLab/sufr/releases/download/sufr-v0.9.0/sufr-aarch64-apple-darwin.tar.gz",
+      "sha256": "6a5b4b50911721b5bcfa289adeff28568e92f58d370b187b7169db8d97aa3785",
+      "size": 1381152,
+      "format": "tar.gz",
+      "releaseTag": "sufr-v0.9.0",
+      "binaries": {
+        "sufr": {
+          "path": "sufr-aarch64-apple-darwin/sufr",
+          "sha256": "65ae8bc39f823117191f4dadbc16f56aff8680917b5871191acf6ee4c38fe0bf"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/TravisWheelerLab/sufr/releases/download/sufr-v0.8.0/sufr-x86_64-pc-windows-msvc.zip",
-      "sha256": "11785a03a8fc4959938fa87dd8002cb2b00361c8639f3188413bf5f5c947158e",
-      "size": 1467520,
+      "url": "https://github.com/TravisWheelerLab/sufr/releases/download/sufr-v0.9.0/sufr-x86_64-pc-windows-msvc.zip",
+      "sha256": "516f0c7c4894379deb5547cfbeb24ff5f10d92e1e463327e06f6d5fbdcba8997",
+      "size": 1423348,
       "format": "zip",
-      "releaseTag": "sufr-v0.8.0",
+      "releaseTag": "sufr-v0.9.0",
       "binaries": {
         "sufr.exe": {
-          "path": "sufr.exe",
-          "sha256": "11d537c9d448b06a3e91b797a38f4935b49c6efc8722b9ab9d526cadb7d0fcdb"
+          "path": "sufr-x86_64-pc-windows-msvc/sufr.exe",
+          "sha256": "ead157967ecae09c1539e646a211d7efca0ee8eb5e9e8b160b11600bd1d99c84"
         }
       }
     }
