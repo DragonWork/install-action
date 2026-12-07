@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "brt",
+  "version": "0.3.6",
+  "repository": "jw/brt",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/jw/brt/releases/download/0.3.6/brt-0.3.6-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "26a8f5ec62abe8b74183e53e15f27209a7954d164df3bb0c8601f7dec4b2dbb7",
+      "size": 2487615,
+      "format": "tar.gz",
+      "releaseTag": "0.3.6",
+      "binaries": {
+        "brt": {
+          "path": "brt",
+          "sha256": "231cda69feb23c9210cee559ce7fe18ab97d32f8151037ab2fb2d4085f299594"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/jw/brt/releases/download/0.3.6/brt-0.3.6-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "1eb2c5edbb81db4b31f42da1d230aee7eda88476ca572350ea023ca77646c394",
+      "size": 2415427,
+      "format": "tar.gz",
+      "releaseTag": "0.3.6",
+      "binaries": {
+        "brt": {
+          "path": "brt",
+          "sha256": "ba6a9a3ffcc51fa31be012cd4511d22126218d20699dfbaa9c3a2d91f45a313d"
+        }
+      }
+    }
+  }
+}
