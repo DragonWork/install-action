@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "sticks",
-  "version": "0.6.0",
+  "version": "0.6.2",
   "repository": "mAmineChniti/sticks",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/mAmineChniti/sticks/releases/download/v0.6.0/sticks_0.6.0-1_amd64.deb",
-      "sha256": "e6575674036acd9a8bc4068d5f7759cd6e6955a90976a5ce480e0071e6fc4b1a",
-      "size": 1190992,
+      "url": "https://github.com/mAmineChniti/sticks/releases/download/v0.6.2/sticks_0.6.2-1_amd64.deb",
+      "sha256": "1b2b482e4cb4f953b7589d973157ceb36091cd617d22f9af068fda8788da58a1",
+      "size": 1190720,
       "format": "deb",
-      "releaseTag": "v0.6.0",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "sticks": {
           "path": "./usr/bin/sticks",
-          "sha256": "c5d4a0197ca8dac787bcb8ae72eaea396d5e8b571f838d1316eb81185498ba6c"
+          "sha256": "4935f3ac1c5ad7fd17f4e8440398f82ac1669fc5d28dc2d9515085c91bc5fef1"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/mAmineChniti/sticks/releases/download/v0.6.0/sticks-linux-aarch64",
-      "sha256": "1c2ff477c607f989caba83be1e64d634753b8650b4e729377b34ee864a3c02f5",
+      "url": "https://github.com/mAmineChniti/sticks/releases/download/v0.6.2/sticks-linux-aarch64",
+      "sha256": "f3cc202f33f84bab0021395681336a19c3ac5ff80404956f44723526e73644d5",
       "size": 3675152,
       "format": "binary",
-      "releaseTag": "v0.6.0",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "sticks": {
           "path": "sticks-linux-aarch64",
-          "sha256": "1c2ff477c607f989caba83be1e64d634753b8650b4e729377b34ee864a3c02f5"
+          "sha256": "f3cc202f33f84bab0021395681336a19c3ac5ff80404956f44723526e73644d5"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/mAmineChniti/sticks/releases/download/v0.6.0/sticks-macos-x86_64",
-      "sha256": "77447771cb0dccd4edf68b3e2b6c51844efdc6df1f0d58eb06f2b9747e72a293",
-      "size": 4639624,
+      "url": "https://github.com/mAmineChniti/sticks/releases/download/v0.6.2/sticks-macos-x86_64",
+      "sha256": "94819dff7bdad7dfb41905d01612ec3fdd0f38db0e04b3d41cb0009f2f286bd7",
+      "size": 4653424,
       "format": "binary",
-      "releaseTag": "v0.6.0",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "sticks": {
           "path": "sticks-macos-x86_64",
-          "sha256": "77447771cb0dccd4edf68b3e2b6c51844efdc6df1f0d58eb06f2b9747e72a293"
+          "sha256": "94819dff7bdad7dfb41905d01612ec3fdd0f38db0e04b3d41cb0009f2f286bd7"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/mAmineChniti/sticks/releases/download/v0.6.0/sticks-macos-aarch64",
-      "sha256": "d65cb0f1e0fd68720a6be9067c87728d8dc0aae40e63cb957372d2ef3e3862f5",
-      "size": 4362656,
+      "url": "https://github.com/mAmineChniti/sticks/releases/download/v0.6.2/sticks-macos-aarch64",
+      "sha256": "bb02851e6c09cf7047eb5359113ebd028cd0c11eef69a09b904fd555fd55ccb6",
+      "size": 4380928,
       "format": "binary",
-      "releaseTag": "v0.6.0",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "sticks": {
           "path": "sticks-macos-aarch64",
-          "sha256": "d65cb0f1e0fd68720a6be9067c87728d8dc0aae40e63cb957372d2ef3e3862f5"
+          "sha256": "bb02851e6c09cf7047eb5359113ebd028cd0c11eef69a09b904fd555fd55ccb6"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/mAmineChniti/sticks/releases/download/v0.6.0/sticks-windows-x86_64.exe",
-      "sha256": "b1764ab21979eb942871d145f1b824d6b06130333d7b8b13d0115159783d974f",
-      "size": 4072448,
+      "url": "https://github.com/mAmineChniti/sticks/releases/download/v0.6.2/sticks-windows-x86_64.exe",
+      "sha256": "9bc4994b8ecbe7db8f81c67e88104796ed2493ad581501e7f3f0b85b59295812",
+      "size": 4064256,
       "format": "binary",
-      "releaseTag": "v0.6.0",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "sticks.exe": {
           "path": "sticks-windows-x86_64.exe",
-          "sha256": "b1764ab21979eb942871d145f1b824d6b06130333d7b8b13d0115159783d974f"
+          "sha256": "9bc4994b8ecbe7db8f81c67e88104796ed2493ad581501e7f3f0b85b59295812"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/mAmineChniti/sticks/releases/download/v0.6.0/sticks-windows-aarch64.exe",
-      "sha256": "1271b2ca9cb8774799edb3958ffad36d00caff5ce20cf39eb46d618874ebf1b3",
-      "size": 3479552,
+      "url": "https://github.com/mAmineChniti/sticks/releases/download/v0.6.2/sticks-windows-aarch64.exe",
+      "sha256": "a6cae2da029c32cfad979d642d950cb8894e66f59cdbfdf5c8433428d0381827",
+      "size": 3470848,
       "format": "binary",
-      "releaseTag": "v0.6.0",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "sticks.exe": {
           "path": "sticks-windows-aarch64.exe",
-          "sha256": "1271b2ca9cb8774799edb3958ffad36d00caff5ce20cf39eb46d618874ebf1b3"
+          "sha256": "a6cae2da029c32cfad979d642d950cb8894e66f59cdbfdf5c8433428d0381827"
         }
       }
     }
