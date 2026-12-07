@@ -1,19 +1,45 @@
 {
   "schema": 1,
   "name": "git-mit",
-  "version": "6.6.1",
+  "version": "6.6.2",
   "repository": "PurpleBooth/git-mit",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/PurpleBooth/git-mit/releases/download/v6.6.1/git-mit-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "v6.6.1",
-      "sha256": "4ad845eabc2ca85e6d300ffa1b5dce50b69908cd3c3aa1ba7ff8dea71741e11b",
-      "size": 4475904,
+    "linux-x64": {
+      "url": "https://github.com/PurpleBooth/git-mit/releases/download/v6.6.2/git-mit-x86_64-unknown-linux-gnu",
+      "sha256": "fd5a0c5a8fc134fc7a3aadf9b809a66167c98eb6b695514b430bb31a0795c6c0",
+      "size": 5137424,
       "format": "binary",
+      "releaseTag": "v6.6.2",
+      "binaries": {
+        "git-mit": {
+          "path": "git-mit-x86_64-unknown-linux-gnu",
+          "sha256": "fd5a0c5a8fc134fc7a3aadf9b809a66167c98eb6b695514b430bb31a0795c6c0"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/PurpleBooth/git-mit/releases/download/v6.6.2/git-mit-aarch64-apple-darwin",
+      "sha256": "6b3bb5556fa7f3ee3f0a9dfdc624deeeede9b35e2509eb7ba4578eba823233d4",
+      "size": 4159504,
+      "format": "binary",
+      "releaseTag": "v6.6.2",
+      "binaries": {
+        "git-mit": {
+          "path": "git-mit-aarch64-apple-darwin",
+          "sha256": "6b3bb5556fa7f3ee3f0a9dfdc624deeeede9b35e2509eb7ba4578eba823233d4"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/PurpleBooth/git-mit/releases/download/v6.6.2/git-mit-x86_64-pc-windows-msvc.exe",
+      "sha256": "b2737e79d0f295ed1c6ddbf29ebe88022f092eeb4b83125993629c5f5204e971",
+      "size": 4501504,
+      "format": "binary",
+      "releaseTag": "v6.6.2",
       "binaries": {
         "git-mit.exe": {
           "path": "git-mit-x86_64-pc-windows-msvc.exe",
-          "sha256": "4ad845eabc2ca85e6d300ffa1b5dce50b69908cd3c3aa1ba7ff8dea71741e11b"
+          "sha256": "b2737e79d0f295ed1c6ddbf29ebe88022f092eeb4b83125993629c5f5204e971"
         }
       }
     }
