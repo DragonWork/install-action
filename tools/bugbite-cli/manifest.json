@@ -1,32 +1,45 @@
 {
   "schema": 1,
   "name": "bugbite-cli",
-  "version": "0.0.15",
+  "version": "0.0.17",
   "repository": "radhermit/bugbite",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/radhermit/bugbite/releases/download/bugbite-cli-0.0.15/bugbite-cli-0.0.15-x86_64-unknown-linux-musl.tar.xz",
-      "releaseTag": "bugbite-cli-0.0.15",
-      "sha256": "4e92508983b5cf7cfdff4abfe4fc10a3fbf49bcbbaebd83d4cdbc39377de2907",
-      "size": 3469516,
+      "url": "https://github.com/radhermit/bugbite/releases/download/bugbite-cli-0.0.17/bugbite-cli-0.0.17-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "a751e1a9960748d03f582ccea796eacfe2123de6c25793c9b0b7b0f1ce6c4ac9",
+      "size": 3797304,
       "format": "tar.xz",
+      "releaseTag": "bugbite-cli-0.0.17",
       "binaries": {
         "bite": {
           "path": "bite",
-          "sha256": "7909eac9862a2cf3a3b9b486e47815309768ca99dd918ab9846b4ff118ea2c48"
+          "sha256": "c149f29b1cb7bc5b62d734a4b3b409786034faa9fca0db8d4fded2846a41a8dd"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/radhermit/bugbite/releases/download/bugbite-cli-0.0.15/bugbite-cli-0.0.15-aarch64-unknown-linux-musl.tar.xz",
-      "releaseTag": "bugbite-cli-0.0.15",
-      "sha256": "2894b75afd5aabbb31e980ffc3d8004075d7874b5ebd62684ab7e83a92812922",
-      "size": 3017580,
+      "url": "https://github.com/radhermit/bugbite/releases/download/bugbite-cli-0.0.17/bugbite-cli-0.0.17-aarch64-unknown-linux-musl.tar.xz",
+      "sha256": "badb53ce0c93f1a32e9192426b5b0f446c822e4c50596a5e2f234d1d050bc3cc",
+      "size": 3290040,
       "format": "tar.xz",
+      "releaseTag": "bugbite-cli-0.0.17",
       "binaries": {
         "bite": {
           "path": "bite",
-          "sha256": "e2aa8dd620c5f0edf84fa134266858e7e6f69872541e6688b104a0f1a06da040"
+          "sha256": "7aa35a234ceb3283f80e420355e852d3b9352cf1b1897f41090830564b46a4ac"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/radhermit/bugbite/releases/download/bugbite-cli-0.0.17/bugbite-cli-0.0.17-macos.zip",
+      "sha256": "9095edd61d6f61592ba1d62f8160a8694719bbe7490d79777b56d4ff0e854c45",
+      "size": 4756875,
+      "format": "zip",
+      "releaseTag": "bugbite-cli-0.0.17",
+      "binaries": {
+        "bite": {
+          "path": "bite",
+          "sha256": "394abaf309202241e81de438861e8686373b4d31f23151b417c04e002693f6f2"
         }
       }
     }
