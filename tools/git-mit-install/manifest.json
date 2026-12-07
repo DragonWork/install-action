@@ -1,19 +1,45 @@
 {
   "schema": 1,
   "name": "git-mit-install",
-  "version": "6.6.1",
+  "version": "6.6.2",
   "repository": "PurpleBooth/git-mit",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/PurpleBooth/git-mit/releases/download/v6.6.1/git-mit-install-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "v6.6.1",
-      "sha256": "2d06a093bb79eca43c379fa83d4a454ebb8998db3d58f1247ce832d4d5a106a3",
-      "size": 2881024,
+    "linux-x64": {
+      "url": "https://github.com/PurpleBooth/git-mit/releases/download/v6.6.2/git-mit-install-x86_64-unknown-linux-gnu",
+      "sha256": "8af0c7281e96c2f75437e396272ec4e911ac92c7564adcb9adc137940359d2e9",
+      "size": 3289728,
       "format": "binary",
+      "releaseTag": "v6.6.2",
+      "binaries": {
+        "git-mit-install": {
+          "path": "git-mit-install-x86_64-unknown-linux-gnu",
+          "sha256": "8af0c7281e96c2f75437e396272ec4e911ac92c7564adcb9adc137940359d2e9"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/PurpleBooth/git-mit/releases/download/v6.6.2/git-mit-install-aarch64-apple-darwin",
+      "sha256": "4f033ede345a87438a5d3ee595949aabd29666e0d1a70616509239f0a7677870",
+      "size": 2633584,
+      "format": "binary",
+      "releaseTag": "v6.6.2",
+      "binaries": {
+        "git-mit-install": {
+          "path": "git-mit-install-aarch64-apple-darwin",
+          "sha256": "4f033ede345a87438a5d3ee595949aabd29666e0d1a70616509239f0a7677870"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/PurpleBooth/git-mit/releases/download/v6.6.2/git-mit-install-x86_64-pc-windows-msvc.exe",
+      "sha256": "d62364d0bd980ac8887fae86ad531660c4349d3797151eeecae9b60228af9787",
+      "size": 2883072,
+      "format": "binary",
+      "releaseTag": "v6.6.2",
       "binaries": {
         "git-mit-install.exe": {
           "path": "git-mit-install-x86_64-pc-windows-msvc.exe",
-          "sha256": "2d06a093bb79eca43c379fa83d4a454ebb8998db3d58f1247ce832d4d5a106a3"
+          "sha256": "d62364d0bd980ac8887fae86ad531660c4349d3797151eeecae9b60228af9787"
         }
       }
     }
