@@ -1,19 +1,45 @@
 {
   "schema": 1,
   "name": "git-mit-config",
-  "version": "6.6.1",
+  "version": "6.6.2",
   "repository": "PurpleBooth/git-mit",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/PurpleBooth/git-mit/releases/download/v6.6.1/git-mit-config-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "v6.6.1",
-      "sha256": "f57df0bd664fae008c01cf101982c66c286049c6815cd1fdc7b9dd34d83a7e0d",
-      "size": 4912640,
+    "linux-x64": {
+      "url": "https://github.com/PurpleBooth/git-mit/releases/download/v6.6.2/git-mit-config-x86_64-unknown-linux-gnu",
+      "sha256": "6baa9a0913dbb2398b4e079f6a05b8f97f5980e34d9f19b2db906e7062d0e84c",
+      "size": 5650216,
       "format": "binary",
+      "releaseTag": "v6.6.2",
+      "binaries": {
+        "git-mit-config": {
+          "path": "git-mit-config-x86_64-unknown-linux-gnu",
+          "sha256": "6baa9a0913dbb2398b4e079f6a05b8f97f5980e34d9f19b2db906e7062d0e84c"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/PurpleBooth/git-mit/releases/download/v6.6.2/git-mit-config-aarch64-apple-darwin",
+      "sha256": "bc1d27bcf413c183dd8e380f1855c0e753e51dda144d8cdab2440764aab3d7fb",
+      "size": 4623552,
+      "format": "binary",
+      "releaseTag": "v6.6.2",
+      "binaries": {
+        "git-mit-config": {
+          "path": "git-mit-config-aarch64-apple-darwin",
+          "sha256": "bc1d27bcf413c183dd8e380f1855c0e753e51dda144d8cdab2440764aab3d7fb"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/PurpleBooth/git-mit/releases/download/v6.6.2/git-mit-config-x86_64-pc-windows-msvc.exe",
+      "sha256": "0519e1c2731f4b714abc6ca41dfab356f66f295f18b43ac71cb8896bccb088a4",
+      "size": 4934656,
+      "format": "binary",
+      "releaseTag": "v6.6.2",
       "binaries": {
         "git-mit-config.exe": {
           "path": "git-mit-config-x86_64-pc-windows-msvc.exe",
-          "sha256": "f57df0bd664fae008c01cf101982c66c286049c6815cd1fdc7b9dd34d83a7e0d"
+          "sha256": "0519e1c2731f4b714abc6ca41dfab356f66f295f18b43ac71cb8896bccb088a4"
         }
       }
     }
