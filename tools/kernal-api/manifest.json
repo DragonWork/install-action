@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "kernal-api",
-  "version": "0.1.46",
+  "version": "0.1.47",
   "repository": "forge-ci/kernal-api",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/forge-ci/kernal-api/releases/download/v0.1.46/kernal-symbolize-x86_64-unknown-linux-gnu",
-      "sha256": "c36a5c0e8c648705a680572e77b753fb52fa079e1e4f6355a57a9128280b6151",
-      "size": 4258312,
+      "url": "https://github.com/forge-ci/kernal-api/releases/download/v0.1.47/kernal-symbolize-x86_64-unknown-linux-gnu",
+      "sha256": "4e0a4d04b0c880350be1614081386f516a818496cd1cf81032abc26eaf47fce3",
+      "size": 4256792,
       "format": "binary",
-      "releaseTag": "v0.1.46",
+      "releaseTag": "v0.1.47",
       "binaries": {
         "kernal-symbolize": {
           "path": "kernal-symbolize-x86_64-unknown-linux-gnu",
-          "sha256": "c36a5c0e8c648705a680572e77b753fb52fa079e1e4f6355a57a9128280b6151"
+          "sha256": "4e0a4d04b0c880350be1614081386f516a818496cd1cf81032abc26eaf47fce3"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/forge-ci/kernal-api/releases/download/v0.1.46/kernal-symbolize-aarch64-unknown-linux-gnu",
-      "sha256": "113b38a90a8fe0cab8115664fb8648853e8afc7deaeb1ea44c206363b9ad4c7d",
-      "size": 4162600,
+      "url": "https://github.com/forge-ci/kernal-api/releases/download/v0.1.47/kernal-symbolize-aarch64-unknown-linux-gnu",
+      "sha256": "f9ea085427ef9e6b0fe58092292de1de885610df7a51534156de529dbc5c8e3e",
+      "size": 4162832,
       "format": "binary",
-      "releaseTag": "v0.1.46",
+      "releaseTag": "v0.1.47",
       "binaries": {
         "kernal-symbolize": {
           "path": "kernal-symbolize-aarch64-unknown-linux-gnu",
-          "sha256": "113b38a90a8fe0cab8115664fb8648853e8afc7deaeb1ea44c206363b9ad4c7d"
+          "sha256": "f9ea085427ef9e6b0fe58092292de1de885610df7a51534156de529dbc5c8e3e"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/forge-ci/kernal-api/releases/download/v0.1.46/kernal-symbolize-x86_64-apple-darwin",
-      "sha256": "a2d1048d20238b5ecc490f10e7b686dd02ad1d207b81bebc63f0da6dc033bb09",
-      "size": 4174408,
+      "url": "https://github.com/forge-ci/kernal-api/releases/download/v0.1.47/kernal-symbolize-x86_64-apple-darwin",
+      "sha256": "b052088ec03cb4c70fc5089a3bd2ccdd0aa9e88571b13d5bd7fa58f6391a7d42",
+      "size": 4181192,
       "format": "binary",
-      "releaseTag": "v0.1.46",
+      "releaseTag": "v0.1.47",
       "binaries": {
         "kernal-symbolize": {
           "path": "kernal-symbolize-x86_64-apple-darwin",
-          "sha256": "a2d1048d20238b5ecc490f10e7b686dd02ad1d207b81bebc63f0da6dc033bb09"
+          "sha256": "b052088ec03cb4c70fc5089a3bd2ccdd0aa9e88571b13d5bd7fa58f6391a7d42"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/forge-ci/kernal-api/releases/download/v0.1.46/kernal-symbolize-aarch64-apple-darwin",
-      "sha256": "21edbf60a3ea8a7febc16139ac72232f27afe369ba92b98ee0f38b1c8994bdbc",
-      "size": 3927504,
+      "url": "https://github.com/forge-ci/kernal-api/releases/download/v0.1.47/kernal-symbolize-aarch64-apple-darwin",
+      "sha256": "e2d36ca0bd2aae03f81579a9b10bcd5aa730c7ebdf155e4e7f2a921f27543777",
+      "size": 3929296,
       "format": "binary",
-      "releaseTag": "v0.1.46",
+      "releaseTag": "v0.1.47",
       "binaries": {
         "kernal-symbolize": {
           "path": "kernal-symbolize-aarch64-apple-darwin",
-          "sha256": "21edbf60a3ea8a7febc16139ac72232f27afe369ba92b98ee0f38b1c8994bdbc"
+          "sha256": "e2d36ca0bd2aae03f81579a9b10bcd5aa730c7ebdf155e4e7f2a921f27543777"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/forge-ci/kernal-api/releases/download/v0.1.46/kernal-symbolize-x86_64-pc-windows-msvc.exe",
-      "sha256": "fd455a4f637c99ca6ed9f7267bf92a58f0e9c2e76b2a9c209992c46d693cd6b2",
-      "size": 3270656,
+      "url": "https://github.com/forge-ci/kernal-api/releases/download/v0.1.47/kernal-symbolize-x86_64-pc-windows-msvc.exe",
+      "sha256": "9ebe28bfeaf810b69a9c916358cbc24f89a274cdbe1662cfedb0f9aa954d5190",
+      "size": 3270144,
       "format": "binary",
-      "releaseTag": "v0.1.46",
+      "releaseTag": "v0.1.47",
       "binaries": {
         "kernal-symbolize.exe": {
           "path": "kernal-symbolize-x86_64-pc-windows-msvc.exe",
-          "sha256": "fd455a4f637c99ca6ed9f7267bf92a58f0e9c2e76b2a9c209992c46d693cd6b2"
+          "sha256": "9ebe28bfeaf810b69a9c916358cbc24f89a274cdbe1662cfedb0f9aa954d5190"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/forge-ci/kernal-api/releases/download/v0.1.46/kernal-symbolize-aarch64-pc-windows-msvc.exe",
-      "sha256": "fbf23c321505fb38eee29c82230383456d001e8720e603fc44035c2cb7baa3e9",
+      "url": "https://github.com/forge-ci/kernal-api/releases/download/v0.1.47/kernal-symbolize-aarch64-pc-windows-msvc.exe",
+      "sha256": "f3ffc07df7168dcdaa7c8ebe2683ca970e10defcd5eb5a2136c0ed31f0707a10",
       "size": 2718720,
       "format": "binary",
-      "releaseTag": "v0.1.46",
+      "releaseTag": "v0.1.47",
       "binaries": {
         "kernal-symbolize.exe": {
           "path": "kernal-symbolize-aarch64-pc-windows-msvc.exe",
-          "sha256": "fbf23c321505fb38eee29c82230383456d001e8720e603fc44035c2cb7baa3e9"
+          "sha256": "f3ffc07df7168dcdaa7c8ebe2683ca970e10defcd5eb5a2136c0ed31f0707a10"
         }
       }
     }
