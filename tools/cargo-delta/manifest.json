@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "cargo-delta",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "repository": "tekian/cargo-delta",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/tekian/cargo-delta/releases/download/v0.5.0/cargo-delta-x86_64-unknown-linux-gnu.tar.gz",
-      "releaseTag": "v0.5.0",
-      "sha256": "d1d330bf209a494145bd19a62fe59d97767b593415e1c41d160307dad2dde75f",
-      "size": 1675132,
+      "url": "https://github.com/tekian/cargo-delta/releases/download/v0.5.1/cargo-delta-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "3ef2cfa37f50c306eacfabe6658dfeb992e2a7bcc9c56a362331a19888532db8",
+      "size": 1675091,
       "format": "tar.gz",
+      "releaseTag": "v0.5.1",
       "binaries": {
         "cargo-delta": {
           "path": "cargo-delta",
-          "sha256": "218ac3d1c0882039bfa944010caca88fef1f6be2c0ad2209f136d72fbc47c145"
+          "sha256": "e4dd056f2a3df0c5eb324b586799fb1b35be6a6dc41d8a7176ff2e2b7ebd1e47"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/tekian/cargo-delta/releases/download/v0.5.0/cargo-delta-aarch64-unknown-linux-gnu.tar.gz",
-      "releaseTag": "v0.5.0",
-      "sha256": "61e648999b954036ea64bc74baeaddb9ecd0641f800094248d540f182adb67ff",
-      "size": 1567009,
+      "url": "https://github.com/tekian/cargo-delta/releases/download/v0.5.1/cargo-delta-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "039dc60af97c3dcbbada3ef3816c544489fa92115099b0bc9f5ad7d4acc0b25d",
+      "size": 1567258,
       "format": "tar.gz",
+      "releaseTag": "v0.5.1",
       "binaries": {
         "cargo-delta": {
           "path": "cargo-delta",
-          "sha256": "b2225180322939df22e15e33898f95f5c66f00a4f551ec6822a0228a8a54b15f"
+          "sha256": "eac6602e05c8a859bcb552d5f3a85d8559f9a6a427c92ec1f35422b576d2d4b8"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/tekian/cargo-delta/releases/download/v0.5.0/cargo-delta-x86_64-apple-darwin.tar.gz",
-      "releaseTag": "v0.5.0",
-      "sha256": "1fefc4536c55ca8bea45fd3c51eacf348a00e82b946b6d1eed1bb06a43f3c235",
-      "size": 1614745,
+      "url": "https://github.com/tekian/cargo-delta/releases/download/v0.5.1/cargo-delta-x86_64-apple-darwin.tar.gz",
+      "sha256": "64a449dd0c28768c66296aebf98422a2fd492c9e6391c91bbd129eb880aad183",
+      "size": 1614892,
       "format": "tar.gz",
+      "releaseTag": "v0.5.1",
       "binaries": {
         "cargo-delta": {
           "path": "cargo-delta",
-          "sha256": "20a3d517d82fc9b227799296d3bc55fe608ffdb7db9df80e02be50a077bca3b2"
+          "sha256": "40184774543815c2dcaaff3532160e2d2e44b9d9937f8f355719cd3e40fb3ff1"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/tekian/cargo-delta/releases/download/v0.5.0/cargo-delta-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v0.5.0",
-      "sha256": "67ca698cb6bf6cdac9f2d087182a3ce60012973e2b968d49f7081555cf510279",
-      "size": 1509613,
+      "url": "https://github.com/tekian/cargo-delta/releases/download/v0.5.1/cargo-delta-aarch64-apple-darwin.tar.gz",
+      "sha256": "3bc03b121a85528c8ec677f7494ed65313544c9cb4b8ee1a037250e6c361a21c",
+      "size": 1509438,
       "format": "tar.gz",
+      "releaseTag": "v0.5.1",
       "binaries": {
         "cargo-delta": {
           "path": "cargo-delta",
-          "sha256": "5dd94b76dd656d2e00c4fca25e70054e038d7c566e3189f667dc391db34324de"
+          "sha256": "9642f5ff3cb35397c733db11f7fa9d80264aade9112249c80f133510f8daed87"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/tekian/cargo-delta/releases/download/v0.5.0/cargo-delta-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v0.5.0",
-      "sha256": "0be6345c2c85c300779367b85f6c9115a7fdb132578b6fe5966a9d1cfae82d35",
-      "size": 1460676,
+      "url": "https://github.com/tekian/cargo-delta/releases/download/v0.5.1/cargo-delta-x86_64-pc-windows-msvc.zip",
+      "sha256": "3d8f4f8fd2c3023818ea2799c3af9188b65ea5a274bd4543a001b157f4e3742f",
+      "size": 1461810,
       "format": "zip",
+      "releaseTag": "v0.5.1",
       "binaries": {
         "cargo-delta.exe": {
           "path": "cargo-delta.exe",
-          "sha256": "3d8f32abfcd1bcf892d52832cefa9ae8825d5a14cda74cf354909e5a07868eb4"
+          "sha256": "22d2271166f32795b78939b5ddf400baa7d71f975613623f33610f426c9eee7d"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/tekian/cargo-delta/releases/download/v0.5.0/cargo-delta-aarch64-pc-windows-msvc.zip",
-      "releaseTag": "v0.5.0",
-      "sha256": "9b1015432de8c2a172077c50a5b8549b0d5c093eb462b72088b948d4747efeef",
-      "size": 1357734,
+      "url": "https://github.com/tekian/cargo-delta/releases/download/v0.5.1/cargo-delta-aarch64-pc-windows-msvc.zip",
+      "sha256": "7cb68a5fec257bed8f78818fd076f995812148c8299e6d7bf9b10a75ac08155b",
+      "size": 1358367,
       "format": "zip",
+      "releaseTag": "v0.5.1",
       "binaries": {
         "cargo-delta.exe": {
           "path": "cargo-delta.exe",
-          "sha256": "520786166d85f6ec0de86056fd6247a9d443af0c157efa94a2b8a6dbe24f8d62"
+          "sha256": "0d2b99c29578eb78130d96572943f8b40182a4002ebaa9164d08b18a6f648e85"
         }
       }
     }
