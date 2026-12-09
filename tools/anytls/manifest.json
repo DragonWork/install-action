@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "name": "anytls",
+  "version": "0.5.4",
+  "repository": "ssrlive/anytls-rs",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.4/anytls-x86_64-unknown-linux-musl.zip",
+      "sha256": "ddb18cac5f344dbcce8b4efcf16b35db895c03a90bd45ba5a01fa8fc65736241",
+      "size": 8644263,
+      "format": "zip",
+      "releaseTag": "v0.5.4",
+      "binaries": {
+        "anytls-client": {
+          "path": "anytls-client",
+          "sha256": "b50633d3f86c1fb737000461a9784d323754dc97157d11397985a57710d8cd12"
+        },
+        "anytls-server": {
+          "path": "anytls-server",
+          "sha256": "c140adcf5296acbd1b6179b41f06b4f2fd3ec122d05a1bd4121b05bfe065014b"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.4/anytls-aarch64-unknown-linux-gnu.zip",
+      "sha256": "495b1b69738094f5b40b2662c2b15c67dafe082bfeec6db9c5c85a00704624e8",
+      "size": 7988045,
+      "format": "zip",
+      "releaseTag": "v0.5.4",
+      "binaries": {
+        "anytls-client": {
+          "path": "anytls-client",
+          "sha256": "3bb5b8a96a05faf53de40ee6dc4d2412a90730bed07f584300bd910c0b62a84a"
+        },
+        "anytls-server": {
+          "path": "anytls-server",
+          "sha256": "cda4e8c5503d7642275a205960978d107676cbf247c197b2e73301cfb28489a3"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.4/anytls-x86_64-apple-darwin.zip",
+      "sha256": "350c4926cf9115f1ce121793793e6ac12a8e72191fbf1ea38c276617df532811",
+      "size": 7959428,
+      "format": "zip",
+      "releaseTag": "v0.5.4",
+      "binaries": {
+        "anytls-client": {
+          "path": "anytls-client",
+          "sha256": "f58fff4fb4348e1cf0172e057bf2957c03fd2344fb39cdd86ac6b6133ec1fea2"
+        },
+        "anytls-server": {
+          "path": "anytls-server",
+          "sha256": "292e75183dd0fbfa4330faef0279bdb9e53a857fef6d69e43cca86238c4e4cd4"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.4/anytls-aarch64-apple-darwin.zip",
+      "sha256": "26cd6ce7b1a1484723f51014f3d79263e445b7dc949452c2be5b2328258f7bad",
+      "size": 7506728,
+      "format": "zip",
+      "releaseTag": "v0.5.4",
+      "binaries": {
+        "anytls-client": {
+          "path": "anytls-client",
+          "sha256": "685b3d651fcabaaa83348226ca3f66d5ba84d45855522cb15b68be0284a195ca"
+        },
+        "anytls-server": {
+          "path": "anytls-server",
+          "sha256": "a7efe8ea730427c5129aeecd8ae41fa2a5acd5f19bf6856a3ec1c5b1dedc90cc"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.4/anytls-x86_64-pc-windows-msvc.zip",
+      "sha256": "435d87411b048081f831d40db50234132670e6eb4b12c60044d02defb52e8b93",
+      "size": 6463766,
+      "format": "zip",
+      "releaseTag": "v0.5.4",
+      "binaries": {
+        "anytls-client.exe": {
+          "path": "anytls-client.exe",
+          "sha256": "91f67c157d4b7bc2909fd6ff2f4b15341a498c8c85e497a434a1a4f8b2394f78"
+        },
+        "anytls-server.exe": {
+          "path": "anytls-server.exe",
+          "sha256": "6fa8e8d1508649570748f36f1ae190cfa2f7acd94aacf36064c8d6a665325e04"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.4/anytls-aarch64-pc-windows-msvc.zip",
+      "sha256": "b20cfc19ec2016c603fe5c35f7d969ca342cee29ac1527bdfc42a9e99f518e75",
+      "size": 6238958,
+      "format": "zip",
+      "releaseTag": "v0.5.4",
+      "binaries": {
+        "anytls-client.exe": {
+          "path": "anytls-client.exe",
+          "sha256": "dd5c9fe5dce5b92d363cc15b7ea25cef76ac09be16be6304b4de9aa0c098f366"
+        },
+        "anytls-server.exe": {
+          "path": "anytls-server.exe",
+          "sha256": "1fe36fe3cec1d34f95aeae980ef03a46dbd889c83970751621fde8cceba97187"
+        }
+      }
+    }
+  }
+}
