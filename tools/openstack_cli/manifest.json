@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "openstack_cli",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "repository": "gtema/openstack",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/gtema/openstack/releases/download/v0.14.0/openstack_cli-x86_64-unknown-linux-musl.tar.xz",
-      "sha256": "d9452eb22349bb940d1f5180a5595bf97dab6574dd06b3ea994e0bbde3a3757a",
-      "size": 21560908,
+      "url": "https://github.com/gtema/openstack/releases/download/v0.15.0/openstack_cli-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "d9da4baeae08abc5e0a269675072dcbac15d2bdc5e548cdd6affa4a5c504f8bc",
+      "size": 22342724,
       "format": "tar.xz",
-      "releaseTag": "v0.14.0",
+      "releaseTag": "v0.15.0",
       "binaries": {
         "osc": {
           "path": "openstack_cli-x86_64-unknown-linux-musl/osc",
-          "sha256": "3609e43188cf3b493bda32ae423c38963bf54057f6f46350d67f4b90e355babe"
+          "sha256": "ac36efdf3871b77e7422e2ec137ba6021d61168a70eb923fda4edb845d940cce"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/gtema/openstack/releases/download/v0.14.0/openstack_cli-aarch64-unknown-linux-gnu.tar.xz",
-      "sha256": "6793a97f121ad4920935c402c902597dc4ff94e8edaefd6b1329fa9d483eb9bd",
-      "size": 18899492,
+      "url": "https://github.com/gtema/openstack/releases/download/v0.15.0/openstack_cli-aarch64-unknown-linux-gnu.tar.xz",
+      "sha256": "c4c1f4b8979fa68beab606a30e407352446ae160ef73fd0fb0df2a418449be24",
+      "size": 19686648,
       "format": "tar.xz",
-      "releaseTag": "v0.14.0",
+      "releaseTag": "v0.15.0",
       "binaries": {
         "osc": {
           "path": "openstack_cli-aarch64-unknown-linux-gnu/osc",
-          "sha256": "5e7e29b92369c4daff9f326fb1db3924cce4d37dcb0b9925385ebbc1da3d8629"
+          "sha256": "f25ebd603198c286e3d2b81a05cfb8c8a25396a9c393cecd23ec9b5b537e0d98"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/gtema/openstack/releases/download/v0.14.0/openstack_cli-x86_64-apple-darwin.tar.xz",
-      "sha256": "1e18d440e735b815627058ca63282fa80271265f5bfc69d53f4f847c8a63ba04",
-      "size": 19711556,
+      "url": "https://github.com/gtema/openstack/releases/download/v0.15.0/openstack_cli-x86_64-apple-darwin.tar.xz",
+      "sha256": "e038df26e13dcdfd54106f07deb72b0926a59847bfe60e7a89750fc5eb03424f",
+      "size": 20614272,
       "format": "tar.xz",
-      "releaseTag": "v0.14.0",
+      "releaseTag": "v0.15.0",
       "binaries": {
         "osc": {
           "path": "openstack_cli-x86_64-apple-darwin/osc",
-          "sha256": "d9b9d262475c8719f557764efc85b9d335614aaf4d88fe330327189c95a233c1"
+          "sha256": "025164c709f16039a2050fd74bb05328f82341d0e96c273f511a1c9bb17ae208"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/gtema/openstack/releases/download/v0.14.0/openstack_cli-aarch64-apple-darwin.tar.xz",
-      "sha256": "740477436f2d49efc6bcd72219b1721235501edd3925455bdc4bfd78d27e4917",
-      "size": 18022248,
+      "url": "https://github.com/gtema/openstack/releases/download/v0.15.0/openstack_cli-aarch64-apple-darwin.tar.xz",
+      "sha256": "57d9e56d0a5ca687d2e6083a46aa081be3839d0fc83042949878e7de1808541b",
+      "size": 18722292,
       "format": "tar.xz",
-      "releaseTag": "v0.14.0",
+      "releaseTag": "v0.15.0",
       "binaries": {
         "osc": {
           "path": "openstack_cli-aarch64-apple-darwin/osc",
-          "sha256": "d07000dcff86f830cd87ac53b7a3cf8c1cd92ce5f6f7c2cff011f42cf236d0f4"
+          "sha256": "f4ab446a8dcb166cf89cad279549ffc72aa989192e2cdc5cc6ace317e122d82f"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/gtema/openstack/releases/download/v0.14.0/openstack_cli-x86_64-pc-windows-msvc.zip",
-      "sha256": "48abc097a2f48886550d4b2ed8619e2f22ccb6afbdf147d37cbe5e0aa3af1861",
-      "size": 36708176,
+      "url": "https://github.com/gtema/openstack/releases/download/v0.15.0/openstack_cli-x86_64-pc-windows-msvc.zip",
+      "sha256": "443d619613a602022965923096e601ba540342539bfa96fc61c0fdb99f8750e5",
+      "size": 38696570,
       "format": "zip",
-      "releaseTag": "v0.14.0",
+      "releaseTag": "v0.15.0",
       "binaries": {
         "osc.exe": {
           "path": "osc.exe",
-          "sha256": "9a75e8d97dbcb4ed71e362c684be09c37844763a5fb6e5d62decce21e03eb354"
+          "sha256": "5bd858cf0eabc40488ff8e86789e76a3d5f4aebd44db2855a86b5e39a65df86e"
         }
       }
     }
