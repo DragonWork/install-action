@@ -1,84 +1,58 @@
 {
   "schema": 1,
   "name": "purecrypto",
-  "version": "0.10.8",
+  "version": "0.10.9",
   "repository": "KarpelesLab/purecrypto",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/KarpelesLab/purecrypto/releases/download/v0.10.8/purecrypto-v0.10.8-linux-x86_64.tar.gz",
-      "sha256": "88a62aa5d8ccbca7e02a425293d62749e9a23ae30350122d563887ca06997c26",
-      "size": 12416905,
+      "url": "https://github.com/KarpelesLab/purecrypto/releases/download/v0.10.9/purecrypto-v0.10.9-linux-x86_64.tar.gz",
+      "sha256": "b4e7701d3e414dcb918497a21510ab802c7972ee2be34a99f5bbe736899216a4",
+      "size": 12893922,
       "format": "tar.gz",
-      "releaseTag": "v0.10.8",
+      "releaseTag": "v0.10.9",
       "binaries": {
         "purecrypto": {
           "path": "./bin/purecrypto",
-          "sha256": "84b20af2a5316de99ef43af8ea621be854d56780c82f3f204021fb5bc12ee76f"
+          "sha256": "b465c8f339004e9ece1abef3c50a584b32d84def239d84cf50851014c4f60c1d"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/KarpelesLab/purecrypto/releases/download/v0.10.8/purecrypto-v0.10.8-linux-aarch64.tar.gz",
-      "sha256": "6156bf1adf9bc63d6b763e80229cbfdeb0c424f8aa791ac84be4cb0b2b7cee48",
-      "size": 11166686,
+      "url": "https://github.com/KarpelesLab/purecrypto/releases/download/v0.10.9/purecrypto-v0.10.9-linux-aarch64.tar.gz",
+      "sha256": "81fcef370fe2b3b55c9160dcac066847c8b67532bf299e74bcb2285ae585fed3",
+      "size": 11626413,
       "format": "tar.gz",
-      "releaseTag": "v0.10.8",
+      "releaseTag": "v0.10.9",
       "binaries": {
         "purecrypto": {
           "path": "./bin/purecrypto",
-          "sha256": "a9daa207c86c2608f2093bdfc9773f3720fb827aa77a60566f1b455bd0c82552"
-        }
-      }
-    },
-    "darwin-x64": {
-      "url": "https://github.com/KarpelesLab/purecrypto/releases/download/v0.10.8/purecrypto-v0.10.8-macos-universal.tar.gz",
-      "sha256": "3b4f183c89603ebc3c6c6a6d133fc3d1489c7e11232555abf16a5bd1e4a29c6a",
-      "size": 22261621,
-      "format": "tar.gz",
-      "releaseTag": "v0.10.8",
-      "binaries": {
-        "purecrypto": {
-          "path": "./bin/purecrypto",
-          "sha256": "2bc755be2de8f95f73c0bb302f09e5935bcceb8d641cbc3999a59539ef9e3ea8"
-        }
-      }
-    },
-    "darwin-arm64": {
-      "url": "https://github.com/KarpelesLab/purecrypto/releases/download/v0.10.8/purecrypto-v0.10.8-macos-universal.tar.gz",
-      "sha256": "3b4f183c89603ebc3c6c6a6d133fc3d1489c7e11232555abf16a5bd1e4a29c6a",
-      "size": 22261621,
-      "format": "tar.gz",
-      "releaseTag": "v0.10.8",
-      "binaries": {
-        "purecrypto": {
-          "path": "./bin/purecrypto",
-          "sha256": "2bc755be2de8f95f73c0bb302f09e5935bcceb8d641cbc3999a59539ef9e3ea8"
+          "sha256": "cebf8b0629ab17cf5237c0624e9d0157e95c701817e613b822b51e4bc39e006c"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/KarpelesLab/purecrypto/releases/download/v0.10.8/purecrypto-v0.10.8-windows-x86_64.zip",
-      "sha256": "71649a4959edafd58124e508e0431fa167999f5431090c5f83526e1721cc5531",
-      "size": 11721688,
+      "url": "https://github.com/KarpelesLab/purecrypto/releases/download/v0.10.9/purecrypto-v0.10.9-windows-x86_64.zip",
+      "sha256": "990fdde99ac63365a11a7aa7ca2a8520320619e7926dd7a869530ea7929789bd",
+      "size": 12205397,
       "format": "zip",
-      "releaseTag": "v0.10.8",
+      "releaseTag": "v0.10.9",
       "binaries": {
         "purecrypto.exe": {
           "path": "bin/purecrypto.exe",
-          "sha256": "52941f7c16e774696336720e4bdd9c87f2e994c4293e55bbe6c94ea15e5ade73"
+          "sha256": "52d8f2344d9ee427abe6e2433987af87c7a8f65ad8970e33360f6a2d97071e80"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/KarpelesLab/purecrypto/releases/download/v0.10.8/purecrypto-v0.10.8-windows-aarch64.zip",
-      "sha256": "35e45b7689156301ad2a97e1f0d9a1774fa9492f5fab424f9c69630ce6226e20",
-      "size": 10248566,
+      "url": "https://github.com/KarpelesLab/purecrypto/releases/download/v0.10.9/purecrypto-v0.10.9-windows-aarch64.zip",
+      "sha256": "0fadd0dc30a1713d1beb6e703c62e8dd99acad159d93bcfff568bbad0d511817",
+      "size": 10671820,
       "format": "zip",
-      "releaseTag": "v0.10.8",
+      "releaseTag": "v0.10.9",
       "binaries": {
         "purecrypto.exe": {
           "path": "bin/purecrypto.exe",
-          "sha256": "c4689c1ba7858c8a7510add087268e18e3179e9aafb951a36d719af67c7ab2d2"
+          "sha256": "ebc176eeb7760c4eb093581bb04e40c18961f451715458cd4357d01f4239df86"
         }
       }
     }
