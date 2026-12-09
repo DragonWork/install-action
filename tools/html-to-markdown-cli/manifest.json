@@ -1,108 +1,91 @@
 {
   "schema": 1,
   "name": "html-to-markdown-cli",
-  "version": "3.24.0",
+  "version": "4.0.0",
   "repository": "xberg-io/html-to-markdown",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/xberg-io/html-to-markdown/releases/download/v3.24.0/cli-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "720060b1dba90436f04a841aea1818327c3881474b061c9decf5c8bbe05784ff",
-      "size": 12237201,
+      "url": "https://github.com/xberg-io/html-to-markdown/releases/download/v4.0.0/cli-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "6e204f1f68b8b24a6cca8b49705b1a4ea50d7bdeef766e7ef7ef392d8f50df67",
+      "size": 12262495,
       "format": "tar.gz",
-      "releaseTag": "v3.24.0",
+      "releaseTag": "v4.0.0",
       "binaries": {
         "h2m": {
           "path": "cli-x86_64-unknown-linux-musl/h2m",
-          "sha256": "bd8e43809000832527a33c4ca7f40df3c4ff3d502098fc9d009263a8be4ded76"
+          "sha256": "666056eda0e955d644744202de48f1f43cf0bb4d7d6366dd688cc20c182123de"
         },
         "html-to-markdown": {
           "path": "cli-x86_64-unknown-linux-musl/html-to-markdown",
-          "sha256": "bd8e43809000832527a33c4ca7f40df3c4ff3d502098fc9d009263a8be4ded76"
+          "sha256": "666056eda0e955d644744202de48f1f43cf0bb4d7d6366dd688cc20c182123de"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/xberg-io/html-to-markdown/releases/download/v3.24.0/cli-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "f82d5fad5b92cda38eb84de2d2bf59efa6b42020e51dcf6c88eedc27cb106314",
-      "size": 11206994,
+      "url": "https://github.com/xberg-io/html-to-markdown/releases/download/v4.0.0/cli-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "a0f841a14e94d46316e1dd3503b8655d8bdd1759b7b9b15d58976259cb400adc",
+      "size": 11236627,
       "format": "tar.gz",
-      "releaseTag": "v3.24.0",
+      "releaseTag": "v4.0.0",
       "binaries": {
         "h2m": {
           "path": "cli-aarch64-unknown-linux-gnu/h2m",
-          "sha256": "3f45b480f33205d05caaa6c0a8945025de55b23399a33e088f4e5d506f252ea3"
+          "sha256": "2a6748ef98ba149fdb658034988638c344668a69634f4a813f755d2d666f735a"
         },
         "html-to-markdown": {
           "path": "cli-aarch64-unknown-linux-gnu/html-to-markdown",
-          "sha256": "3f45b480f33205d05caaa6c0a8945025de55b23399a33e088f4e5d506f252ea3"
-        }
-      }
-    },
-    "darwin-x64": {
-      "url": "https://github.com/xberg-io/html-to-markdown/releases/download/v3.24.0/cli-x86_64-apple-darwin.tar.gz",
-      "sha256": "76cc95e6fbbd7c234fd6a8632f3d9b97994d197d658e0d5191150486d44296e7",
-      "size": 11644165,
-      "format": "tar.gz",
-      "releaseTag": "v3.24.0",
-      "binaries": {
-        "h2m": {
-          "path": "cli-x86_64-apple-darwin/h2m",
-          "sha256": "41735f18e2934acfb2a3f68c0265541f58576dcc7b6983f8ac8cfb934e914955"
-        },
-        "html-to-markdown": {
-          "path": "cli-x86_64-apple-darwin/html-to-markdown",
-          "sha256": "41735f18e2934acfb2a3f68c0265541f58576dcc7b6983f8ac8cfb934e914955"
+          "sha256": "2a6748ef98ba149fdb658034988638c344668a69634f4a813f755d2d666f735a"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/xberg-io/html-to-markdown/releases/download/v3.24.0/cli-aarch64-apple-darwin.tar.gz",
-      "sha256": "a6b38bd9fbd28a3048f6164abb5d49f6c7c0f3351337b45cf7785d51e77e26e9",
-      "size": 10956528,
+      "url": "https://github.com/xberg-io/html-to-markdown/releases/download/v4.0.0/cli-aarch64-apple-darwin.tar.gz",
+      "sha256": "c67357d28ce2768bf61a67d9ae1911219c8fefd2d7d08facd415577ebb09af78",
+      "size": 10981617,
       "format": "tar.gz",
-      "releaseTag": "v3.24.0",
+      "releaseTag": "v4.0.0",
       "binaries": {
         "h2m": {
           "path": "cli-aarch64-apple-darwin/h2m",
-          "sha256": "24a38cda3226295d3d82ba7b1bedfbf27e88ac6fbec70ea50efef66fea8449bc"
+          "sha256": "0841279776f4c4d74ec857f19f9bcd90d0e13e99b3c8f906a65c3a3fc163188c"
         },
         "html-to-markdown": {
           "path": "cli-aarch64-apple-darwin/html-to-markdown",
-          "sha256": "24a38cda3226295d3d82ba7b1bedfbf27e88ac6fbec70ea50efef66fea8449bc"
+          "sha256": "0841279776f4c4d74ec857f19f9bcd90d0e13e99b3c8f906a65c3a3fc163188c"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/xberg-io/html-to-markdown/releases/download/v3.24.0/cli-x86_64-pc-windows-msvc.zip",
-      "sha256": "806b3aced37e11b5834a3a28e75391deaaca56f765d475bc42d3cd2ccccffe81",
-      "size": 11162955,
+      "url": "https://github.com/xberg-io/html-to-markdown/releases/download/v4.0.0/cli-x86_64-pc-windows-msvc.zip",
+      "sha256": "b4cd21b048eb0a8a76b0b7fd9e602d61c321c26850002340634b3a477fe9fa0e",
+      "size": 11184360,
       "format": "zip",
-      "releaseTag": "v3.24.0",
+      "releaseTag": "v4.0.0",
       "binaries": {
         "h2m.exe": {
           "path": "cli-x86_64-pc-windows-msvc/h2m.exe",
-          "sha256": "2b82ae4695962d81ccbc7cab812fc2b4a20ace1f9af4e5f12af678a3d8a82bb0"
+          "sha256": "7607ea1af05f1c68947fa4df4db7900955d68e0456b6e06c9508dec41e41526a"
         },
         "html-to-markdown.exe": {
           "path": "cli-x86_64-pc-windows-msvc/html-to-markdown.exe",
-          "sha256": "2b82ae4695962d81ccbc7cab812fc2b4a20ace1f9af4e5f12af678a3d8a82bb0"
+          "sha256": "7607ea1af05f1c68947fa4df4db7900955d68e0456b6e06c9508dec41e41526a"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/xberg-io/html-to-markdown/releases/download/v3.24.0/cli-aarch64-pc-windows-msvc.zip",
-      "sha256": "6c983a2083abef0335c68985c2de62ccfe215320f6930f99720d59ed96d86600",
-      "size": 10768145,
+      "url": "https://github.com/xberg-io/html-to-markdown/releases/download/v4.0.0/cli-aarch64-pc-windows-msvc.zip",
+      "sha256": "010fddcee0daa486c28e3af6072279fb7ce0bbb24187c7d5e9a318405efc36c3",
+      "size": 10794376,
       "format": "zip",
-      "releaseTag": "v3.24.0",
+      "releaseTag": "v4.0.0",
       "binaries": {
         "h2m.exe": {
           "path": "cli-aarch64-pc-windows-msvc/h2m.exe",
-          "sha256": "b34697a85a764eeba5acb9a1d4c9da0982c5a35537bc994c2f4c2c5872f71685"
+          "sha256": "60ca94f5a9ea3eb340d4d819d94e9ba7a15c49cc260f28e3c3e09affdd875fd6"
         },
         "html-to-markdown.exe": {
           "path": "cli-aarch64-pc-windows-msvc/html-to-markdown.exe",
-          "sha256": "b34697a85a764eeba5acb9a1d4c9da0982c5a35537bc994c2f4c2c5872f71685"
+          "sha256": "60ca94f5a9ea3eb340d4d819d94e9ba7a15c49cc260f28e3c3e09affdd875fd6"
         }
       }
     }
