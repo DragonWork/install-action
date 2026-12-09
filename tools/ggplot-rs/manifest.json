@@ -1,19 +1,71 @@
 {
   "schema": 1,
   "name": "ggplot-rs",
-  "version": "0.73.0",
+  "version": "0.74.0",
   "repository": "sipemu/ggplot-rs",
   "artifacts": {
-    "linux-arm64": {
-      "url": "https://github.com/sipemu/ggplot-rs/releases/download/v0.73.0/ggplot-rs-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "68d77fca0ae863e2246ddb9810d9592c40d356cfddc834ec68d1589f823de54d",
-      "size": 28349807,
+    "linux-x64": {
+      "url": "https://github.com/sipemu/ggplot-rs/releases/download/v0.74.0/ggplot-rs-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "08a33fc1e0cf00ee5182f0ca4a5b84eb6d53e1a27583710feec42658825a1254",
+      "size": 32178307,
       "format": "tar.gz",
-      "releaseTag": "v0.73.0",
+      "releaseTag": "v0.74.0",
       "binaries": {
         "ggplot-rs": {
           "path": "ggplot-rs",
-          "sha256": "40305f074dbd587608a4f22c19abe3876e1dc397f25e3ae26a0dacc5f2ede831"
+          "sha256": "2fa5f39e9ef769e2466428dec1e3740e99bd09646c0b90fa2a236d18fbdd0368"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/sipemu/ggplot-rs/releases/download/v0.74.0/ggplot-rs-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "ddff24506dc0af9c3c080673294626f275483d2b95cc158d61814f5ff9f2fc10",
+      "size": 28589870,
+      "format": "tar.gz",
+      "releaseTag": "v0.74.0",
+      "binaries": {
+        "ggplot-rs": {
+          "path": "ggplot-rs",
+          "sha256": "17e0394d0b75dad79cb01d651f4537f0ef6cfdb98c047ebce3c65e1eb6213fd6"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/sipemu/ggplot-rs/releases/download/v0.74.0/ggplot-rs-x86_64-apple-darwin.tar.gz",
+      "sha256": "20cec9ce1a915a2f0915cc1e3ccf47ea1805b5ac915a1951dc200c0b99c15bcb",
+      "size": 27253624,
+      "format": "tar.gz",
+      "releaseTag": "v0.74.0",
+      "binaries": {
+        "ggplot-rs": {
+          "path": "ggplot-rs",
+          "sha256": "e5d5888ebd2d3e76b206fe778f369db870d4eb1dab71946c51748c54253df5cf"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/sipemu/ggplot-rs/releases/download/v0.74.0/ggplot-rs-aarch64-apple-darwin.tar.gz",
+      "sha256": "8f6084a51971319e8cf19955b1abf96bee6390df422bc2b6599ba38f35226154",
+      "size": 25954448,
+      "format": "tar.gz",
+      "releaseTag": "v0.74.0",
+      "binaries": {
+        "ggplot-rs": {
+          "path": "ggplot-rs",
+          "sha256": "8dc81d67b3ffe49cadf5f0d3ce53b0891b548df27c226c94c57a8b9bdb2a9083"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/sipemu/ggplot-rs/releases/download/v0.74.0/ggplot-rs-x86_64-pc-windows-msvc.zip",
+      "sha256": "f199af2aef7c8ea053b1694c2be0dfdefdaaa0acc4269eda4a234c13bfe53be6",
+      "size": 21675762,
+      "format": "zip",
+      "releaseTag": "v0.74.0",
+      "binaries": {
+        "ggplot-rs.exe": {
+          "path": "ggplot-rs.exe",
+          "sha256": "c4b00c596eb816f784d0103d9bd380c6f19d10c2b38243d2fea7153cfa178982"
         }
       }
     }
