@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "qcp",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "repository": "crazyscot/qcp",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/crazyscot/qcp/releases/download/v0.9.1/qcp_0.9.1_amd64.deb",
-      "sha256": "b2b027795207ee740f99e92dbda023eccd96c6f4ee205bacd8a4b85907208122",
-      "size": 2581244,
+      "url": "https://github.com/crazyscot/qcp/releases/download/v0.9.2/qcp_0.9.2_amd64.deb",
+      "sha256": "a3cba8f7f1f8916aad5af001dec409fd01da7abfaba7d9c6994ba00621885325",
+      "size": 2574216,
       "format": "deb",
-      "releaseTag": "v0.9.1",
+      "releaseTag": "v0.9.2",
       "binaries": {
         "qcp": {
           "path": "./usr/bin/qcp",
-          "sha256": "710756e75cdb85c86fa5051f44b814a07c4aa3da40362f3e2f887c2a6df2ff0e"
+          "sha256": "4dddc96b6df30ace580145b0a3aa1bb9cdf84107f15e001aaf05e70dace532e5"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/crazyscot/qcp/releases/download/v0.9.1/qcp_0.9.1_arm64.deb",
-      "sha256": "43db6fef5a63897de36a68ce7be910f215ce8a74ee6d92a23b7675f9db5f096a",
-      "size": 2253024,
+      "url": "https://github.com/crazyscot/qcp/releases/download/v0.9.2/qcp_0.9.2_arm64.deb",
+      "sha256": "abf97f429dbafc67302c10c07ec16c58bb33816da5abcbbf780a2a24cf332162",
+      "size": 2249640,
       "format": "deb",
-      "releaseTag": "v0.9.1",
+      "releaseTag": "v0.9.2",
       "binaries": {
         "qcp": {
           "path": "./usr/bin/qcp",
-          "sha256": "bf642dc9279a61b098ebd00c283b425c4b72254c306830369938da9c11c73e9f"
+          "sha256": "5abc9a173d6f41aa5c3d300fd41d6ad9095968532be310fc9a864b006545cd8f"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/crazyscot/qcp/releases/download/v0.9.1/qcp-osx-x86_64.tar.gz",
-      "sha256": "0936195534a57912ea6fce5d01cdd6c229991884751babf47e7cb32189f18fe5",
-      "size": 3286198,
+      "url": "https://github.com/crazyscot/qcp/releases/download/v0.9.2/qcp-osx-x86_64.tar.gz",
+      "sha256": "212f1c20b030ef2b19c3a5982ca8a308de3fbbac545e77a7f7f44091954d120f",
+      "size": 3292627,
       "format": "tar.gz",
-      "releaseTag": "v0.9.1",
+      "releaseTag": "v0.9.2",
       "binaries": {
         "qcp": {
           "path": "qcp-osx-x86_64/qcp",
-          "sha256": "5f607b608836b644220210154bd9cd8145ba7392616f1d69d6ef287c7da794ca"
+          "sha256": "a664fccf075b23726042426c32f3cda2d2e28b8a2fcc2b1a2c87268de7839883"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/crazyscot/qcp/releases/download/v0.9.1/qcp-osx-aarch64.tar.gz",
-      "sha256": "ca3653a3543b5c85dfcc6fe59523e12c98bc463364a1866dcb256a643bb514e7",
-      "size": 3081854,
+      "url": "https://github.com/crazyscot/qcp/releases/download/v0.9.2/qcp-osx-aarch64.tar.gz",
+      "sha256": "5e3f12d5053bc0bc288e3a52978e7eac93025ece4844e81416e0a8d37269e43b",
+      "size": 3095139,
       "format": "tar.gz",
-      "releaseTag": "v0.9.1",
+      "releaseTag": "v0.9.2",
       "binaries": {
         "qcp": {
           "path": "qcp-osx-aarch64/qcp",
-          "sha256": "5095fb1ca8bf80a323132c5301b276f6d86a5e4ebe10021d955fcfa4d5629cf2"
+          "sha256": "330e484f401626f75eeeb6780954e01a594cce69ffba72ee16e7108228cafbbf"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/crazyscot/qcp/releases/download/v0.9.1/qcp-windows-x86_64-mingw.zip",
-      "sha256": "22083e79e9aa8ed8897ce07a5395900fc8dfd3504a7d896237528282d2c2957c",
-      "size": 3594190,
+      "url": "https://github.com/crazyscot/qcp/releases/download/v0.9.2/qcp-windows-x86_64-mingw.zip",
+      "sha256": "a28f2c60c2755e8dc0b9d4e428ed2f420bc6e47d7f4b3731e4d60efb05111f61",
+      "size": 3597894,
       "format": "zip",
-      "releaseTag": "v0.9.1",
+      "releaseTag": "v0.9.2",
       "binaries": {
         "qcp.exe": {
           "path": "qcp-windows-x86_64-mingw/qcp.exe",
-          "sha256": "38255a8cf76a5a86920b01c855e045721a46dc724dc410663eea04cf1662097f"
+          "sha256": "6c5461673913353869b58a5f7be71c362a1f02b8ed7f11aaa0658ccd32c03f3b"
         }
       }
     }
