@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "voyager-verifier",
+  "version": "2.2.0",
+  "repository": "NethermindEth/voyager-verifier",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/NethermindEth/voyager-verifier/releases/download/v2.2.0/voyager-verifier-v2.2.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "66fa0e28c5417ae74a0e4e40a43f15c1f43bba42a3638eda67c8a9b9b00718c7",
+      "size": 7620609,
+      "format": "tar.gz",
+      "releaseTag": "v2.2.0",
+      "binaries": {
+        "voyager": {
+          "path": "voyager",
+          "sha256": "3d828348d6ece2204be84b92f201055827b11d02e37635e83e5a7005185aab98"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/NethermindEth/voyager-verifier/releases/download/v2.2.0/voyager-verifier-v2.2.0-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "637b47e143443341fb981255ac1a13a1d8241f74ef698dcbeb7f8bafc401839d",
+      "size": 7719925,
+      "format": "tar.gz",
+      "releaseTag": "v2.2.0",
+      "binaries": {
+        "voyager": {
+          "path": "voyager",
+          "sha256": "117427475f3d154850b26d0aa46fca93f01aa3e83174d5dfa3e7658ba40899d0"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/NethermindEth/voyager-verifier/releases/download/v2.2.0/voyager-verifier-v2.2.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "6aa75259f420c890284939ae94eade0bc55d43b6734d328ac0381c13e0a3ec2d",
+      "size": 4222667,
+      "format": "tar.gz",
+      "releaseTag": "v2.2.0",
+      "binaries": {
+        "voyager": {
+          "path": "voyager",
+          "sha256": "96a28cf0024eb64bd35fa40b25043904dfd00b58caead0c70eead6faf8a630a0"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/NethermindEth/voyager-verifier/releases/download/v2.2.0/voyager-verifier-v2.2.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "52305a6cfbe12f7083aa5c50c9426857c5af4765349d3bb724748f8515352ff5",
+      "size": 4017790,
+      "format": "tar.gz",
+      "releaseTag": "v2.2.0",
+      "binaries": {
+        "voyager": {
+          "path": "voyager",
+          "sha256": "787478f2f3d8f20c1ea757d63bdda528cc2a4188329ad550b7d56a250c024f9e"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/NethermindEth/voyager-verifier/releases/download/v2.2.0/voyager-verifier-v2.2.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "248322d610337081571b2dbbf732ef1d0c1a3737cf793bb9cb3bb2c2a5bcc7ca",
+      "size": 3597722,
+      "format": "zip",
+      "releaseTag": "v2.2.0",
+      "binaries": {
+        "voyager.exe": {
+          "path": "voyager.exe",
+          "sha256": "e5baa9a67b1a80a4d3da11afcca06d1d858701efb8f763b16ed0894ba34488fc"
+        }
+      }
+    }
+  }
+}
