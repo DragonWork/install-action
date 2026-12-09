@@ -1,58 +1,58 @@
 {
   "schema": 1,
   "name": "cargo-vet",
-  "version": "0.10.3",
+  "version": "0.10.4",
   "repository": "mozilla/cargo-vet",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/mozilla/cargo-vet/releases/download/v0.10.3/cargo-vet-x86_64-unknown-linux-gnu.tar.xz",
-      "releaseTag": "v0.10.3",
-      "sha256": "e83878b80913fbe43629c28768e14ab51f4e86a4ba8f9dd08cc25b8dbc503c19",
-      "size": 3615888,
+      "url": "https://github.com/mozilla/cargo-vet/releases/download/v0.10.4/cargo-vet-x86_64-unknown-linux-gnu.tar.xz",
+      "sha256": "e367f8ac156208711511274abab0c309e19ed0f11ef2bbe8a7b0294f824cb032",
+      "size": 3618696,
       "format": "tar.xz",
+      "releaseTag": "v0.10.4",
       "binaries": {
         "cargo-vet": {
           "path": "cargo-vet-x86_64-unknown-linux-gnu/cargo-vet",
-          "sha256": "a268514d8d4bb62cfe6e11a26686d92fdf2ff5c9e320414afa01cda05e2417cb"
+          "sha256": "15d6d3390fc26b7bdbaf04fa835445df9841ba83a812a036d4cacc9794ae6430"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/mozilla/cargo-vet/releases/download/v0.10.3/cargo-vet-x86_64-apple-darwin.tar.xz",
-      "releaseTag": "v0.10.3",
-      "sha256": "d06a5078c3f4c589211ce011dc9329a5849c8153a41b6624112e7318d93c0b6d",
-      "size": 3448456,
+      "url": "https://github.com/mozilla/cargo-vet/releases/download/v0.10.4/cargo-vet-x86_64-apple-darwin.tar.xz",
+      "sha256": "c4420181d65373a61937bdfbfdf3ff24d5da0ba80a7b4d0c03daa1abe2f1f436",
+      "size": 3448592,
       "format": "tar.xz",
+      "releaseTag": "v0.10.4",
       "binaries": {
         "cargo-vet": {
           "path": "cargo-vet-x86_64-apple-darwin/cargo-vet",
-          "sha256": "3390682754ecd5aae87e78c8c167e89910a721a4ae99644881a3ddc6776b386b"
+          "sha256": "7ba12a5b92102bd57927f688b51ccf372955155d6c8e090df8777154ecb62cf1"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/mozilla/cargo-vet/releases/download/v0.10.3/cargo-vet-aarch64-apple-darwin.tar.xz",
-      "releaseTag": "v0.10.3",
-      "sha256": "a83f7d6f48a069890743ba61f7637660c8577f263efd64fee47e673632f0e423",
-      "size": 3084620,
+      "url": "https://github.com/mozilla/cargo-vet/releases/download/v0.10.4/cargo-vet-aarch64-apple-darwin.tar.xz",
+      "sha256": "6d48b1201757543faeeff70936fbae4b2e5b9287084e7f5b152252c202a73210",
+      "size": 3078952,
       "format": "tar.xz",
+      "releaseTag": "v0.10.4",
       "binaries": {
         "cargo-vet": {
           "path": "cargo-vet-aarch64-apple-darwin/cargo-vet",
-          "sha256": "bc8d963023f8a8a9102d2261922a817d59ceeabf41c55f1c9d7fa8ee8382ea82"
+          "sha256": "7846db4215255ec7cb05169532b11de69a12de6d72bed10ef93975e08275816f"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/mozilla/cargo-vet/releases/download/v0.10.3/cargo-vet-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v0.10.3",
-      "sha256": "855fda4724dada8ba235aec7c0da7d3b28d1697c946627733143fe37444dd510",
-      "size": 4786932,
+      "url": "https://github.com/mozilla/cargo-vet/releases/download/v0.10.4/cargo-vet-x86_64-pc-windows-msvc.zip",
+      "sha256": "075cd60a4146b1dd82163f82abb4e4bf0897f5f46ed56b0b9ac4f056b2554478",
+      "size": 4788066,
       "format": "zip",
+      "releaseTag": "v0.10.4",
       "binaries": {
         "cargo-vet.exe": {
           "path": "cargo-vet.exe",
-          "sha256": "08d373877e7a7cae253e208c98ebbf12de66ed1f39670c80a9d217568bd11e82"
+          "sha256": "6ad7c8981cb2233790980f14ccbb77d1900709d063b9b46eff4e9928d2b644c3"
         }
       }
     }
