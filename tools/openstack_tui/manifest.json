@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "openstack_tui",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "repository": "gtema/openstack",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/gtema/openstack/releases/download/v0.14.0/openstack_tui-x86_64-unknown-linux-musl.tar.xz",
-      "sha256": "a7ef3dba32b65260b2e92801fd8332037af9326fcc5e91ea46a8fa18a0fed444",
-      "size": 6657892,
+      "url": "https://github.com/gtema/openstack/releases/download/v0.15.0/openstack_tui-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "7ffb3d064c6b216abf25b76268ffc4b6551f4e58aee8984fe2ddc10fe09319fe",
+      "size": 6928964,
       "format": "tar.xz",
-      "releaseTag": "v0.14.0",
+      "releaseTag": "v0.15.0",
       "binaries": {
         "ostui": {
           "path": "openstack_tui-x86_64-unknown-linux-musl/ostui",
-          "sha256": "f3d0066ef2241fcbc5107ffe58ac24bbb1bf2379b87dd475d770db656dcecbf0"
+          "sha256": "b1c79f6551c6ee251cd3f89c22165707b86eee1d10c1f64244985bbb8fb0530c"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/gtema/openstack/releases/download/v0.14.0/openstack_tui-aarch64-unknown-linux-gnu.tar.xz",
-      "sha256": "54d594fe8db5a91727640169affaebf17e5c4d06bfb90c6be61cb3b07552fc79",
-      "size": 5921132,
+      "url": "https://github.com/gtema/openstack/releases/download/v0.15.0/openstack_tui-aarch64-unknown-linux-gnu.tar.xz",
+      "sha256": "6230e4a13d92949b8da487837f72416f182943e217b3ec5e786610ceda72ed68",
+      "size": 6216196,
       "format": "tar.xz",
-      "releaseTag": "v0.14.0",
+      "releaseTag": "v0.15.0",
       "binaries": {
         "ostui": {
           "path": "openstack_tui-aarch64-unknown-linux-gnu/ostui",
-          "sha256": "e6cdab2839cb61f32fd45d339f4bc6e8a60a64d8c341c437dac26ab11df2d85b"
+          "sha256": "5fc9735efa36851890e4c0425a15ce06ed8133d7757364396f4f3a31672f0a24"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/gtema/openstack/releases/download/v0.14.0/openstack_tui-x86_64-apple-darwin.tar.xz",
-      "sha256": "bd748abafdf5e85c700b1e55ed61b3f78da87f077f0cfa5fee4405b80762d846",
-      "size": 6125528,
+      "url": "https://github.com/gtema/openstack/releases/download/v0.15.0/openstack_tui-x86_64-apple-darwin.tar.xz",
+      "sha256": "49b4fccfe108e112dab1ddcefa577d8ce6e9ef8f1d9a8f4ccb5463a9eef477a3",
+      "size": 6405736,
       "format": "tar.xz",
-      "releaseTag": "v0.14.0",
+      "releaseTag": "v0.15.0",
       "binaries": {
         "ostui": {
           "path": "openstack_tui-x86_64-apple-darwin/ostui",
-          "sha256": "c838d951bfca5569a145217ceebbf065afc278c3c0daca7f4268b252481d7b77"
+          "sha256": "7f653d0c935bc2064b169c3ce2c1ee62ed9e515e184ed202dfc1eb95416acb00"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/gtema/openstack/releases/download/v0.14.0/openstack_tui-aarch64-apple-darwin.tar.xz",
-      "sha256": "2ae79726fdc947a354efc09245ddf511a814bc096e26f30747ba3c7a206f1322",
-      "size": 5588356,
+      "url": "https://github.com/gtema/openstack/releases/download/v0.15.0/openstack_tui-aarch64-apple-darwin.tar.xz",
+      "sha256": "1e50f41b67294bd923198192bebf86887d4723a9eb9fc91688f27ed50ba0f755",
+      "size": 5859300,
       "format": "tar.xz",
-      "releaseTag": "v0.14.0",
+      "releaseTag": "v0.15.0",
       "binaries": {
         "ostui": {
           "path": "openstack_tui-aarch64-apple-darwin/ostui",
-          "sha256": "b9cf1044f27e92799075ac858ad6773a21337ea2baab7d628050aa3b231eff4a"
+          "sha256": "cbe027e02f6df76388aeb1632a45fda1461e1f2b03fa9ad035ee6e7102eb88dc"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/gtema/openstack/releases/download/v0.14.0/openstack_tui-x86_64-pc-windows-msvc.zip",
-      "sha256": "a57e929b34c7ee25b60213f2b8c8d8d3142c8a9fa7a4ac67468eb31256e5b534",
-      "size": 9123131,
+      "url": "https://github.com/gtema/openstack/releases/download/v0.15.0/openstack_tui-x86_64-pc-windows-msvc.zip",
+      "sha256": "9e8d1a7a3fdc4f2d7bafe7ef2d3bffcfadec3256c1090890c5b3947406aee4bb",
+      "size": 9588127,
       "format": "zip",
-      "releaseTag": "v0.14.0",
+      "releaseTag": "v0.15.0",
       "binaries": {
         "ostui.exe": {
           "path": "ostui.exe",
-          "sha256": "1f9a2bee31955904965b2e1641e9f214d312138499f9fccf000e7d2f52c788c6"
+          "sha256": "6d480e3ec8c4c1cfb0a15fe81b8a24cf0d5eafce50924e659a8a73a5c7eb9821"
         }
       }
     }
