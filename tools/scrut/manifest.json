@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "scrut",
-  "version": "0.4.3",
+  "version": "0.5.2",
   "repository": "facebookincubator/scrut",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/facebookincubator/scrut/releases/download/v0.4.3/scrut-v0.4.3-linux-x86_64.tar.gz",
-      "releaseTag": "v0.4.3",
-      "sha256": "6aefb0bff29b450fbd1b04083eefeae4388d6c9302e31d1a24b7aa9edd03bb35",
-      "size": 1792535,
+      "url": "https://github.com/facebookincubator/scrut/releases/download/v0.5.2/scrut-v0.5.2-linux-x86_64.tar.gz",
+      "sha256": "f3a03d2e59f8ed98d46facba50d14470f85ceb3d1ea30e990d3195895e516e36",
+      "size": 6154191,
       "format": "tar.gz",
+      "releaseTag": "v0.5.2",
       "binaries": {
         "scrut": {
           "path": "scrut-linux-x86_64/scrut",
-          "sha256": "502d81e2437d47868bfc69e551cc216aba000c09f0e56b178469e36448b7656e"
+          "sha256": "41ba2dcb5b470baca647e4801a94f94a374059d21f8ccea90bac383dfb30289e"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/facebookincubator/scrut/releases/download/v0.4.3/scrut-v0.4.3-linux-aarch64.tar.gz",
-      "releaseTag": "v0.4.3",
-      "sha256": "a67117f4320d129c7d7073a5e667dbad25e7a83f31480a633108250fe4069dd5",
-      "size": 1792485,
+      "url": "https://github.com/facebookincubator/scrut/releases/download/v0.5.2/scrut-v0.5.2-linux-aarch64.tar.gz",
+      "sha256": "52421006f9ae0a4cf3776201bc24e65987b60d3fac892122a3e65f5a3f66fe5b",
+      "size": 5565471,
       "format": "tar.gz",
+      "releaseTag": "v0.5.2",
       "binaries": {
         "scrut": {
           "path": "scrut-linux-aarch64/scrut",
-          "sha256": "502d81e2437d47868bfc69e551cc216aba000c09f0e56b178469e36448b7656e"
+          "sha256": "a68a90567b470e1d550de7ab272473b3612364d2c83adee7f1caabe5d856d07c"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/facebookincubator/scrut/releases/download/v0.4.3/scrut-v0.4.3-macos-x86_64.tar.gz",
-      "releaseTag": "v0.4.3",
-      "sha256": "2589730051127e114e2014916e51e7eaceb01f59ea7bfb2aa59bf36c8fa2cc9e",
-      "size": 1596578,
+      "url": "https://github.com/facebookincubator/scrut/releases/download/v0.5.2/scrut-v0.5.2-macos-x86_64.tar.gz",
+      "sha256": "d4c418727ddbe7430402e7eb71e0c8e00a6ed1fbf3c00c1987172c2acb8f963f",
+      "size": 5876528,
       "format": "tar.gz",
+      "releaseTag": "v0.5.2",
       "binaries": {
         "scrut": {
           "path": "scrut-macos-x86_64/scrut",
-          "sha256": "b369f215ee44a12c39a593197c87be883b1446b2bd4707e8ad6744d0441363eb"
+          "sha256": "4a1f03ee88e388f1081535b0366ff26009c95f828f2ab7c8908876cb233908dc"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/facebookincubator/scrut/releases/download/v0.4.3/scrut-v0.4.3-macos-aarch64.tar.gz",
-      "releaseTag": "v0.4.3",
-      "sha256": "3c0bc8d455fddb382e1e9099f5f4a4e0b8e925b19fa588c2176bc046383d9abc",
-      "size": 1596574,
+      "url": "https://github.com/facebookincubator/scrut/releases/download/v0.5.2/scrut-v0.5.2-macos-aarch64.tar.gz",
+      "sha256": "c06794f84f7695c9c0448093f17ed7c7b38074dee2d086aeae8f4e92fa3a120e",
+      "size": 5429227,
       "format": "tar.gz",
+      "releaseTag": "v0.5.2",
       "binaries": {
         "scrut": {
           "path": "scrut-macos-aarch64/scrut",
-          "sha256": "b369f215ee44a12c39a593197c87be883b1446b2bd4707e8ad6744d0441363eb"
+          "sha256": "978d2b62a3f3cce105bfe9fcb984772e1cdc4b2d379636513a5bca9db07d9d80"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/facebookincubator/scrut/releases/download/v0.4.3/scrut-v0.4.3-windows-x86_64.zip",
-      "releaseTag": "v0.4.3",
-      "sha256": "1592026034764d4654c3ba0cf4f5fe11628cc887b432bd94721d9735d13479fb",
-      "size": 1694009,
+      "url": "https://github.com/facebookincubator/scrut/releases/download/v0.5.2/scrut-v0.5.2-windows-x86_64.zip",
+      "sha256": "a4d2a3e925dc21a97f60af4cdace5cfc7a671f9e1ce8488f3c64fc44108a5b76",
+      "size": 5682063,
       "format": "zip",
+      "releaseTag": "v0.5.2",
       "binaries": {
         "scrut.exe": {
           "path": "scrut-windows-x86_64/scrut.exe",
-          "sha256": "72f502ceee76619cac6e772e1da6c937d1738bd575bd38b8b3988b030101c916"
+          "sha256": "2f850c3dc8588dc8f59bc691297a80589c6bbcceba199c69ffba1e41fa404957"
         }
       }
     }
