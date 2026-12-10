@@ -1,71 +1,45 @@
 {
   "schema": 1,
   "name": "iroh-dns-server",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "repository": "n0-computer/iroh",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/n0-computer/iroh/releases/download/v1.6.0/iroh-dns-server-v1.6.0-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "ed2c9c6df9a003e912a3b7e513542a2dec24f0434e9e7cf30b86d9faa653218b",
-      "size": 4965139,
+      "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-dns-server-v1.7.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "5369fa28caed0d697db7b12b60637c89c0444d49d3e1a610b913783e0d7a1396",
+      "size": 5830904,
       "format": "tar.gz",
-      "releaseTag": "v1.6.0",
+      "releaseTag": "v1.7.0",
       "binaries": {
         "iroh-dns-server": {
           "path": "./iroh-dns-server",
-          "sha256": "18621ded2f1fae6bd1fac7d3df4ba971f5d0fa4ae7218dbfcd6b829b4241b6a0"
-        }
-      }
-    },
-    "linux-arm64": {
-      "url": "https://github.com/n0-computer/iroh/releases/download/v1.6.0/iroh-dns-server-v1.6.0-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "57882307f63e6d9b397624e2807bba0455330802598ff1d888a52a653688f782",
-      "size": 4796703,
-      "format": "tar.gz",
-      "releaseTag": "v1.6.0",
-      "binaries": {
-        "iroh-dns-server": {
-          "path": "./iroh-dns-server",
-          "sha256": "06ae9c59282f4a4908e266b5765c353941ad9e5db738d4bdcd6e51a0f698fc1e"
+          "sha256": "d7503a40c8a15213ccbcf392f83a80362b6dc41891dd9cdfa17712730a04d64d"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/n0-computer/iroh/releases/download/v1.6.0/iroh-dns-server-v1.6.0-x86_64-apple-darwin.tar.gz",
-      "sha256": "7c0701598baa02c0ed8f792f758bd42fbe89976b9e99f37f4e5fe329dd4f3b9c",
-      "size": 4834252,
+      "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-dns-server-v1.7.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "4119c3bf9a82328052025d4771d474fbb1cc0f14c4ae6eb01d62aaa9135c922e",
+      "size": 5775174,
       "format": "tar.gz",
-      "releaseTag": "v1.6.0",
+      "releaseTag": "v1.7.0",
       "binaries": {
         "iroh-dns-server": {
           "path": "./iroh-dns-server",
-          "sha256": "8e85458228116df9f09d10b7e31b9ec8bffbf863be5ff26129de11bb3b57e6a5"
+          "sha256": "8a232fea34877a710682cbb8c35a90073b450c5edd608d0788e758d3ad0ba882"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/n0-computer/iroh/releases/download/v1.6.0/iroh-dns-server-v1.6.0-aarch64-apple-darwin.tar.gz",
-      "sha256": "f08fc6e66dc56b5d6d3c104d13f2a461ca9438d9eb7cb952aac7eb7b90e5a9cb",
-      "size": 4337960,
+      "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-dns-server-v1.7.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "fe4e05e0f1b3b1109b47c9670f29bd7121f31718a2e7714f1f8119d48a2868a7",
+      "size": 5190297,
       "format": "tar.gz",
-      "releaseTag": "v1.6.0",
+      "releaseTag": "v1.7.0",
       "binaries": {
         "iroh-dns-server": {
           "path": "./iroh-dns-server",
-          "sha256": "6aa36a1b69fa5de5e442f1774d3fea9baec49c98eb9d43990239e735c0af64d6"
-        }
-      }
-    },
-    "win32-x64": {
-      "url": "https://github.com/n0-computer/iroh/releases/download/v1.6.0/iroh-dns-server-v1.6.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "3acef8aaa390448ee8b12cd37243d6503d7e0fb55c0ba3096c437e3a1e96342a",
-      "size": 4592590,
-      "format": "zip",
-      "releaseTag": "v1.6.0",
-      "binaries": {
-        "iroh-dns-server.exe": {
-          "path": "iroh-dns-server.exe",
-          "sha256": "08ae91b64438903d45837e09e2f5781a993d1792efc840dbc12c40a15edd4585"
+          "sha256": "bf47b499499b4c2e93b6f7eeca719255f37bb3c1be5c49b5918236cc86fb3046"
         }
       }
     }
