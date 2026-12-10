@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "freenet",
-  "version": "0.2.174",
+  "version": "0.2.176",
   "repository": "freenet/freenet-core",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/freenet/freenet-core/releases/download/v0.2.174/freenet-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "01a1e22525a3e98fc25d40d48c5eac14c3277f4e3bf53d3ede8fe0228d1b3238",
-      "size": 26516700,
+      "url": "https://github.com/freenet/freenet-core/releases/download/v0.2.176/freenet-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "37d876bb6d6657c7d10714970733ab7884af58374d6ee739dbf64dc9f56bd67f",
+      "size": 26802933,
       "format": "tar.gz",
-      "releaseTag": "v0.2.174",
+      "releaseTag": "v0.2.176",
       "binaries": {
         "freenet": {
           "path": "freenet",
-          "sha256": "bac9b40cc455dc5eba4af039be4a5ed2c70f5aeaf89567a76996bbb8f9b15ef3"
+          "sha256": "c3c2c036354b7f7d713bd2e2157dd9d059688c08a5da5017705439012ddde6e2"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/freenet/freenet-core/releases/download/v0.2.174/freenet-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "3c0bcd2de0cc6e4dec0de6400c20f7694144ff27ac08da8c53cdbe64c235b807",
-      "size": 25100457,
+      "url": "https://github.com/freenet/freenet-core/releases/download/v0.2.176/freenet-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "e081b1340b7535913afb5c12dff715ff05a5e19fea8448d8c4dd1f98d86e5171",
+      "size": 25379567,
       "format": "tar.gz",
-      "releaseTag": "v0.2.174",
+      "releaseTag": "v0.2.176",
       "binaries": {
         "freenet": {
           "path": "freenet",
-          "sha256": "0e6d02a6322be89e3302b7eb418ba4b15f80a6294266613bc0c5df086305d9ec"
+          "sha256": "d42f44cb944fff6ad5f8221629676c33b3b22941ed2ad0259b335ac56725b2e5"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/freenet/freenet-core/releases/download/v0.2.174/freenet-x86_64-apple-darwin.tar.gz",
-      "sha256": "02792a3fe6574a25c4602ecad69ad03ed2e9f184b6b7d13822115f0aec2987e8",
-      "size": 26038043,
+      "url": "https://github.com/freenet/freenet-core/releases/download/v0.2.176/freenet-x86_64-apple-darwin.tar.gz",
+      "sha256": "db1d9c555a20a2f5d393a3e8284539234a623b170c72d6cce46197d920f28ee2",
+      "size": 26384126,
       "format": "tar.gz",
-      "releaseTag": "v0.2.174",
+      "releaseTag": "v0.2.176",
       "binaries": {
         "freenet": {
           "path": "freenet",
-          "sha256": "c7deb2ea0329fbc26676e8b3a89a0c7f87952bb25ce63e98e23f0a74bffae1a9"
+          "sha256": "143a6c2bcc599d8076295e0f3fc7a71239a47dd15e99d36294c103068e99de8b"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/freenet/freenet-core/releases/download/v0.2.174/freenet-aarch64-apple-darwin.tar.gz",
-      "sha256": "dff0cc46bfc9e4448b0c04119558feb3407c16fe332c42b3f677a3760c3949f6",
-      "size": 23250399,
+      "url": "https://github.com/freenet/freenet-core/releases/download/v0.2.176/freenet-aarch64-apple-darwin.tar.gz",
+      "sha256": "b8bd3e9427ea0fd173daed2a3a7e73d4177a2daaa70921c2b1080cdeac95558e",
+      "size": 23566768,
       "format": "tar.gz",
-      "releaseTag": "v0.2.174",
+      "releaseTag": "v0.2.176",
       "binaries": {
         "freenet": {
           "path": "freenet",
-          "sha256": "af60322dd37634ca1824ef2e88f84b3d7c1f772b83d4285ac568141ca103e068"
+          "sha256": "1d5b998388891436406fdd4ad46e8751b60671464e4965b5f8247609535c8172"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/freenet/freenet-core/releases/download/v0.2.174/freenet-x86_64-pc-windows-msvc.zip",
-      "sha256": "4d49effd5cc2311160ce70a87f0efc4b65caff325153c96d2bf439173485dc58",
-      "size": 22712330,
+      "url": "https://github.com/freenet/freenet-core/releases/download/v0.2.176/freenet-x86_64-pc-windows-msvc.zip",
+      "sha256": "e6dddb895f48958cd195084de38c5d7a14ed2167a3aa24877f14a65919283a57",
+      "size": 22932057,
       "format": "zip",
-      "releaseTag": "v0.2.174",
+      "releaseTag": "v0.2.176",
       "binaries": {
         "freenet.exe": {
           "path": "freenet.exe",
-          "sha256": "3f11f7c8f5580b6b12dd70d2031ed36e9b64126d47bdbab34cbb19b9d5d91a60"
+          "sha256": "4cbdc6ff5d16061e77d211e31f69e3ff67e2a5154b08aae860c42a6a74d24b42"
         }
       }
     }
