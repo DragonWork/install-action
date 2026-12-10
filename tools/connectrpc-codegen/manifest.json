@@ -1,19 +1,71 @@
 {
   "schema": 1,
   "name": "connectrpc-codegen",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "repository": "connectrpc/connect-rust",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/connectrpc/connect-rust/releases/download/v0.9.0/protoc-gen-connect-rust-v0.9.0-windows-x86_64.exe",
-      "releaseTag": "v0.9.0",
-      "sha256": "cfb22284fe46063203b50d096a8829d364d0cbafce5f80dd1903da0734ec56f3",
-      "size": 3487744,
+    "linux-x64": {
+      "url": "https://github.com/connectrpc/connect-rust/releases/download/v0.10.0/protoc-gen-connect-rust-v0.10.0-linux-x86_64",
+      "sha256": "7172fa9b0056309a3b45f78bdae65be3285f168895c18cc7b1c29197acf0bed3",
+      "size": 3536848,
       "format": "binary",
+      "releaseTag": "v0.10.0",
+      "binaries": {
+        "protoc-gen-connect-rust": {
+          "path": "protoc-gen-connect-rust-v0.10.0-linux-x86_64",
+          "sha256": "7172fa9b0056309a3b45f78bdae65be3285f168895c18cc7b1c29197acf0bed3"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/connectrpc/connect-rust/releases/download/v0.10.0/protoc-gen-connect-rust-v0.10.0-linux-aarch64",
+      "sha256": "ac2a4e58b98bfaaa273365ec8a901218a489a286b3a8c3296d237e6ce6e55342",
+      "size": 3455192,
+      "format": "binary",
+      "releaseTag": "v0.10.0",
+      "binaries": {
+        "protoc-gen-connect-rust": {
+          "path": "protoc-gen-connect-rust-v0.10.0-linux-aarch64",
+          "sha256": "ac2a4e58b98bfaaa273365ec8a901218a489a286b3a8c3296d237e6ce6e55342"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/connectrpc/connect-rust/releases/download/v0.10.0/protoc-gen-connect-rust-v0.10.0-darwin-x86_64",
+      "sha256": "29e321affbfd01740444175cb5b75cfe5a2c9ac07476bb2878010a94766de423",
+      "size": 3217672,
+      "format": "binary",
+      "releaseTag": "v0.10.0",
+      "binaries": {
+        "protoc-gen-connect-rust": {
+          "path": "protoc-gen-connect-rust-v0.10.0-darwin-x86_64",
+          "sha256": "29e321affbfd01740444175cb5b75cfe5a2c9ac07476bb2878010a94766de423"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/connectrpc/connect-rust/releases/download/v0.10.0/protoc-gen-connect-rust-v0.10.0-darwin-aarch64",
+      "sha256": "96df0318f8fe1fd45264968f1449ff847f404c8c65dfcc55964ad5418d6b7be7",
+      "size": 3090064,
+      "format": "binary",
+      "releaseTag": "v0.10.0",
+      "binaries": {
+        "protoc-gen-connect-rust": {
+          "path": "protoc-gen-connect-rust-v0.10.0-darwin-aarch64",
+          "sha256": "96df0318f8fe1fd45264968f1449ff847f404c8c65dfcc55964ad5418d6b7be7"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/connectrpc/connect-rust/releases/download/v0.10.0/protoc-gen-connect-rust-v0.10.0-windows-x86_64.exe",
+      "sha256": "bcc194a0f0412f9866fd7026dd774a09b3ec0b6b3a621e8494cbaacc4ee1067a",
+      "size": 3633664,
+      "format": "binary",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "protoc-gen-connect-rust.exe": {
-          "path": "protoc-gen-connect-rust-v0.9.0-windows-x86_64.exe",
-          "sha256": "cfb22284fe46063203b50d096a8829d364d0cbafce5f80dd1903da0734ec56f3"
+          "path": "protoc-gen-connect-rust-v0.10.0-windows-x86_64.exe",
+          "sha256": "bcc194a0f0412f9866fd7026dd774a09b3ec0b6b3a621e8494cbaacc4ee1067a"
         }
       }
     }
