@@ -1,71 +1,45 @@
 {
   "schema": 1,
   "name": "iroh-relay",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "repository": "n0-computer/iroh",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/n0-computer/iroh/releases/download/v1.6.0/iroh-relay-v1.6.0-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "273c04f3d7c1d6367276b6b08c84fc573c519233d3bfd6ae826d4b03e8d61167",
-      "size": 4139104,
+      "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-relay-v1.7.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "5bae9cb4a5cc08a727d2dc8cb1572908daf1311db60daff863b60cb021f53704",
+      "size": 5071674,
       "format": "tar.gz",
-      "releaseTag": "v1.6.0",
+      "releaseTag": "v1.7.0",
       "binaries": {
         "iroh-relay": {
           "path": "./iroh-relay",
-          "sha256": "7faa5928087ea7e4502f5ac68ef2927cc3e572d2495741d5109c43f4181fbeb9"
-        }
-      }
-    },
-    "linux-arm64": {
-      "url": "https://github.com/n0-computer/iroh/releases/download/v1.6.0/iroh-relay-v1.6.0-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "1085ee6a158a1aa83837e0a646e13342085581c2432191b3657bf60f953e93da",
-      "size": 4018798,
-      "format": "tar.gz",
-      "releaseTag": "v1.6.0",
-      "binaries": {
-        "iroh-relay": {
-          "path": "./iroh-relay",
-          "sha256": "b7ffc27730f028a1282a2a08a4e7b34822159bc71f746c84fd0b3d6018244f39"
+          "sha256": "5465f4ec019f1d6feb0dcf5d0f311d9ed4660034f834d6c1f36a0f9974109149"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/n0-computer/iroh/releases/download/v1.6.0/iroh-relay-v1.6.0-x86_64-apple-darwin.tar.gz",
-      "sha256": "27fa0bee0e4f9aca95fe73a3053d38f6f190998189984efba0c7db9bfc1bbb61",
-      "size": 4006296,
+      "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-relay-v1.7.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "f259d2ea088c4c8fc73a5b107ecba505fdb23edfa2899b91f1d69fcf135be7d8",
+      "size": 4988532,
       "format": "tar.gz",
-      "releaseTag": "v1.6.0",
+      "releaseTag": "v1.7.0",
       "binaries": {
         "iroh-relay": {
           "path": "./iroh-relay",
-          "sha256": "74bf418791d6b2062e000c093da6ce2e2a7769c94ec5d58f275426ea538f8a66"
+          "sha256": "d34e564129d61544b6cdf33bdfdfa91c0a9800a34004a7ebcf56de72de818950"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/n0-computer/iroh/releases/download/v1.6.0/iroh-relay-v1.6.0-aarch64-apple-darwin.tar.gz",
-      "sha256": "51c494224b2a8ce515bc8122f2545f02b4a8617f9343b1b31a232a3fa53604e0",
-      "size": 3615637,
+      "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-relay-v1.7.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "6e9931ffbbcf697541bbe8ec5ce2c94e466256094a3bf655ede0b9eadb28c2ed",
+      "size": 4492191,
       "format": "tar.gz",
-      "releaseTag": "v1.6.0",
+      "releaseTag": "v1.7.0",
       "binaries": {
         "iroh-relay": {
           "path": "./iroh-relay",
-          "sha256": "e37281207c101d2dab548369a79bf006455422368dc5e1e5a6d6a4565e3b50af"
-        }
-      }
-    },
-    "win32-x64": {
-      "url": "https://github.com/n0-computer/iroh/releases/download/v1.6.0/iroh-relay-v1.6.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "d7daf9a18ac12222cf64e020c5defaa2657f534bf3f41cb6e2e4d153065b0c61",
-      "size": 3802216,
-      "format": "zip",
-      "releaseTag": "v1.6.0",
-      "binaries": {
-        "iroh-relay.exe": {
-          "path": "iroh-relay.exe",
-          "sha256": "d99706263ca362107f40e8f149c6d9db1407283f639dc1d4f3a861655af0c0be"
+          "sha256": "2b4508beb59498bdee57ffa1b13833cfa4bd3adbe0a94d1d66b484e11751ad91"
         }
       }
     }
