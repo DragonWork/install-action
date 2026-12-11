@@ -1,19 +1,45 @@
 {
   "schema": 1,
   "name": "ontoenv-cli",
-  "version": "0.6.4",
+  "version": "0.7.0",
   "repository": "gtfierro/ontoenv-rs",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/gtfierro/ontoenv-rs/releases/download/v0.6.4/ontoenv_v0.6.4_x86_64_windows_msvc.exe",
-      "releaseTag": "v0.6.4",
-      "sha256": "e24b64c1db03748fe333a19a68475b18cdececeaa3ea95ec74c589c89831315a",
-      "size": 11643904,
+    "linux-x64": {
+      "url": "https://github.com/gtfierro/ontoenv-rs/releases/download/v0.7.0/ontoenv_v0.7.0_x86_64_linux_gnu",
+      "sha256": "6e4278d0915a37f969865fdfafec1e0b927611fff47e6f93a14931ac854f3cc6",
+      "size": 17796296,
       "format": "binary",
+      "releaseTag": "v0.7.0",
+      "binaries": {
+        "ontoenv": {
+          "path": "ontoenv_v0.7.0_x86_64_linux_gnu",
+          "sha256": "6e4278d0915a37f969865fdfafec1e0b927611fff47e6f93a14931ac854f3cc6"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/gtfierro/ontoenv-rs/releases/download/v0.7.0/ontoenv_v0.7.0_aarch64_linux_gnu",
+      "sha256": "6be806af055a7bcfa731c037df159e88a2dfa6e2209ed37d554aa05b498d8c5e",
+      "size": 16019520,
+      "format": "binary",
+      "releaseTag": "v0.7.0",
+      "binaries": {
+        "ontoenv": {
+          "path": "ontoenv_v0.7.0_aarch64_linux_gnu",
+          "sha256": "6be806af055a7bcfa731c037df159e88a2dfa6e2209ed37d554aa05b498d8c5e"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/gtfierro/ontoenv-rs/releases/download/v0.7.0/ontoenv_v0.7.0_x86_64_windows_msvc.exe",
+      "sha256": "6d28b26a94c3a5ba9c9d4ba04e334761e7b252546f3520ab621817f831e1b06a",
+      "size": 12327936,
+      "format": "binary",
+      "releaseTag": "v0.7.0",
       "binaries": {
         "ontoenv.exe": {
-          "path": "ontoenv_v0.6.4_x86_64_windows_msvc.exe",
-          "sha256": "e24b64c1db03748fe333a19a68475b18cdececeaa3ea95ec74c589c89831315a"
+          "path": "ontoenv_v0.7.0_x86_64_windows_msvc.exe",
+          "sha256": "6d28b26a94c3a5ba9c9d4ba04e334761e7b252546f3520ab621817f831e1b06a"
         }
       }
     }
