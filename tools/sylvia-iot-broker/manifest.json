@@ -1,32 +1,45 @@
 {
   "schema": 1,
   "name": "sylvia-iot-broker",
-  "version": "0.5.4",
+  "version": "0.5.6",
   "repository": "woofdogtw/sylvia-iot-core",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.5.4/sylvia-iot-broker-x86_64.tar.xz",
-      "sha256": "9dea2a95ebe93e33a89f49efa63910a9cdfd58e0cd22a490ee56d35fa106a524",
-      "size": 7978844,
+      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.5.6/sylvia-iot-broker-x86_64.tar.xz",
+      "sha256": "53aa2c7fc836d774f84a47218b7cb8045edb956acce66fc65dc1eb1b593ca31f",
+      "size": 7447748,
       "format": "tar.xz",
-      "releaseTag": "v0.5.4",
+      "releaseTag": "v0.5.6",
       "binaries": {
         "sylvia-iot-broker": {
           "path": "sylvia-iot-broker",
-          "sha256": "5d67ab1fd6347cb0a5a4b111311c4bfffa5e5c570a9023953f823c0a20f709a2"
+          "sha256": "7d8912bd5b9f8128ec13d554e9ba477e73f72d56d232f74263f357b325bbe2a0"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.5.4/sylvia-iot-broker-arm64.tar.xz",
-      "sha256": "daf7611370672c53d6c80139b0876ddfa687a4e7860a5a235e806b92525a2e81",
-      "size": 6975448,
+      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.5.6/sylvia-iot-broker-arm64.tar.xz",
+      "sha256": "636eff5159e2ddf64ab0c0eb087d4ed94b85f00d2a27728330e1a476fa86cf9f",
+      "size": 6454300,
       "format": "tar.xz",
-      "releaseTag": "v0.5.4",
+      "releaseTag": "v0.5.6",
       "binaries": {
         "sylvia-iot-broker": {
           "path": "sylvia-iot-broker",
-          "sha256": "9ea6e3fc9058822830fc9820ab6009b82e1aad09b5658d5d99840d2a7ceea68a"
+          "sha256": "5e0fef70f7f4bf671629b830f6c00b8f9135f90a690d8906afdc71b721b11925"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.5.6/sylvia-iot-broker-x86_64-windows.zip",
+      "sha256": "66370e5d5b4befc2a6a87340c76e629f071323fddfb35e0d9b45bb53b384b228",
+      "size": 10198401,
+      "format": "zip",
+      "releaseTag": "v0.5.6",
+      "binaries": {
+        "sylvia-iot-broker.exe": {
+          "path": "sylvia-iot-broker.exe",
+          "sha256": "99aef8be3ed56e3f9e31954daee9f5a8f2838a2382b4e75bb07c03b523045d3a"
         }
       }
     }
