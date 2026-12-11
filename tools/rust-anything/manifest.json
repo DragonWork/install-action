@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "rust-anything",
+  "version": "5.3.1",
+  "repository": "erkamyaman/rust-anything",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "65ac50b4a4b54017cf87c229e91946745cf5f8a5fedd94775e8b6b249ac3b8cc",
+      "size": 11172860,
+      "format": "tar.gz",
+      "releaseTag": "v5.3.1",
+      "binaries": {
+        "rust-anything": {
+          "path": "rust-anything-v5.3.1-x86_64-unknown-linux-gnu/rust-anything",
+          "sha256": "b2c3a2f8553ada910ab569b88f5f1fe28a0795fa2eaf7aef5e2bf9660f56c51a"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "1d0c74d03be6b5dcb786929aac32e85827769ad3d4d3cbd405a5698bafc0a9b5",
+      "size": 10823404,
+      "format": "tar.gz",
+      "releaseTag": "v5.3.1",
+      "binaries": {
+        "rust-anything": {
+          "path": "rust-anything-v5.3.1-aarch64-unknown-linux-gnu/rust-anything",
+          "sha256": "f0cef4926cd3c11ed0637945fe6672be0a45fec626c52874e0bc82b8afb9b25f"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-x86_64-apple-darwin.tar.gz",
+      "sha256": "8f0cc1eca2725866bc34c7db9f0ed9db452f5115bf0819b0afd59ee716ff7667",
+      "size": 10901236,
+      "format": "tar.gz",
+      "releaseTag": "v5.3.1",
+      "binaries": {
+        "rust-anything": {
+          "path": "rust-anything-v5.3.1-x86_64-apple-darwin/rust-anything",
+          "sha256": "eb3b8cd57d2bad9abb4fcebd776f1736533eafcbbeaff5ac94392e5192550d84"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-aarch64-apple-darwin.tar.gz",
+      "sha256": "15c3324a5a2b10aa80e6a131fa5b994c4843848dd75c91574c8fd190ab171b93",
+      "size": 10550977,
+      "format": "tar.gz",
+      "releaseTag": "v5.3.1",
+      "binaries": {
+        "rust-anything": {
+          "path": "rust-anything-v5.3.1-aarch64-apple-darwin/rust-anything",
+          "sha256": "34709fe73af38ed56d90a0aba1235cc28fa4862b4b9508c119e472c1e1c365ba"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "545518645a136194fcaf5cc9a04cdbf08b4cea2fc11cb1ccb9d6eb62b1cb1612",
+      "size": 10296380,
+      "format": "zip",
+      "releaseTag": "v5.3.1",
+      "binaries": {
+        "rust-anything.exe": {
+          "path": "rust-anything-v5.3.1-x86_64-pc-windows-msvc/rust-anything.exe",
+          "sha256": "9cf48f1f2f7117ddc83233b5659fa9ae7341c477b6273e001a817aa09fe89610"
+        }
+      }
+    }
+  }
+}
