@@ -1,91 +1,91 @@
 {
   "schema": 1,
   "name": "proto_cli",
-  "version": "0.64.2",
+  "version": "0.65.0",
   "repository": "moonrepo/proto",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/moonrepo/proto/releases/download/v0.64.2/proto_cli-x86_64-unknown-linux-musl.tar.xz",
-      "sha256": "e3a6b117fa93edb7860ed837fa0a1d27b9365db76e0662a7725741b87805f17a",
-      "size": 13543728,
+      "url": "https://github.com/moonrepo/proto/releases/download/v0.65.0/proto_cli-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "a9a54f0db2984da8518317a1bebf06ac0fc6911197f83adc354ca32c3383d920",
+      "size": 13596240,
       "format": "tar.xz",
-      "releaseTag": "v0.64.2",
+      "releaseTag": "v0.65.0",
       "binaries": {
         "proto": {
           "path": "proto_cli-x86_64-unknown-linux-musl/proto",
-          "sha256": "cb2d6d8ef0170af02190c8eeba400c14ad94392b33905b99c7248c2064d43411"
+          "sha256": "b65dcebc89e8b039f51045f0f2b56aef5ecb7fa1c8e87ab306a72dab1917a8c7"
         },
         "proto-shim": {
           "path": "proto_cli-x86_64-unknown-linux-musl/proto-shim",
-          "sha256": "5e7fafcb3352dd24745b1deae13ad17dcb41ef4db06d571e7797226f667adb82"
+          "sha256": "b7880080eb4741dd3f4408cf32710ccb6e46dc46115d47e1d75bb26776ace2b7"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/moonrepo/proto/releases/download/v0.64.2/proto_cli-aarch64-unknown-linux-musl.tar.xz",
-      "sha256": "59bcb2c3c057754bfaad4669238e83a624f467ca26bddb91bdf91339dc4fc7f9",
-      "size": 12326324,
+      "url": "https://github.com/moonrepo/proto/releases/download/v0.65.0/proto_cli-aarch64-unknown-linux-musl.tar.xz",
+      "sha256": "578252163ac3560d4813d2f08745e6289304d3e660bd182c41bc6c9eaae9c97e",
+      "size": 12376012,
       "format": "tar.xz",
-      "releaseTag": "v0.64.2",
+      "releaseTag": "v0.65.0",
       "binaries": {
         "proto": {
           "path": "proto_cli-aarch64-unknown-linux-musl/proto",
-          "sha256": "b8e3a0baa89d2479e8189d04447a4a99fc5cb13783322f3c4e4490646ac91a4a"
+          "sha256": "c42c6442dcfd07ff6ede397f76ddf5de693a34533bf5c18fb103467ffa0926af"
         },
         "proto-shim": {
           "path": "proto_cli-aarch64-unknown-linux-musl/proto-shim",
-          "sha256": "36a24be504895efd38c3ea1d65cd777747c3f066f658c5ff8a54f88ae33dbf68"
+          "sha256": "dd88bd1bdc6f250399dd91b764bb3c4aa02d96f5309f255f2f2917db4f1496fd"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/moonrepo/proto/releases/download/v0.64.2/proto_cli-x86_64-apple-darwin.tar.xz",
-      "sha256": "9d4671d1c91ffa166cf071388470e749b3176575ba461feaf9b2242cc231fe13",
-      "size": 11297420,
+      "url": "https://github.com/moonrepo/proto/releases/download/v0.65.0/proto_cli-x86_64-apple-darwin.tar.xz",
+      "sha256": "4060aa007a33afa6c880ca16a535f635e9e0ed20a6fff33de47b048820f74205",
+      "size": 11346552,
       "format": "tar.xz",
-      "releaseTag": "v0.64.2",
+      "releaseTag": "v0.65.0",
       "binaries": {
         "proto": {
           "path": "proto_cli-x86_64-apple-darwin/proto",
-          "sha256": "ed5dc33e45c5bde6bd98a1c029f8a88b97a8bcef86111294fec75931b18be265"
+          "sha256": "16981fe53274ce5ab2789d00b85c8ef09a582d113de4fce65cd40f618e40dedd"
         },
         "proto-shim": {
           "path": "proto_cli-x86_64-apple-darwin/proto-shim",
-          "sha256": "f602b619cbac7e50a59d8e625744ecc98f68b97f3f10833c6c79b3315cecc351"
+          "sha256": "269bbe289b839f3fcbc62869041ab3e0a1e6400d584a0c96c8894f0bb28d6141"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/moonrepo/proto/releases/download/v0.64.2/proto_cli-aarch64-apple-darwin.tar.xz",
-      "sha256": "5bbcae319320c61aecf4a3a2f448b30e86b239ba4bca256677262048846e1fab",
-      "size": 9405440,
+      "url": "https://github.com/moonrepo/proto/releases/download/v0.65.0/proto_cli-aarch64-apple-darwin.tar.xz",
+      "sha256": "ac48f3342dcbc509baae3eefdc1c6f7fbf94f0b8dd898685fbbb89497e3a62cb",
+      "size": 9476944,
       "format": "tar.xz",
-      "releaseTag": "v0.64.2",
+      "releaseTag": "v0.65.0",
       "binaries": {
         "proto": {
           "path": "proto_cli-aarch64-apple-darwin/proto",
-          "sha256": "893743bd70f9ec5c57c35ca6b47b67c495048ea25cb4218bb49394e91e6a0482"
+          "sha256": "47944a625829cb32df328b90870238789923b59604b98bcfcdb3f8d03bc309ee"
         },
         "proto-shim": {
           "path": "proto_cli-aarch64-apple-darwin/proto-shim",
-          "sha256": "7f22c7f50b01c97ba360a92bfee5ad189e2369bdadb735daaf7b9811d1dc8a24"
+          "sha256": "77a719f45800d2ae00c974a99e6e8c2b525120abe8f6079e79d0d44e9c3140b5"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/moonrepo/proto/releases/download/v0.64.2/proto_cli-x86_64-pc-windows-msvc.zip",
-      "sha256": "aa0e748770db9765c2d8a998dbbc53c6251b8e38ff31a1780c9ba9963f3bacec",
-      "size": 15781126,
+      "url": "https://github.com/moonrepo/proto/releases/download/v0.65.0/proto_cli-x86_64-pc-windows-msvc.zip",
+      "sha256": "b9799e8bf0486cbe7ebc48967759332b6a8a9c0b4967b2a06176a0acce8ad916",
+      "size": 15664123,
       "format": "zip",
-      "releaseTag": "v0.64.2",
+      "releaseTag": "v0.65.0",
       "binaries": {
         "proto.exe": {
           "path": "proto.exe",
-          "sha256": "c94d6cdb6920c245cba8f447308febc4a188cb6b1d005376632a91accc1b6d20"
+          "sha256": "14c3f8537aeee112607f37d2d00f996cc4ae3397f153f41cf0a76add92cc4246"
         },
         "proto-shim.exe": {
           "path": "proto-shim.exe",
-          "sha256": "e19dd2169cda7af66913f68bd8c634742bf6eca01b75f592ef266a225f883367"
+          "sha256": "1525a1ea2c21da184cf52c1196b64d0cfe8108c9ccdc5b19ade2023dfe52bf35"
         }
       }
     }
