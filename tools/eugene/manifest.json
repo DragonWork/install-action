@@ -1,19 +1,71 @@
 {
   "schema": 1,
   "name": "eugene",
-  "version": "0.8.3",
+  "version": "0.8.5",
   "repository": "kaaveland/eugene",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/kaaveland/eugene/releases/download/0.8.3/eugene-x86_64-pc-windows-gnu.exe",
-      "releaseTag": "0.8.3",
-      "sha256": "31751d08eb946403c279c5cbf5c1be27fc1491e73bef5524735d8a242326c04d",
-      "size": 19512952,
+    "linux-x64": {
+      "url": "https://github.com/kaaveland/eugene/releases/download/0.8.5/eugene-x86_64-unknown-linux-musl",
+      "sha256": "ee38a487717de9e83555b1716741f18ecd7bb7023e91da6bc1985da2adae9122",
+      "size": 11250096,
       "format": "binary",
+      "releaseTag": "0.8.5",
+      "binaries": {
+        "eugene": {
+          "path": "eugene-x86_64-unknown-linux-musl",
+          "sha256": "ee38a487717de9e83555b1716741f18ecd7bb7023e91da6bc1985da2adae9122"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/kaaveland/eugene/releases/download/0.8.5/eugene-aarch64-unknown-linux-musl",
+      "sha256": "8057ff4119f8f26dae0ea04923ccb20d60add315af31e39673acda200c153025",
+      "size": 11042528,
+      "format": "binary",
+      "releaseTag": "0.8.5",
+      "binaries": {
+        "eugene": {
+          "path": "eugene-aarch64-unknown-linux-musl",
+          "sha256": "8057ff4119f8f26dae0ea04923ccb20d60add315af31e39673acda200c153025"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/kaaveland/eugene/releases/download/0.8.5/eugene-x86_64-apple-darwin",
+      "sha256": "59c94c42f8fb994384e572e9decd9cfed0723057e5172b476313c5f252c26144",
+      "size": 10101176,
+      "format": "binary",
+      "releaseTag": "0.8.5",
+      "binaries": {
+        "eugene": {
+          "path": "eugene-x86_64-apple-darwin",
+          "sha256": "59c94c42f8fb994384e572e9decd9cfed0723057e5172b476313c5f252c26144"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/kaaveland/eugene/releases/download/0.8.5/eugene-aarch64-apple-darwin",
+      "sha256": "ffc7987f68b66cd05669db48c8c5b74397dcf844c513d9f0875094eabb86eb8f",
+      "size": 9864960,
+      "format": "binary",
+      "releaseTag": "0.8.5",
+      "binaries": {
+        "eugene": {
+          "path": "eugene-aarch64-apple-darwin",
+          "sha256": "ffc7987f68b66cd05669db48c8c5b74397dcf844c513d9f0875094eabb86eb8f"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/kaaveland/eugene/releases/download/0.8.5/eugene-x86_64-pc-windows-gnu.exe",
+      "sha256": "2ab1f53beb6bd6800b9fc0861fd7cb13a67b9b7c5bc9e25a33da41a7ad4f0cd5",
+      "size": 20960200,
+      "format": "binary",
+      "releaseTag": "0.8.5",
       "binaries": {
         "eugene.exe": {
           "path": "eugene-x86_64-pc-windows-gnu.exe",
-          "sha256": "31751d08eb946403c279c5cbf5c1be27fc1491e73bef5524735d8a242326c04d"
+          "sha256": "2ab1f53beb6bd6800b9fc0861fd7cb13a67b9b7c5bc9e25a33da41a7ad4f0cd5"
         }
       }
     }
