@@ -1,45 +1,58 @@
 {
   "schema": 1,
   "name": "irust",
-  "version": "1.77.0",
+  "version": "1.77.2",
   "repository": "sigmaSd/IRust",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/sigmaSd/IRust/releases/download/irust%401.77.0/irust-x86_64-unknown-linux-gnu",
-      "sha256": "995a3bb20c469581730e29924a595a38b1538aaa04b862b35fb1ef5e70a1bdab",
-      "size": 1623392,
+      "url": "https://github.com/sigmaSd/IRust/releases/download/irust%401.77.2/irust-x86_64-unknown-linux-gnu",
+      "sha256": "3c62b65da53c4e3495cb4a11111e9b2e0b2f96ecd4e798f3b4805f00d9a381a8",
+      "size": 1614736,
       "format": "binary",
-      "releaseTag": "irust@1.77.0",
+      "releaseTag": "irust@1.77.2",
       "binaries": {
         "irust": {
           "path": "irust-x86_64-unknown-linux-gnu",
-          "sha256": "995a3bb20c469581730e29924a595a38b1538aaa04b862b35fb1ef5e70a1bdab"
+          "sha256": "3c62b65da53c4e3495cb4a11111e9b2e0b2f96ecd4e798f3b4805f00d9a381a8"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/sigmaSd/IRust/releases/download/irust%401.77.2/irust-x86_64-apple-darwin",
+      "sha256": "5f27b402390ab39f78ee29c66309fc674d0bbef0747868522ce341c2a507dca1",
+      "size": 1517568,
+      "format": "binary",
+      "releaseTag": "irust@1.77.2",
+      "binaries": {
+        "irust": {
+          "path": "irust-x86_64-apple-darwin",
+          "sha256": "5f27b402390ab39f78ee29c66309fc674d0bbef0747868522ce341c2a507dca1"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/sigmaSd/IRust/releases/download/irust%401.77.0/irust-aarch64-apple-darwin",
-      "sha256": "26ce5c9f6d05e758f61b6facfdb96e4933c13f22dce5981f5e1f6df6ec422f4f",
-      "size": 1416784,
+      "url": "https://github.com/sigmaSd/IRust/releases/download/irust%401.77.2/irust-aarch64-apple-darwin",
+      "sha256": "414b1e087608948f7c012748526e16df16cd7dc6d2f175522b32c571136e55a5",
+      "size": 1416800,
       "format": "binary",
-      "releaseTag": "irust@1.77.0",
+      "releaseTag": "irust@1.77.2",
       "binaries": {
         "irust": {
           "path": "irust-aarch64-apple-darwin",
-          "sha256": "26ce5c9f6d05e758f61b6facfdb96e4933c13f22dce5981f5e1f6df6ec422f4f"
+          "sha256": "414b1e087608948f7c012748526e16df16cd7dc6d2f175522b32c571136e55a5"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/sigmaSd/IRust/releases/download/irust%401.77.0/irust-x86_64-pc-windows-msvc.exe",
-      "sha256": "f3e720f79c4e257c2aec6287dc344aa97d47870e818e64d34ee85cc7c2a7960d",
-      "size": 1634816,
+      "url": "https://github.com/sigmaSd/IRust/releases/download/irust%401.77.2/irust-x86_64-pc-windows-msvc.exe",
+      "sha256": "a3706953f6e6344212da30d94751d14d95b159bb8c18d6b280d9a22adad2ba85",
+      "size": 1677312,
       "format": "binary",
-      "releaseTag": "irust@1.77.0",
+      "releaseTag": "irust@1.77.2",
       "binaries": {
         "irust.exe": {
           "path": "irust-x86_64-pc-windows-msvc.exe",
-          "sha256": "f3e720f79c4e257c2aec6287dc344aa97d47870e818e64d34ee85cc7c2a7960d"
+          "sha256": "a3706953f6e6344212da30d94751d14d95b159bb8c18d6b280d9a22adad2ba85"
         }
       }
     }
