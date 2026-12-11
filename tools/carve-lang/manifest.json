@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "carve-lang",
+  "version": "0.2.0",
+  "repository": "markup-carve/carve-rs",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/markup-carve/carve-rs/releases/download/0.2.0/carve-0.2.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "0eaa57302e478bd5e63cfb0338fc4e53129376536029e19cdc7ed2364d2782fd",
+      "size": 7096417,
+      "format": "tar.gz",
+      "releaseTag": "0.2.0",
+      "binaries": {
+        "carve": {
+          "path": "carve-0.2.0-x86_64-unknown-linux-musl/carve",
+          "sha256": "4af4b191bb2a2580cabd940bf5fcd3c5a0c7df1048f45daa89f45a7237c6fd20"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/markup-carve/carve-rs/releases/download/0.2.0/carve-0.2.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "ca1a6f208bb975eda00ade13e3df34b45b552599db23641546854e7882476d30",
+      "size": 6570183,
+      "format": "tar.gz",
+      "releaseTag": "0.2.0",
+      "binaries": {
+        "carve": {
+          "path": "carve-0.2.0-aarch64-unknown-linux-gnu/carve",
+          "sha256": "6d7951801f3cc2ab0d188ce03071641ac6a4d404cf7f6b8a61bb622d28cfb188"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/markup-carve/carve-rs/releases/download/0.2.0/carve-0.2.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "8dd6824d9dbc5037b58cc89ee02dcd498eba56f8cf591d9c90aae657b0138593",
+      "size": 6750176,
+      "format": "tar.gz",
+      "releaseTag": "0.2.0",
+      "binaries": {
+        "carve": {
+          "path": "carve-0.2.0-x86_64-apple-darwin/carve",
+          "sha256": "edc2be69a56ffa346d8fe3c1b568d7e591d77b3ee70e04512b4edb93f98ec19b"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/markup-carve/carve-rs/releases/download/0.2.0/carve-0.2.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "24c0c55d06428d920011606975d55a355205a3e2c0a73978496761b89fc9e29d",
+      "size": 6236006,
+      "format": "tar.gz",
+      "releaseTag": "0.2.0",
+      "binaries": {
+        "carve": {
+          "path": "carve-0.2.0-aarch64-apple-darwin/carve",
+          "sha256": "fcb344d701724b44efb8a03efab56efdfe21d6e40fd6a1894031d95b18377ad6"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/markup-carve/carve-rs/releases/download/0.2.0/carve-0.2.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "db7c7a95153f0e07c69c90512524adce29791706ea83b2973bc329f339f0d9b7",
+      "size": 6528059,
+      "format": "zip",
+      "releaseTag": "0.2.0",
+      "binaries": {
+        "carve.exe": {
+          "path": "carve-0.2.0-x86_64-pc-windows-msvc/carve.exe",
+          "sha256": "1cca462b15c0ed07d195b5ec24c1ba212e81857d3f549d45fb87b236a8767945"
+        }
+      }
+    }
+  }
+}
