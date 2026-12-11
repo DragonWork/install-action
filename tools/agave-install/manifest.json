@@ -1,57 +1,23 @@
 {
   "schema": 1,
   "name": "agave-install",
-  "version": "4.4.2",
+  "version": "4.5.0",
   "repository": "anza-xyz/agave",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/anza-xyz/agave/releases/download/v4.4.2/solana-release-x86_64-unknown-linux-gnu.tar.bz2",
-      "sha256": "165d29fa81f8a0bce57c647124e38b3e0f1a03fedbb29c2d197df1a780467b1b",
-      "size": 82914063,
+      "url": "https://github.com/anza-xyz/agave/releases/download/v4.5.0/solana-release-x86_64-unknown-linux-gnu.tar.bz2",
+      "sha256": "cac2dbc6ac279d0742baa5750d6ce09fded5fbac18409afce862ff97b56ceb5f",
+      "size": 77144040,
       "format": "tar.bz2",
-      "releaseTag": "v4.4.2",
+      "releaseTag": "v4.5.0",
       "binaries": {
         "agave-install": {
           "path": "solana-release/bin/agave-install",
-          "sha256": "ecb5853e9998d9cada42d5119bea3cd12bb9743aa416fd35545d00883898bfd5"
+          "sha256": "25d8d00ae1492e70f6fc115da24993d1e979adaf1132b52202e6b7283b02ef8b"
         },
         "agave-install-init": {
           "path": "solana-release/bin/agave-install-init",
-          "sha256": "b3783d2b2bac1ebfd9351c61d9afcad8b2abdf1f7158ff7c03eb3ab9436d1d70"
-        }
-      }
-    },
-    "darwin-x64": {
-      "url": "https://github.com/anza-xyz/agave/releases/download/v4.4.2/solana-release-x86_64-apple-darwin.tar.bz2",
-      "sha256": "06f3f304823708f187fe1ad4e15b26c9a0e7d7f00799f046fcd4058011f68431",
-      "size": 77712501,
-      "format": "tar.bz2",
-      "releaseTag": "v4.4.2",
-      "binaries": {
-        "agave-install": {
-          "path": "solana-release/bin/agave-install",
-          "sha256": "6d5c4882365bc2711598b46420dd0974b42545e29dfe450726791c47bca00a26"
-        },
-        "agave-install-init": {
-          "path": "solana-release/bin/agave-install-init",
-          "sha256": "e709cb631a17740ec8d22918a8ecc5e4e392b1251df136c1846ec77a425b2f66"
-        }
-      }
-    },
-    "darwin-arm64": {
-      "url": "https://github.com/anza-xyz/agave/releases/download/v4.4.2/solana-release-aarch64-apple-darwin.tar.bz2",
-      "sha256": "19d06726f39244e372944b889dda66f04e78afed1bee909f0e717edea392e4f2",
-      "size": 75398711,
-      "format": "tar.bz2",
-      "releaseTag": "v4.4.2",
-      "binaries": {
-        "agave-install": {
-          "path": "solana-release/bin/agave-install",
-          "sha256": "8b846fb723cf697f6a7b5b09a77f4ec367da1a52bb478523ea358dc4ff5c0fb8"
-        },
-        "agave-install-init": {
-          "path": "solana-release/bin/agave-install-init",
-          "sha256": "c516cec8c1be7c4b5f39faca1ea23220d8e27e5de5ae61af7577b13ab8fc5e63"
+          "sha256": "86915550a9c2667bfd9b52f7e95578f21954936bb609363dfd9a444b72ecffd2"
         }
       }
     }
