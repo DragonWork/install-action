@@ -1,32 +1,45 @@
 {
   "schema": 1,
   "name": "sylvia-iot-coremgr-cli",
-  "version": "0.5.4",
+  "version": "0.5.6",
   "repository": "woofdogtw/sylvia-iot-core",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.5.4/sylvia-iot-coremgr-cli-x86_64.tar.xz",
-      "sha256": "874963234e9cd3583a995cfd9f85535144009b30f9d339ebec1771349b3e6fd2",
-      "size": 2901080,
+      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.5.6/sylvia-iot-coremgr-cli-x86_64.tar.xz",
+      "sha256": "ea23e990dd576a5db79ccb94f1d7e65fc4cc52a88d7a5bfed981f04de7d02ee2",
+      "size": 2683436,
       "format": "tar.xz",
-      "releaseTag": "v0.5.4",
+      "releaseTag": "v0.5.6",
       "binaries": {
         "sylvia-iot-coremgr-cli": {
           "path": "sylvia-iot-coremgr-cli",
-          "sha256": "fc647b443d418df8c375e0409fd0eafc48e57c81aee136b0c0ab09095dd158c7"
+          "sha256": "936b5fd7f549a12fed72f030e368d411022e75ae4e48c1b80d3de74ec6fbc72b"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.5.4/sylvia-iot-coremgr-cli-arm64.tar.xz",
-      "sha256": "4e3df3250c6cf2c5bbb5c05b89d51d1b806c00e165240d59ad145829be03c505",
-      "size": 2504960,
+      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.5.6/sylvia-iot-coremgr-cli-arm64.tar.xz",
+      "sha256": "3aa2f0c92bec54db5cf7457b371acfff61d730f3e5afa944d45a18a5022b0509",
+      "size": 2314676,
       "format": "tar.xz",
-      "releaseTag": "v0.5.4",
+      "releaseTag": "v0.5.6",
       "binaries": {
         "sylvia-iot-coremgr-cli": {
           "path": "sylvia-iot-coremgr-cli",
-          "sha256": "bc4c82588501c72d5154699243282ab4158a1f96f958b2bbdc627ae4389245b8"
+          "sha256": "9e129f8efeee608d43ed87964d374e78bd2f32828dffb5a3fb846201ff3c0ae0"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.5.6/sylvia-iot-coremgr-cli-x86_64-windows.zip",
+      "sha256": "c5a709a1a3d6dad2f343f746dee46b5e24d7f8b6ac4a302cb1f2cf9a089934c9",
+      "size": 3441644,
+      "format": "zip",
+      "releaseTag": "v0.5.6",
+      "binaries": {
+        "sylvia-iot-coremgr-cli.exe": {
+          "path": "sylvia-iot-coremgr-cli.exe",
+          "sha256": "8e4bec284300d7514e239b18594cccc9e1829818af7835f9f57b35e9040fa6d9"
         }
       }
     }
