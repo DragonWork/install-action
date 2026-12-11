@@ -1,45 +1,32 @@
 {
   "schema": 1,
   "name": "lux-cli",
-  "version": "0.55.5",
+  "version": "0.55.6",
   "repository": "lumen-oss/lux",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/lumen-oss/lux/releases/download/v0.55.5/lux-0.55.5-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "93721784ffd64b71c9474fed58344dc6ba747fd9b7bd14bfc2313a7c083e9ff1",
-      "size": 96087801,
+      "url": "https://github.com/lumen-oss/lux/releases/download/v0.55.6/lux-0.55.6-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "29a3369fc031a07bdca52528a7143fdb23d3b166828b7c4f71ea42576e031ce5",
+      "size": 96470344,
       "format": "tar.gz",
-      "releaseTag": "v0.55.5",
+      "releaseTag": "v0.55.6",
       "binaries": {
         "lx": {
           "path": "lx",
-          "sha256": "e50e2f19dccdf2ed2ba157f0fcf35ecd85c1624e5e9e1f02d085258f672f23b5"
+          "sha256": "e89a55c5c2e81d38642cc37ba60068c6050cecce2a2349d0e8674906655454af"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/lumen-oss/lux/releases/download/v0.55.5/lux-0.55.5-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "3e7322ea58e5d56158ab2099e990cc04d40f764edd89dcfc4076460932d7a258",
-      "size": 95343382,
+      "url": "https://github.com/lumen-oss/lux/releases/download/v0.55.6/lux-0.55.6-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "ab67b38d6bb7d9999bf14a52ba76359dcbfc4d22f93104ada91ee09a423fcd24",
+      "size": 95676016,
       "format": "tar.gz",
-      "releaseTag": "v0.55.5",
+      "releaseTag": "v0.55.6",
       "binaries": {
         "lx": {
           "path": "lx",
-          "sha256": "828226717236d0152f43091514b88aa3e1cd75a6e0084f222d7e4a7be4980036"
-        }
-      }
-    },
-    "darwin-arm64": {
-      "url": "https://github.com/lumen-oss/lux/releases/download/v0.55.5/lx-aarch64-apple-darwin.tar.gz",
-      "sha256": "009b85d00768eafcb87549e2c2b125379626be78ae442598dca8d1611da2f825",
-      "size": 13343664,
-      "format": "tar.gz",
-      "releaseTag": "v0.55.5",
-      "binaries": {
-        "lx": {
-          "path": "lx",
-          "sha256": "8de2996f25c0f5c40d581940aa2c652078b1b66855fab4ee1c31a9204fe79218"
+          "sha256": "3b590a0492743ebe71de8ca67d0eb2327f0f1423eb6b4d58bc1f2a2598e06b1f"
         }
       }
     }
