@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "upki-cli",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "repository": "rustls/upki",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/rustls/upki/releases/download/v1.0.4/upki-cli-x86_64-unknown-linux-musl.tar.xz",
-      "sha256": "87c61910230b385fd74accf8686b715684c6d9bd17bd790e5272cd3292399117",
-      "size": 2732496,
+      "url": "https://github.com/rustls/upki/releases/download/v1.0.5/upki-cli-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "0cfecac03cdabd8bf0ca149a7799230ffbb4e7579eda31b27f7cd03be9392970",
+      "size": 2758464,
       "format": "tar.xz",
-      "releaseTag": "v1.0.4",
+      "releaseTag": "v1.0.5",
       "binaries": {
         "upki": {
           "path": "upki-cli-x86_64-unknown-linux-musl/upki",
-          "sha256": "6368e33d65d2acaa48ee5ab07ac652c134e15cbb4dc0f49e3668c0190ee30f10"
+          "sha256": "200c20e4e652365cb5b6d84b39f1b0a8065e4ac826e7b96cbb8b70e4d0e50abc"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/rustls/upki/releases/download/v1.0.4/upki-cli-aarch64-unknown-linux-gnu.tar.xz",
-      "sha256": "c5647aa7e6cf6a68815439e8021821872eed96131063a24312769103919ae224",
-      "size": 2436812,
+      "url": "https://github.com/rustls/upki/releases/download/v1.0.5/upki-cli-aarch64-unknown-linux-gnu.tar.xz",
+      "sha256": "54b41d70926421fe1ec899a8f56f4ac360a617ed989ce9f995260a9cc66ac1c2",
+      "size": 2460692,
       "format": "tar.xz",
-      "releaseTag": "v1.0.4",
+      "releaseTag": "v1.0.5",
       "binaries": {
         "upki": {
           "path": "upki-cli-aarch64-unknown-linux-gnu/upki",
-          "sha256": "5474afa1a34c05857fa384955d245e912cff7c2bb1943a24e65fc7744da9b8d4"
+          "sha256": "6a6961251bf7d86d7402688620c4a330aa5b824e8ff657529e19659211bdfa0a"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/rustls/upki/releases/download/v1.0.4/upki-cli-aarch64-apple-darwin.tar.xz",
-      "sha256": "1cd6130f3a6e231333f15491eb608b5b4e3df96d855db7ec53a56ed9a5dc47f6",
-      "size": 2309360,
+      "url": "https://github.com/rustls/upki/releases/download/v1.0.5/upki-cli-aarch64-apple-darwin.tar.xz",
+      "sha256": "0914c41932db6eb896138f584e4bf52482c5c18a0e7f5d8ef5db6a00f21cd11d",
+      "size": 2336244,
       "format": "tar.xz",
-      "releaseTag": "v1.0.4",
+      "releaseTag": "v1.0.5",
       "binaries": {
         "upki": {
           "path": "upki-cli-aarch64-apple-darwin/upki",
-          "sha256": "a792c62ddae641fa08bb1f9f0e180ffba0ab0162350c7053bb9605202d60f8be"
+          "sha256": "7ba968936275f7de1fe7d1568e9468a44e4ed7bbb5e4e4fde95592c55722c8d6"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/rustls/upki/releases/download/v1.0.4/upki-cli-x86_64-pc-windows-msvc.zip",
-      "sha256": "d5677c33ae33a1457a274d6f60b513c265b890da7176ad4fbd9845024aa48876",
-      "size": 3230398,
+      "url": "https://github.com/rustls/upki/releases/download/v1.0.5/upki-cli-x86_64-pc-windows-msvc.zip",
+      "sha256": "d0aea5a1bc648283ec8a40641e4f5bfad92c3965129c4dd7cf1744084550668d",
+      "size": 3266068,
       "format": "zip",
-      "releaseTag": "v1.0.4",
+      "releaseTag": "v1.0.5",
       "binaries": {
         "upki.exe": {
           "path": "upki.exe",
-          "sha256": "ad77c718b4b78f3f755cc59755828e00a73362fed28fa59dbba3d7575e4e3a53"
+          "sha256": "ab1bae011370cd4b166a78e9d45c067831da1cc19ff8604a1228d8fca888927c"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/rustls/upki/releases/download/v1.0.4/upki-cli-aarch64-pc-windows-msvc.zip",
-      "sha256": "2e25084e2a593f9598d62bf00f84c2c23b7f2c578da9fedd3a6e01bccafa0c85",
-      "size": 3198025,
+      "url": "https://github.com/rustls/upki/releases/download/v1.0.5/upki-cli-aarch64-pc-windows-msvc.zip",
+      "sha256": "1f0fe3696d503ce123fdf74d3ef2743311e2a6d84222132a414fc03e03ab1198",
+      "size": 3234284,
       "format": "zip",
-      "releaseTag": "v1.0.4",
+      "releaseTag": "v1.0.5",
       "binaries": {
         "upki.exe": {
           "path": "upki.exe",
-          "sha256": "fba6ad15cebc09d6ffd658e5e9a35d68fa62048bd2d49fc4ad4068cb552002ca"
+          "sha256": "d83a171d28ffa88fa4e3a8c783e7c8fcfeef2761856b5962d8ef49b7117cc596"
         }
       }
     }
