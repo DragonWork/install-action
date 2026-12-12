@@ -37,6 +37,8 @@ test('standalone executables are checksum-verified and installed directly', asyn
   artifact.binaries['sample-cli'] = { path: 'sample-cli_linux_x64_bin', sha256: sha256(binary) };
   const result = await install(manifest, root, { platform: 'linux-x64', fetcher: async () => new Response(binary) });
   assert.deepEqual(await fs.readFile(path.join(result.bin, 'sample-cli')), binary);
+  artifact.binaries['sample-cli'].sha256 = '0'.repeat(64);
+  await assert.rejects(install(manifest, root, { platform: 'linux-x64', fetcher: assert.fail }), /Executable SHA-256/);
 });
 
 test('ZIP installation handles streaming entries and unrelated Unicode files on every runner', async t => {
@@ -141,6 +143,25 @@ test('download rejects untrusted redirects and oversized responses', async () =>
   await assert.rejects(download('https://github.com/example/asset', {
     fetcher: async () => new Response('too large'), limit: 3,
   }), /size limit/);
+});
+
+test('pinned downloads assemble chunks and cancel as soon as the declared size is exceeded', async () => {
+  let cancelled = false;
+  const fetcher = async () => new Response(new ReadableStream({
+    start(controller) {
+      controller.enqueue(Buffer.from('abc'));
+      controller.enqueue(Buffer.from('def'));
+      controller.close();
+    },
+    cancel() { cancelled = true; },
+  }));
+  const url = 'https://github.com/example/asset';
+  const bytes = await download(url, { size: 6, expected: sha256('abcdef'), fetcher });
+  assert.equal(bytes.toString(), 'abcdef');
+  await assert.rejects(download(url, { size: 2, fetcher }), /Archive size/);
+  assert.equal(cancelled, true);
+  await assert.rejects(download(url, { size: 7, fetcher }), /Archive size/);
+  await assert.rejects(download(url, { size: 6, limit: 5, fetcher: assert.fail }), /archive size/);
 });
 
 test('timed-out bodies restart from the release URL with fresh deadlines and intact hashes', async t => {
