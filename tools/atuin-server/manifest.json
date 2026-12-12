@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "atuin-server",
-  "version": "18.27.0",
+  "version": "18.28.0",
   "repository": "atuinsh/atuin",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/atuinsh/atuin/releases/download/v18.27.0/atuin-server-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "12a43b764d564d1f7acfbdde14cc05ed1e92d7014e798187959c437cd38634c6",
-      "size": 8102230,
+      "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "c68d148a9f8e798558ab31f8bb7e3aa9e0af158421a76152db923be3cb516e9f",
+      "size": 8103539,
       "format": "tar.gz",
-      "releaseTag": "v18.27.0",
+      "releaseTag": "v18.28.0",
       "binaries": {
         "atuin-server": {
           "path": "atuin-server-x86_64-unknown-linux-musl/atuin-server",
-          "sha256": "2852ce0568b5772942baacbe09bdac9989ce5eca42feec342ac85c6e6be7605e"
+          "sha256": "891edbbed2eec3708396f60297d676f72f09a211c18d096f76a02225cd3aaf7e"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/atuinsh/atuin/releases/download/v18.27.0/atuin-server-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "98c46d8fbc34e163c56da5280c62d000028209fc4e72ecc9cf94381626d18c2d",
-      "size": 7859298,
+      "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "6c9d39869205b41d43ff32b5be5fdf53e362fd747795e5452fba2c61f062c109",
+      "size": 7859766,
       "format": "tar.gz",
-      "releaseTag": "v18.27.0",
+      "releaseTag": "v18.28.0",
       "binaries": {
         "atuin-server": {
           "path": "atuin-server-aarch64-unknown-linux-musl/atuin-server",
-          "sha256": "e23598940c52898be721e3b1891e5f62c5087afd71c745f588e5a8f8f189ca0d"
+          "sha256": "bfbfaa903fefda7991996dbc4c7440d82e0ae8a724a52fdddde0148ceaf8a82c"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/atuinsh/atuin/releases/download/v18.27.0/atuin-server-x86_64-apple-darwin.tar.gz",
-      "sha256": "c339ad54f751bafcc0c240fe9ea7a55352f9958768cc90ea8286a510c8e8bf6f",
-      "size": 5488366,
+      "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-x86_64-apple-darwin.tar.gz",
+      "sha256": "748617d71dc54cf0cc2aa6eb005f89643d7d2f82e3a4720031060a62d5d13333",
+      "size": 5490534,
       "format": "tar.gz",
-      "releaseTag": "v18.27.0",
+      "releaseTag": "v18.28.0",
       "binaries": {
         "atuin-server": {
           "path": "atuin-server-x86_64-apple-darwin/atuin-server",
-          "sha256": "743f906dfde159e664499efb47a3507c0305544ed7b424a9120c392c9a58916d"
+          "sha256": "38b22b8fc05ecd232373de1f676f030a087e98ebdef634bb997bce858f648054"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/atuinsh/atuin/releases/download/v18.27.0/atuin-server-aarch64-apple-darwin.tar.gz",
-      "sha256": "3950d5d09b390206a1dfcae42288f3c20f9f5ec9b942964b9703bb17c5bb0dee",
-      "size": 5163814,
+      "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-aarch64-apple-darwin.tar.gz",
+      "sha256": "62a2d59792624f54530f037702898dc375eed750ef3d348a00d8a3b25eaf6c6a",
+      "size": 5169111,
       "format": "tar.gz",
-      "releaseTag": "v18.27.0",
+      "releaseTag": "v18.28.0",
       "binaries": {
         "atuin-server": {
           "path": "atuin-server-aarch64-apple-darwin/atuin-server",
-          "sha256": "812984f8837878b5d3849b7c230b799e9b3480a409ff450da42bca8c7fa55697"
+          "sha256": "34bc4afcbf6bb836256a15d3f0b5894de6530012c7726dc4278fc2f078a093c5"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/atuinsh/atuin/releases/download/v18.27.0/atuin-server-x86_64-pc-windows-msvc.zip",
-      "sha256": "e81c98f636e0eab64b81c4b824d51874bdd4e3f0a5dd9a8566b0fa9dde03a71f",
-      "size": 5954192,
+      "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-x86_64-pc-windows-msvc.zip",
+      "sha256": "213a2ff38cd30e60121370fa430d930a23df3984db1881d359cd3304e8ee62f4",
+      "size": 5950083,
       "format": "zip",
-      "releaseTag": "v18.27.0",
+      "releaseTag": "v18.28.0",
       "binaries": {
         "atuin-server.exe": {
           "path": "atuin-server.exe",
-          "sha256": "ccfbee6d7beca8a163aa8ef4debb0e43172c9b99002fbba50f979580278a0024"
+          "sha256": "bbf5bd3a691472010a8b98a866f3080ee0f9120d530cdcd735ad52b635c6ebd2"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/atuinsh/atuin/releases/download/v18.27.0/atuin-server-aarch64-pc-windows-msvc.zip",
-      "sha256": "0f0d453c7ce5c52e1c4c71d9d1fe71cfedb8cdf8b20c9970efb3a4fd744a9227",
-      "size": 5508263,
+      "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-aarch64-pc-windows-msvc.zip",
+      "sha256": "0ac87b052b3516b1c84c42d756d792475123d4ce9c816ba9302f2e3a187fb307",
+      "size": 5516127,
       "format": "zip",
-      "releaseTag": "v18.27.0",
+      "releaseTag": "v18.28.0",
       "binaries": {
         "atuin-server.exe": {
           "path": "atuin-server.exe",
-          "sha256": "b58b05350840df0d21607e3b376d795dfde5348529f65a4a9b8be4f9faf71f3d"
+          "sha256": "71d0c675be77ab3b53c72a02aa82f8ac0d8905093719640d2f11071a1c6fe8e4"
         }
       }
     }
