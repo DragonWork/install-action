@@ -9,20 +9,21 @@ const { compareVersions, standaloneBinary } = require('./update-tools.cjs');
 const { popularity } = require('./popularity.cjs');
 const { tagRefs } = require('./github.cjs');
 
-// Older pins can assign one release asset to several unrelated commands.
-function conflictingPins(manifests) {
-  const named = new Set(), unmatched = [];
+function commands(artifact) {
+  return Object.keys(artifact.binaries).map(name => name.replace(/\.exe$/, ''));
+}
+
+function repositoryCommands(manifests) {
+  const repositories = new Map();
   for (const manifest of manifests) {
     validateManifest(manifest);
+    if (!repositories.has(manifest.repository)) repositories.set(manifest.repository, new Set());
+    const names = repositories.get(manifest.repository);
     for (const artifact of Object.values(manifest.artifacts)) {
-      if (artifact.format !== 'binary') continue;
-      const asset = decodeURIComponent(new URL(artifact.url).pathname.split('/').at(-1));
-      const commands = Object.keys(artifact.binaries).map(name => name.replace(/\.exe$/, ''));
-      if (standaloneBinary(asset, manifest.name, commands)) named.add(artifact.url);
-      else unmatched.push(artifact);
+      for (const name of commands(artifact)) names.add(name);
     }
   }
-  return new Set(unmatched.filter(artifact => named.has(artifact.url)));
+  return repositories;
 }
 
 function catalogIndex(manifests, refs, catalog) {
@@ -33,9 +34,16 @@ function catalogIndex(manifests, refs, catalog) {
   assert(versions.length, 'No published installer tag.');
   const engine = { version: versions[0].slice(1), sha: refs.get(versions[0]) };
   assert(/^[a-f0-9]{40}$/.test(engine.sha), 'Invalid installer commit.');
-  const conflicts = conflictingPins(manifests);
+  const repositories = repositoryCommands(manifests);
   const tools = manifests.map(manifest => {
-    const platforms = Object.keys(manifest.artifacts).filter(platform => !conflicts.has(manifest.artifacts[platform]));
+    const platforms = Object.keys(manifest.artifacts).filter(platform => {
+      const artifact = manifest.artifacts[platform];
+      if (artifact.format !== 'binary') return true;
+      // Older pins may name a sibling command from a different release of the same repository.
+      const asset = decodeURIComponent(new URL(artifact.url).pathname.split('/').at(-1));
+      return standaloneBinary(asset, manifest.name, commands(artifact))
+        || !standaloneBinary(asset, manifest.name, [...repositories.get(manifest.repository)]);
+    });
     const sha = refs.get(`${manifest.name}/v${manifest.version}`);
     assert(/^[a-f0-9]{40}$/.test(sha || ''), `Missing version tag for ${manifest.name}.`);
     const yanked = Object.hasOwn(catalog.yanked, manifest.name) ? catalog.yanked[manifest.name] : [];
@@ -44,8 +52,7 @@ function catalogIndex(manifests, refs, catalog) {
     return {
       name: manifest.name, version: manifest.version, sha,
       platforms: platforms.sort(),
-      binaries: [...new Set(platforms.flatMap(platform =>
-        Object.keys(manifest.artifacts[platform].binaries).map(name => name.replace(/\.exe$/, ''))))].sort(),
+      binaries: [...new Set(platforms.flatMap(platform => commands(manifest.artifacts[platform])))].sort(),
       yanked: yanked.includes(manifest.version),
       popularity: popularity(stats),
       recentDownloads: stats.recentDownloads ?? null,

@@ -60,6 +60,10 @@ test('the catalog omits mismatched standalone pins without hiding valid platform
   const tools = (...items) => catalogIndex(items, refs, { schema: 3, yanked: {} }).tools;
   assert.deepEqual(tools(manifest)[0].platforms, ['linux-x64', 'win32-x64']);
   assert.deepEqual(tools(manifest, other).map(tool => tool.platforms), [['win32-x64'], ['linux-x64']]);
+  other.version = '1.1.0';
+  other.artifacts['win32-x64'].releaseTag = 'v1.1.0';
+  other.artifacts['win32-x64'].url = other.artifacts['win32-x64'].url.replace('v1.0.0', 'v1.1.0');
+  refs.set('other/v1.1.0', 'd'.repeat(40));
   delete manifest.artifacts['linux-x64'];
   assert.deepEqual(tools(manifest, other).map(tool => tool.name), ['other']);
 });
