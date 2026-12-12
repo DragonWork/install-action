@@ -1,45 +1,71 @@
 {
   "schema": 1,
   "name": "bacon",
-  "version": "3.26.0",
+  "version": "3.27.0",
   "repository": "Canop/bacon",
   "artifacts": {
-    "darwin-x64": {
-      "url": "https://github.com/Canop/bacon/releases/download/v3.26.0/bacon_3.26.0.zip",
-      "sha256": "a23260e9f23f63b2363830f15c685da4032477d55258d9e646c39f9680f3f75a",
-      "size": 21738197,
-      "format": "zip",
-      "releaseTag": "v3.26.0",
+    "linux-x64": {
+      "url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "3450503b6c2e6f11d13d1cad868c4ebf5f95d455204d7305a0e69bb86dd64654",
+      "size": 2887198,
+      "format": "tar.gz",
+      "releaseTag": "v3.27.0",
       "binaries": {
         "bacon": {
-          "path": "x86_64-apple-darwin/bacon",
-          "sha256": "f4f0d0d61fb02d886300cfc0fb3da0adbf403b2a319391b070a91b63b214bd0d"
+          "path": "bacon-v3.27.0-x86_64-unknown-linux-musl/bacon",
+          "sha256": "c35b1f84f1358476e45849babb2186d9db738642ff4cdb0d7e9e96736025b85b"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "a8113f7a22a4ce76ee0b5b7626dbd90eca30f9acb12a849ade4347fcb4dfbea6",
+      "size": 2703577,
+      "format": "tar.gz",
+      "releaseTag": "v3.27.0",
+      "binaries": {
+        "bacon": {
+          "path": "bacon-v3.27.0-aarch64-unknown-linux-musl/bacon",
+          "sha256": "77df9c1feec6603536d87008eabfb83200b57dd3785568066216e00eb77b8c70"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "1398bacade8963e3fbbb7c48ee12a65504777b5ed6d3aa34f3bac9106a8354e4",
+      "size": 3645939,
+      "format": "tar.gz",
+      "releaseTag": "v3.27.0",
+      "binaries": {
+        "bacon": {
+          "path": "bacon-v3.27.0-x86_64-apple-darwin/bacon",
+          "sha256": "f72e47b476f07d13f1e757d247aa392f807d40bbce4d637d8057e7cce9623076"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/Canop/bacon/releases/download/v3.26.0/bacon_3.26.0.zip",
-      "sha256": "a23260e9f23f63b2363830f15c685da4032477d55258d9e646c39f9680f3f75a",
-      "size": 21738197,
-      "format": "zip",
-      "releaseTag": "v3.26.0",
+      "url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "c9a2106073b5421ace629a1b149a342069e36146cc86aa30e5ed3dfbfa16e3f5",
+      "size": 3440087,
+      "format": "tar.gz",
+      "releaseTag": "v3.27.0",
       "binaries": {
         "bacon": {
-          "path": "aarch64-apple-darwin/bacon",
-          "sha256": "c115131fde8479e32a31f121f75289072df747f7b2434d98f32f9085b95f8ad8"
+          "path": "bacon-v3.27.0-aarch64-apple-darwin/bacon",
+          "sha256": "c945bf5c19bd1f6c66fdfc1e236dd647b67ca1e58f22f966356cb19b4624f82b"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/Canop/bacon/releases/download/v3.26.0/bacon_3.26.0.zip",
-      "sha256": "a23260e9f23f63b2363830f15c685da4032477d55258d9e646c39f9680f3f75a",
-      "size": 21738197,
+      "url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-pc-windows-gnu.zip",
+      "sha256": "67548183923cc452eefce93b768bf8e624bdd67007eb06a62a8908a7d292a462",
+      "size": 3722404,
       "format": "zip",
-      "releaseTag": "v3.26.0",
+      "releaseTag": "v3.27.0",
       "binaries": {
         "bacon.exe": {
-          "path": "x86_64-pc-windows-gnu/bacon.exe",
-          "sha256": "d9b4fe0d2ba036144b9c9c4139adf93dcd2e2474b37e093eb9cebfd784c1d6ff"
+          "path": "bacon-v3.27.0-x86_64-pc-windows-gnu/bacon.exe",
+          "sha256": "6e37890c978dc19494fe05c7effe4d970bb387ecf1e5bc805ca44a3407877ab7"
         }
       }
     }
