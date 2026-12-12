@@ -45,6 +45,25 @@ test('catalog pins come from installer and tool version tags, with yank status r
   assert.equal(catalogIndex([manifest], refs, { schema: 2, yanked: {} }).tools[0].yanked, false);
 });
 
+test('the catalog omits mismatched standalone pins without hiding valid platforms', () => {
+  const { manifest } = sample();
+  const linux = manifest.artifacts['linux-x64'];
+  manifest.artifacts['win32-x64'] = {
+    ...linux, format: 'binary', url: linux.url.replace('sample-cli.tar.gz', 'other-x64.exe'),
+    binaries: { 'sample-cli.exe': { path: 'other-x64.exe', sha256: linux.sha256 } },
+  };
+  const other = structuredClone(manifest);
+  other.name = 'other';
+  delete other.artifacts['linux-x64'];
+  other.artifacts['win32-x64'].binaries = { 'other.exe': { path: 'other-x64.exe', sha256: linux.sha256 } };
+  const refs = new Map([['v1.0.0', 'a'.repeat(40)], ['sample-cli/v1.0.0', 'b'.repeat(40)], ['other/v1.0.0', 'c'.repeat(40)]]);
+  const tools = (...items) => catalogIndex(items, refs, { schema: 3, yanked: {} }).tools;
+  assert.deepEqual(tools(manifest)[0].platforms, ['linux-x64', 'win32-x64']);
+  assert.deepEqual(tools(manifest, other).map(tool => tool.platforms), [['win32-x64'], ['linux-x64']]);
+  delete manifest.artifacts['linux-x64'];
+  assert.deepEqual(tools(manifest, other).map(tool => tool.name), ['other']);
+});
+
 test('search combines crate names, executable names, and platform filters', async () => {
   const { filterTools } = await import('../site/catalog.mjs');
   const tools = [

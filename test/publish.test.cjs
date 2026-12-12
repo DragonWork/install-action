@@ -196,12 +196,32 @@ test('unlabelled CPUs and optional binaries are resolved from executable content
   const release = { repository: 'example/sample-cli', tag_name: 'v1.0.0', assets: [...data].map(([name, bytes]) => ({
     name, state: 'uploaded', size: bytes.length, browser_download_url: `https://github.com/example/sample-cli/releases/download/v1.0.0/${name}`,
   })) };
+  release.assets.unshift({ name: 'sample-cli-src.tar.gz', state: 'uploaded', size: 200_000_000,
+    browser_download_url: 'https://github.com/example/sample-cli/releases/download/v1.0.0/sample-cli-src.tar.gz' });
   const record = { downloads: 10000, version: '1.0.0', repository: 'https://github.com/example/sample-cli', binaries: ['sample-cli', 'optional-server'] };
   const { manifest } = await generate('sample-cli', null, { record, release });
   assert.deepEqual(Object.keys(manifest.artifacts), ['linux-x64', 'darwin-x64', 'darwin-arm64']);
   assert.deepEqual(Object.keys(manifest.artifacts['linux-x64'].binaries), ['sample-cli']);
   assert.equal(downloads, 2);
   assert.equal(manifest.artifacts['darwin-x64'].sha256, manifest.artifacts['darwin-arm64'].sha256);
+});
+
+test('standalone downloads match the requested command in a multi-tool release', async t => {
+  const bytes = executable('win32-x64');
+  const names = ['x86_64-pc-windows-msvc-cpz.exe', 'x86_64-pc-windows-msvc-rmz.exe'];
+  const release = { repository: 'example/fuc', tag_name: '3.2.1', assets: names.map(name => ({
+    name, state: 'uploaded', size: bytes.length, browser_download_url: `https://github.com/example/fuc/releases/download/3.2.1/${name}`,
+  })) };
+  const record = { version: '3.2.1', downloads: 10000, repository: 'https://github.com/example/fuc', binaries: ['rmz'] };
+  const fetcher = t.mock.method(global, 'fetch', async url => {
+    assert.equal(url, release.assets[1].browser_download_url);
+    return new Response(bytes);
+  });
+  const { manifest } = await generate('rmz', null, { record, release });
+  assert.equal(manifest.artifacts['win32-x64'].binaries['rmz.exe'].path, names[1]);
+  release.assets.pop();
+  await assert.rejects(generate('rmz', null, { record, release }), /No prebuilt/);
+  assert.equal(fetcher.mock.callCount(), 1);
 });
 
 test('a misleading CPU filename cannot publish the wrong architecture', async t => {

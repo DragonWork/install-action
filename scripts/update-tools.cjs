@@ -3,7 +3,7 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const os = require('node:os');
-const { assert, NAME, VERSION, sha256, download, extractBinary, archivePath, validateManifest,
+const { assert, NAME, VERSION, MAX_ARCHIVE, sha256, download, extractBinary, archivePath, validateManifest,
   archiveEntries, releaseTags, writeCommand, failure } = require('../lib/common.cjs');
 const { api } = require('./github.cjs');
 const { popularity } = require('./popularity.cjs');
@@ -54,6 +54,7 @@ function assetCandidates(assets, platform, name, binaries) {
   };
   const stem = asset => asset.name.replace(/\.(?:tar(?:\.(?:gz|xz|zst|bz2?))?|tgz|txz|tzst|tzstd|tbz2?|zip|exe|deb)$/, '');
   return assets.filter(asset => asset.state === 'uploaded' && assetFormat(asset.name, binaries)
+    && (asset.size === undefined || (asset.size > 0 && asset.size <= MAX_ARCHIVE))
     && !/linux[-_.](?:android|androideabi)(?:[-_.]|$)/i.test(asset.name)
     && (targets.some(target => asset.name.includes(target)) || (
       (!explicitArch.test(asset.name) || arch.test(asset.name))
@@ -222,16 +223,26 @@ async function canonicalRepository(repository) {
   return canonical;
 }
 
-async function inspectAsset(asset, binaries, temporary) {
+// A release can contain standalone executables for several crates.
+function standaloneBinary(asset, crate, binaries) {
+  const suffix = /^(?:v?\d+|x86|x64|amd64|arm64|aarch64|linux|win(?:dows|32|64)?|darwin|macos|osx|apple|gnu|musl|universal|static|bin|exe|cli)$/i;
+  const matches = name => {
+    const match = new RegExp(`(?:^|[-_.])${RegExp.escape(name)}(?:$|[-_.]+([^-_.]+))`, 'i').exec(asset);
+    return match && (!match[1] || suffix.test(match[1]));
+  };
+  const named = binaries.filter(matches).sort((a, b) => b.length - a.length);
+  return named[0] || (binaries.length === 1 && matches(crate) ? binaries[0] : undefined);
+}
+
+async function inspectAsset(asset, name, binaries, temporary) {
   const format = assetFormat(asset.name, binaries);
+  const binary = format === 'binary' && standaloneBinary(asset.name, name, binaries);
+  if (format === 'binary' && !binary) return { files: [] };
   const expected = /^sha256:[a-f0-9]{64}$/.test(asset.digest || '') ? asset.digest.slice(7) : undefined;
   const bytes = await download(asset.browser_download_url, { expected, size: asset.size });
   const files = [];
   if (format === 'binary') {
-    const matches = binaries.filter(binary => asset.name === binary || asset.name.startsWith(binary + '-')
-      || asset.name.startsWith(binary + '_') || asset.name.startsWith(binary + '.')).sort((a, b) => b.length - a.length);
-    const binary = matches[0] || (binaries.length === 1 ? binaries[0] : null);
-    if (binary) files.push({ name: binary, path: asset.name, sha256: sha256(bytes), platforms: binaryPlatforms(bytes) });
+    files.push({ name: binary, path: asset.name, sha256: sha256(bytes), platforms: binaryPlatforms(bytes) });
   } else {
     const archive = path.join(temporary, `asset-${sha256(bytes)}.${format}`);
     await fs.writeFile(archive, bytes, { flag: 'wx' });
@@ -262,7 +273,7 @@ async function prebuilts(name, version, repository, binaries, temporary, knownRe
   const artifacts = {}, inspected = new Map();
   for (const platform of Object.keys(TARGETS)) {
     for (const asset of assetCandidates(release.assets, platform, name, binaries)) {
-      if (!inspected.has(asset.browser_download_url)) inspected.set(asset.browser_download_url, await inspectAsset(asset, binaries, temporary));
+      if (!inspected.has(asset.browser_download_url)) inspected.set(asset.browser_download_url, await inspectAsset(asset, name, binaries, temporary));
       const { files, ...archive } = inspected.get(asset.browser_download_url);
       const found = {};
       for (const binary of binaries) {
@@ -502,5 +513,5 @@ async function main() {
 
 if (require.main === module) main().catch(failure);
 module.exports = { wrapper, compareVersions, repositoryOf, cratesApi, generate, registered, probeReleases, publicationBudget,
-  assetFormat, assetCandidates, nativeBinary,
+  assetFormat, assetCandidates, standaloneBinary, nativeBinary,
   catalogProgress, planUpdate, prepareShard, mergePrepared, main };

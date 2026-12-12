@@ -5,9 +5,25 @@ const path = require('node:path');
 const { createHash } = require('node:crypto');
 const { assert, VERSION, validateManifest, writeCommand, failure } = require('../lib/common.cjs');
 const { checkRegistry } = require('./check.cjs');
-const { compareVersions } = require('./update-tools.cjs');
+const { compareVersions, standaloneBinary } = require('./update-tools.cjs');
 const { popularity } = require('./popularity.cjs');
 const { tagRefs } = require('./github.cjs');
+
+// Older pins can assign one release asset to several unrelated commands.
+function conflictingPins(manifests) {
+  const named = new Set(), unmatched = [];
+  for (const manifest of manifests) {
+    validateManifest(manifest);
+    for (const artifact of Object.values(manifest.artifacts)) {
+      if (artifact.format !== 'binary') continue;
+      const asset = decodeURIComponent(new URL(artifact.url).pathname.split('/').at(-1));
+      const commands = Object.keys(artifact.binaries).map(name => name.replace(/\.exe$/, ''));
+      if (standaloneBinary(asset, manifest.name, commands)) named.add(artifact.url);
+      else unmatched.push(artifact);
+    }
+  }
+  return new Set(unmatched.filter(artifact => named.has(artifact.url)));
+}
 
 function catalogIndex(manifests, refs, catalog) {
   assert([2, 3].includes(catalog.schema) && catalog.yanked && typeof catalog.yanked === 'object'
@@ -17,8 +33,9 @@ function catalogIndex(manifests, refs, catalog) {
   assert(versions.length, 'No published installer tag.');
   const engine = { version: versions[0].slice(1), sha: refs.get(versions[0]) };
   assert(/^[a-f0-9]{40}$/.test(engine.sha), 'Invalid installer commit.');
+  const conflicts = conflictingPins(manifests);
   const tools = manifests.map(manifest => {
-    validateManifest(manifest);
+    const platforms = Object.keys(manifest.artifacts).filter(platform => !conflicts.has(manifest.artifacts[platform]));
     const sha = refs.get(`${manifest.name}/v${manifest.version}`);
     assert(/^[a-f0-9]{40}$/.test(sha || ''), `Missing version tag for ${manifest.name}.`);
     const yanked = Object.hasOwn(catalog.yanked, manifest.name) ? catalog.yanked[manifest.name] : [];
@@ -26,14 +43,14 @@ function catalogIndex(manifests, refs, catalog) {
     assert(Array.isArray(yanked) && yanked.every(version => typeof version === 'string' && VERSION.test(version)), 'Invalid yank metadata.');
     return {
       name: manifest.name, version: manifest.version, sha,
-      platforms: Object.keys(manifest.artifacts).sort(),
-      binaries: [...new Set(Object.values(manifest.artifacts).flatMap(artifact =>
-        Object.keys(artifact.binaries).map(name => name.replace(/\.exe$/, ''))))].sort(),
+      platforms: platforms.sort(),
+      binaries: [...new Set(platforms.flatMap(platform =>
+        Object.keys(manifest.artifacts[platform].binaries).map(name => name.replace(/\.exe$/, ''))))].sort(),
       yanked: yanked.includes(manifest.version),
       popularity: popularity(stats),
       recentDownloads: stats.recentDownloads ?? null,
     };
-  }).sort((a, b) => b.popularity - a.popularity || a.name.localeCompare(b.name, 'en'));
+  }).filter(tool => tool.platforms.length).sort((a, b) => b.popularity - a.popularity || a.name.localeCompare(b.name, 'en'));
   assert(new Set(tools.map(tool => tool.name)).size === tools.length, 'Duplicate catalog tool.');
   return { schema: 1, engine, tools };
 }
