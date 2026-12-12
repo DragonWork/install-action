@@ -55,9 +55,15 @@ jobs:
         with:
           ref: crates.io
           path: registry
+          sparse-checkout: ${{ matrix.os == 'ubuntu-26.04' && '/tools/' || '/tools/git-cliff/' }}
+          sparse-checkout-cone-mode: false
           persist-credentials: false
       - if: matrix.os == 'ubuntu-26.04'
         run: npm run check
       - uses: ./
-      - uses: ./registry/tools/git-cliff
-      - run: git-cliff --version
+      - id: cliff
+        uses: ./registry/tools/git-cliff
+      - shell: bash
+        run: test "$(git-cliff --version)" = "git-cliff $EXPECTED_VERSION"
+        env:
+          EXPECTED_VERSION: ${{ steps.cliff.outputs.version }}
