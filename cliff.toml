@@ -1,0 +1,18 @@
+[changelog]
+body = """
+## What's Changed in {{ version }}
+
+{% for commit in commits -%}
+* {{ commit.raw_message | split(pat="\n") | first }} ([{{ commit.id | truncate(length=7, end="") }}](https://github.com/DragonWork/install-action/commit/{{ commit.id }}))
+{% endfor %}
+{%- if previous.version %}
+[Full changelog](https://github.com/DragonWork/install-action/compare/{{ previous.version }}...{{ version }})
+{% endif %}
+"""
+trim = true
+
+[git]
+conventional_commits = true
+filter_unconventional = false
+tag_pattern = '^v[0-9]+\.[0-9]+\.[0-9]+$'
+sort_commits = "oldest"

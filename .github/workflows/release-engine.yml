@@ -38,6 +38,16 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
+      - name: Fetch installer history without the crate registry
+        shell: bash
+        run: |
+          refs=$(git ls-remote --refs --tags origin 'v[0-9]*' |
+            awk '$2 ~ /^refs\/tags\/v[0-9]+\.[0-9]+\.[0-9]+$/ { print $2 ":" $2 }')
+          test -n "$refs"
+          mapfile -t tags <<< "$refs"
+          git fetch --no-tags --unshallow origin "$GITHUB_SHA" "${tags[@]}"
+      - uses: ./
+      - uses: DragonWork/install-action/tools/git-cliff@7b03d4b6428472552f85b3df46fa8c175b8337fa # git-cliff/v2.14.2
       - name: Release installer
         env:
           GH_TOKEN: ${{ github.token }}
