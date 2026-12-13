@@ -5,28 +5,28 @@
   "repository": "qarmin/czkawka",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/qarmin/czkawka/releases/download/12.0.2/linux_krokiet_x86_64",
-      "sha256": "070a32c7e43c58ce00db6b288ab7a8284ba767e83cfd02ab1366f0c80f49ed0f",
-      "size": 63103488,
+      "url": "https://github.com/qarmin/czkawka/releases/download/12.0.2/linux_czkawka_cli_musl",
+      "sha256": "e90381d8c38479a97f9e98335523208ac285b6e4bcac10f41db791d04a51b14a",
+      "size": 32232424,
       "format": "binary",
       "releaseTag": "12.0.2",
       "binaries": {
         "czkawka_cli": {
-          "path": "linux_krokiet_x86_64",
-          "sha256": "070a32c7e43c58ce00db6b288ab7a8284ba767e83cfd02ab1366f0c80f49ed0f"
+          "path": "linux_czkawka_cli_musl",
+          "sha256": "e90381d8c38479a97f9e98335523208ac285b6e4bcac10f41db791d04a51b14a"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/qarmin/czkawka/releases/download/12.0.2/linux_krokiet_arm64",
-      "sha256": "f45b7fb03d708f29392115b970a05413dd5f518f9778984ff2a0bec8ccac73b3",
-      "size": 57251544,
+      "url": "https://github.com/qarmin/czkawka/releases/download/12.0.2/linux_czkawka_cli_arm64",
+      "sha256": "3a65408ca30036cf1cd993112bde6288e13c870842d12131dee8b4e435325c38",
+      "size": 27189192,
       "format": "binary",
       "releaseTag": "12.0.2",
       "binaries": {
         "czkawka_cli": {
-          "path": "linux_krokiet_arm64",
-          "sha256": "f45b7fb03d708f29392115b970a05413dd5f518f9778984ff2a0bec8ccac73b3"
+          "path": "linux_czkawka_cli_arm64",
+          "sha256": "3a65408ca30036cf1cd993112bde6288e13c870842d12131dee8b4e435325c38"
         }
       }
     },
@@ -43,5 +43,6 @@
         }
       }
     }
-  }
+  },
+  "revision": 1
 }
