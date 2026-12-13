@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "atomic-server",
+  "version": "0.41.3",
+  "repository": "ontola/atomic-server",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/ontola/atomic-server/releases/download/v0.41.3/atomic-server-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "f233423d307bcbf2d929cea3f8baaab86aaf26b94a06a616b03f9ddb292388bf",
+      "size": 56409229,
+      "format": "tar.gz",
+      "releaseTag": "v0.41.3",
+      "binaries": {
+        "atomic-server": {
+          "path": "atomic-server",
+          "sha256": "dc980c1d89ac77a0369f0238b52f4e4e25bd427132caa279305f68a42a912d8d"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/ontola/atomic-server/releases/download/v0.41.3/atomic-server-aarch64-apple-darwin.tar.gz",
+      "sha256": "2a60a391cefcd5d831097ffa57559bf8ec9101f7aa989efb4efde19e45eb7d8e",
+      "size": 51386129,
+      "format": "tar.gz",
+      "releaseTag": "v0.41.3",
+      "binaries": {
+        "atomic-server": {
+          "path": "atomic-server",
+          "sha256": "0aced7fda40d8183c22ede01bbbd6d5ecabb13835b554779093c9d86ee65287c"
+        }
+      }
+    }
+  }
+}
