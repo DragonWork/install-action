@@ -4,18 +4,32 @@
   "version": "0.5.0",
   "repository": "arkedge/kble",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/arkedge/kble/releases/download/v0.5.0/kble-serialport-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "v0.5.0",
-      "sha256": "3d9487254351dda70c9f34a7f1967a1cd11d18671cd3cfbdc157954e9cbc5b21",
-      "size": 3027968,
+    "linux-x64": {
+      "url": "https://github.com/arkedge/kble/releases/download/v0.5.0/kble-eb90-x86_64-unknown-linux-musl",
+      "sha256": "b4e820eeae1d545a2fe83cb7b505bd1a787b7b8c5fba571f7a3f33d9a9b38323",
+      "size": 3470600,
       "format": "binary",
+      "releaseTag": "v0.5.0",
       "binaries": {
-        "kble-eb90.exe": {
-          "path": "kble-serialport-x86_64-pc-windows-msvc.exe",
-          "sha256": "3d9487254351dda70c9f34a7f1967a1cd11d18671cd3cfbdc157954e9cbc5b21"
+        "kble-eb90": {
+          "path": "kble-eb90-x86_64-unknown-linux-musl",
+          "sha256": "b4e820eeae1d545a2fe83cb7b505bd1a787b7b8c5fba571f7a3f33d9a9b38323"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/arkedge/kble/releases/download/v0.5.0/kble-eb90-aarch64-unknown-linux-musl",
+      "sha256": "13b7d147a71daea42b0b93a8eedc285791e53eefbe8f4ce0a8ad2793ba06a36f",
+      "size": 3397672,
+      "format": "binary",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "kble-eb90": {
+          "path": "kble-eb90-aarch64-unknown-linux-musl",
+          "sha256": "13b7d147a71daea42b0b93a8eedc285791e53eefbe8f4ce0a8ad2793ba06a36f"
         }
       }
     }
-  }
+  },
+  "revision": 1
 }
