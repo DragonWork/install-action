@@ -1,0 +1,995 @@
+{
+  "schema": 1,
+  "name": "mempool_space",
+  "version": "0.0.60",
+  "repository": "RandyMcMillan/mempool_space",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/RandyMcMillan/mempool_space/releases/download/v0.0.60/mempool_space-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "cbd05348c8b9cee0fa2af623e4829224844d79817b9da5ba77c8d056c46df19a",
+      "size": 4109032,
+      "format": "tar.xz",
+      "releaseTag": "v0.0.60",
+      "binaries": {
+        "mempool-space": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space",
+          "sha256": "5e4cedc7ab434dfe16c8ba510c6dce2ed5f7cac076763753054e65ca556013fc"
+        },
+        "mempool-space_address": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_address",
+          "sha256": "9f5db2fdc62ad2e40297454ae1e76f65dd2c3774bc3f9706a2a0bafd0f4b9b76"
+        },
+        "mempool-space_address_txs": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_address_txs",
+          "sha256": "fab94f8678c6e3e41fcb63b3d6bbf61dac32b0c522c38b36de505940c796980d"
+        },
+        "mempool-space_address_txs_chain": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_address_txs_chain",
+          "sha256": "fed58d1cc65b42be33dcdcf27126d0ad315c4e108e87d8e2fd73ee663739f4b5"
+        },
+        "mempool-space_address_txs_mempool": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_address_txs_mempool",
+          "sha256": "2b4434314245ebdc0298d0c0776786d9451c1e34c59b54dcb2e910cbf5316cb2"
+        },
+        "mempool-space_address_utxo": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_address_utxo",
+          "sha256": "bb11e075356c28dd156e3a7b7ea7ca26053ef152c848b2be70a15cf7b77c0755"
+        },
+        "mempool-space_block": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block",
+          "sha256": "012cdb6ae3aa44d15db973c428073a3659e96c6d19b6db0a4029291bfb202a1c"
+        },
+        "mempool-space_block_audit_summary": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block_audit_summary",
+          "sha256": "1049aae5721927cde45cd5d53b40e136009d3b27c119a8510272816bfe8876ce"
+        },
+        "mempool-space_block_feerates": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block_feerates",
+          "sha256": "664a388649b592df1a0a8cd04f35cad2395e627674daf6c61015e271b357875a"
+        },
+        "mempool-space_block_header": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block_header",
+          "sha256": "589906425816850af0e60ea16e0a51d3afdba427fe313fb037d26ec7e6e6902d"
+        },
+        "mempool-space_block_height": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block_height",
+          "sha256": "7dbba6c542e40cbddbcb266ab5e5536a0520143c55fc225b4936723da1a39f69"
+        },
+        "mempool-space_block_predictions": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block_predictions",
+          "sha256": "bc42df924128ecd41d522e0ad40bbd744cc887ac975bd10146e36c8cd808ba85"
+        },
+        "mempool-space_block_raw": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block_raw",
+          "sha256": "ac68c8462bef8c2e2b2c8bad6410c1f296c6a29cbd984be9c6f99aed5c6f7124"
+        },
+        "mempool-space_block_rewards": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block_rewards",
+          "sha256": "be63f9091286ac4790e2d0693adfd8dbd3ad542eb66063c250fa85808780bad9"
+        },
+        "mempool-space_block_sizes_and_weights": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block_sizes_and_weights",
+          "sha256": "cf3fac1b779250dc1a126803d51428c17703d76634957e0d18c1d9e6bfc2fdfb"
+        },
+        "mempool-space_block_status": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block_status",
+          "sha256": "2c4d648a4f0850fd17999c38e73b7e9f147c0172704a743e7f048edd12fb514e"
+        },
+        "mempool-space_block_txid": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block_txid",
+          "sha256": "5944010da2f10cfee852d798a5c571dab2dc9a188a950be2593540df5a51ad9e"
+        },
+        "mempool-space_block_txids": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block_txids",
+          "sha256": "4134bb0ae870603ea8521a42805a980e698be730da4192cb017acd66cd359012"
+        },
+        "mempool-space_block_txs": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_block_txs",
+          "sha256": "49e357c97453241ce312e8146f0a17ed3402a1de260f19bf0c6339facc86e61f"
+        },
+        "mempool-space_blocks": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_blocks",
+          "sha256": "8e817cbad62dcbbad1e4bd63275fca75191a08fc30540037e480a6d23a3633e4"
+        },
+        "mempool-space_blocks_audit_score": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_blocks_audit_score",
+          "sha256": "7e892b4a6c5631a07d5125dfc09e3cbb4d75d94622c3102211e51d5b18a71092"
+        },
+        "mempool-space_blocks_audit_scores": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_blocks_audit_scores",
+          "sha256": "989ae7c1e49c7cfafecc2f1538fb786ae97e58e9f13d98b52b1e69f31c6c948c"
+        },
+        "mempool-space_blocks_bulk": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_blocks_bulk",
+          "sha256": "ce73302b93c586c68dfa62a46c2ace47a7d588798cf1b63bf4c51b8dfaa4cf11"
+        },
+        "mempool-space_blocks_timestamp": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_blocks_timestamp",
+          "sha256": "9460f4063996d9fe87c00424d67165eb79ee1fd19f8466228575dd223b471706"
+        },
+        "mempool-space_blocks_tip_hash": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_blocks_tip_hash",
+          "sha256": "f619052b8d9ca843d7ed67f529a455a1386de6b9987eb1b29414ca29f172cc60"
+        },
+        "mempool-space_blocks_tip_height": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_blocks_tip_height",
+          "sha256": "e510eec5f3e5045936abbf72a4d1693a58885e5166f26c6e0bf16adbcd7f3b67"
+        },
+        "mempool-space_children_pay_for_parent": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_children_pay_for_parent",
+          "sha256": "b11b16019c8e3abd07b3c3632de0247289386b19631c03e423527bcac2fbfb3d"
+        },
+        "mempool-space_difficulty_adjustment": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_difficulty_adjustment",
+          "sha256": "6d48d3c98e18c3e5fb382fa55024009fb8cc0e0b8e8b5d5539a51ec389b48edd"
+        },
+        "mempool-space_difficulty_adjustments": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_difficulty_adjustments",
+          "sha256": "4ca2e736b982c9561c22834d8b87e663fbf9536720e3ea108a6e7436cedafca0"
+        },
+        "mempool-space_fees_mempool_blocks": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_fees_mempool_blocks",
+          "sha256": "e8792de9b29a386925cd64ee66760054e8005ac18865d1ff9aae0d3d1a495ae0"
+        },
+        "mempool-space_fees_recommended": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_fees_recommended",
+          "sha256": "6ee94fd8cea70d01345281ea07edcc9e49d4a89448dfa590d3cc6e8df126a64e"
+        },
+        "mempool-space_historical_price": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_historical_price",
+          "sha256": "21405fa9e0aba417e99748fa46cd26f7d8f8ee25721bb271f63415597f047f0d"
+        },
+        "mempool-space_lightning_channels": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_channels",
+          "sha256": "3e22fc31cf417e03ffe2e3681191c0e0cb3f3190a94b44fc47f55274380762b0"
+        },
+        "mempool-space_lightning_channels_from_node_pubkey": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_channels_from_node_pubkey",
+          "sha256": "4a693e77bda9fa64362d92300253adce2fe1b9337713c3d42c8f5c7a52912a16"
+        },
+        "mempool-space_lightning_channels_from_txid": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_channels_from_txid",
+          "sha256": "cb2286f72a107a668ff302bfd52dad5fab42d8d1e5a4a588990b29efa1f136c8"
+        },
+        "mempool-space_lightning_channels_geo": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_channels_geo",
+          "sha256": "710d72b02385575b969d61de7d874a0bfaceea5f36116cad856cffa02c337726"
+        },
+        "mempool-space_lightning_channels_geodata": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_channels_geodata",
+          "sha256": "488b883d615344569114f6b04f23ca2204057ccda3eca4958b8da2373641f1ed"
+        },
+        "mempool-space_lightning_node_stats": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_node_stats",
+          "sha256": "bb25007f859b3ea235ff9c5ae2c4ef92c3fd5ea5f8a3e62467090306ea8b138b"
+        },
+        "mempool-space_lightning_node_stats_per_country": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_node_stats_per_country",
+          "sha256": "1074c14cda98b6f1634dd4cfa6fbd1023c67ba7f173ec7e2870cbd6071e79075"
+        },
+        "mempool-space_lightning_nodes": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_nodes",
+          "sha256": "0e7e8c7b64c46e68a4819b42fba3249b9222c0f463910bb99151448904795837"
+        },
+        "mempool-space_lightning_nodes_channels": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_nodes_channels",
+          "sha256": "9c44b357f35ae246a1900abd2b117c767aaa0cee9d3a5e1d13b1538e28c6eedc"
+        },
+        "mempool-space_lightning_nodes_in_country": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_nodes_in_country",
+          "sha256": "6eeded15f94d1c6f28e1c64f968cea365a1f89444fe6b31b07fadc2e24a8f5a1"
+        },
+        "mempool-space_lightning_nodes_isp_ranking": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_nodes_isp_ranking",
+          "sha256": "1f0da96d47003d0f919c27ee12e484ba57e0e750fdfadd172eefb5b4e8ad9672"
+        },
+        "mempool-space_lightning_nodes_ranking": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_nodes_ranking",
+          "sha256": "7c7fe948432be4eee158103dde03caee242ca964f985c080eb445aeee7c77a81"
+        },
+        "mempool-space_lightning_nodes_ranking_age": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_nodes_ranking_age",
+          "sha256": "96ca13ee132f9892fb6dd18b4dac74fbe5a38ce4a0a23b87df4e6ac5f08db5c0"
+        },
+        "mempool-space_lightning_nodes_ranking_connectivity": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_nodes_ranking_connectivity",
+          "sha256": "39a779e6f92eee8e11db71a33a816dceb8875261d14b18acc9263a750773aa4d"
+        },
+        "mempool-space_lightning_nodes_ranking_liquidity": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_nodes_ranking_liquidity",
+          "sha256": "b574f7d9f9abb19523861470c61d8d2bd66904e522872950095f5e10f9c36710"
+        },
+        "mempool-space_lightning_nodes_statistics": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_nodes_statistics",
+          "sha256": "c22429423e20823f1478a8798d716b088e0ee7d0c2ab76ac2be7c61226ac2c43"
+        },
+        "mempool-space_lightning_nodes_stats_per_isp": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_nodes_stats_per_isp",
+          "sha256": "7d08fac5022c6934dd20a547b20334bf2f5133293dc2558e6e95e11452addca8"
+        },
+        "mempool-space_lightning_search": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_search",
+          "sha256": "c46cb0d10448deb8363b42d0055f3bd5a636559bf7d4b3633b4ef483a52caf61"
+        },
+        "mempool-space_lightning_statistics": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_statistics",
+          "sha256": "869218b04d3ee1e6f42921c8b91daad2af32ef15c054bfbe82f13316ee4fa2a8"
+        },
+        "mempool-space_lightning_top_nodes_by_connectivity": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_top_nodes_by_connectivity",
+          "sha256": "f314316491f92328c277bd2415ed8351ef48d485f886f7f52b1adf4201328d57"
+        },
+        "mempool-space_lightning_top_nodes_by_liquidity": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_top_nodes_by_liquidity",
+          "sha256": "f585f01c2e3feb17242ac8e1475f6006313d8773ed3175f47135ffea9726c889"
+        },
+        "mempool-space_lightning_top_oldests_nodes": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_lightning_top_oldests_nodes",
+          "sha256": "30331caaf7b3ad9a51e87bcdc31f510d91ef6b148c1a01c47085359b6a010dec"
+        },
+        "mempool-space_mempool": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_mempool",
+          "sha256": "a856bf9127bda3a15aaee8eac68852c09f4aa5ac631d15758200175fbf817859"
+        },
+        "mempool-space_mempool_full_rbf_transactions": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_mempool_full_rbf_transactions",
+          "sha256": "41eac45a8f6ca8b417328b816a7510746390cf018c39523a32b8d90be8960b2e"
+        },
+        "mempool-space_mempool_rbf_transactions": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_mempool_rbf_transactions",
+          "sha256": "20adc6467cfb6642c80379d5051708ff653f0f5383386270b6697037a4b973dc"
+        },
+        "mempool-space_mempool_recent": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_mempool_recent",
+          "sha256": "f2d626a96ae81322daa20d3f42e5a9f934914695e9f50308e3e9ebfb5a9b9e9c"
+        },
+        "mempool-space_mining_blocks_timestamp": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_mining_blocks_timestamp",
+          "sha256": "9059c6db9b8cee983c218a807781915b7a932e37b8b4909a0136f8682385e607"
+        },
+        "mempool-space_mining_hashrate": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_mining_hashrate",
+          "sha256": "3bd147a9bfb1b1d04e1484e6e1672a5e9e36870aada521ab42c155eb83817688"
+        },
+        "mempool-space_mining_hashrate_pools": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_mining_hashrate_pools",
+          "sha256": "545cbaf198fc6c772d51024650c8fce4e2d82b0def8113f9016beae175a7400b"
+        },
+        "mempool-space_mining_pool": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_mining_pool",
+          "sha256": "bf06d66bee630ab22c8b51181b60209327abeb5e2cfdc534d26009a82c074205"
+        },
+        "mempool-space_mining_pool_blocks": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_mining_pool_blocks",
+          "sha256": "b183e8d20e9b82f6f7135e6b102fa1dccb936c31dd44ad3d2584d39d2ff9138e"
+        },
+        "mempool-space_mining_pool_hashrate": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_mining_pool_hashrate",
+          "sha256": "1a0484053f66c4bd88d24726eb0f277d444a7fbb9e1c2077a29e0d4e83c5ff63"
+        },
+        "mempool-space_mining_pools": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_mining_pools",
+          "sha256": "cfcaea7ae537d76b58e281270fd935afa65470fb9a996a817f7949132777ff77"
+        },
+        "mempool-space_mining_reward_stats": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_mining_reward_stats",
+          "sha256": "21981bc51b3b83e37a22d8ddcf33bde8b895200391ae552fc0ac6ef4fb83be9b"
+        },
+        "mempool-space_post_transaction": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_post_transaction",
+          "sha256": "0146f8669e9e242dff78311c78387a1fcb64dcc3257aabf9c696332f5b539787"
+        },
+        "mempool-space_prices": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_prices",
+          "sha256": "78c6d4738463715bb744489ec303a636afdc301c4b6e82753f919c2dd27e8db6"
+        },
+        "mempool-space_reachable": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_reachable",
+          "sha256": "92482d09b7e3c23a2176e0920b17fc6ef4bf01199eb5c4a55970128cf7151a10"
+        },
+        "mempool-space_transaction": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_transaction",
+          "sha256": "cd06df8aecca490a61ef5e3a6ee1b4d6e92ce36ff85c68ef766db56f56867b83"
+        },
+        "mempool-space_transaction_hex": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_transaction_hex",
+          "sha256": "0090dad28a05eef8b707b432b3c539740ec3fd1a80e950102b8c4fecbde107ca"
+        },
+        "mempool-space_transaction_merkle_block_proof": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_transaction_merkle_block_proof",
+          "sha256": "075148e05ecf5a593577ba0d7df311898fabdaffa85584b2d384b9dc9995faa9"
+        },
+        "mempool-space_transaction_merkle_proof": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_transaction_merkle_proof",
+          "sha256": "347b7db2e30ca964b3e5091ed1adbc92ca854c01835df4e9f7fd892e2f1d2955"
+        },
+        "mempool-space_transaction_outspend": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_transaction_outspend",
+          "sha256": "39c14bd758ef887e4819e5b52179ac90411fe6f8911ebab11c65638084830889"
+        },
+        "mempool-space_transaction_outspends": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_transaction_outspends",
+          "sha256": "11f4abcb205815ca4ea7de7fedf2ce27819b0647e4687cf547dbcedc2eab4fc3"
+        },
+        "mempool-space_transaction_raw": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_transaction_raw",
+          "sha256": "e84d435d9cb192f7c56b5ab4aa9044d74ce0da2164b72c058928aa5a97a2545d"
+        },
+        "mempool-space_transaction_rbf_timeline": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_transaction_rbf_timeline",
+          "sha256": "c0069de713cd963d9ed258a842ef951a0d28a0e76749dec22907f4c8d6ba78cd"
+        },
+        "mempool-space_transaction_status": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_transaction_status",
+          "sha256": "e94ff49d23fe075543b9601c72af3e92b46380da6e13fe75a8ef852c1163fee8"
+        },
+        "mempool-space_transaction_times": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_transaction_times",
+          "sha256": "e8871dd7413c05c94987dbe9b7e2c4fffbe5c3f89cacfd7c8276973b9c24b313"
+        },
+        "mempool-space_validate_address": {
+          "path": "mempool_space-x86_64-unknown-linux-musl/mempool-space_validate_address",
+          "sha256": "4f2bb5f1670dfaaa93338476e66a9cbec28c87ed0dece615014f7d28f46b9107"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/RandyMcMillan/mempool_space/releases/download/v0.0.60/mempool_space-x86_64-apple-darwin.tar.xz",
+      "sha256": "edf1ff6b49c7dc066543e71112e064132fc7c1668c9494b7a6e80a2ffe078c45",
+      "size": 2871892,
+      "format": "tar.xz",
+      "releaseTag": "v0.0.60",
+      "binaries": {
+        "mempool-space": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space",
+          "sha256": "48069d19bc2054433f212b7ac1cd9ea72ad398b52ea9e4af137bf51f07801672"
+        },
+        "mempool-space_address": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_address",
+          "sha256": "81597f5713c9d774580af8ba3c1f9d8e73d8c71e5f88e3b064e9150135a0285e"
+        },
+        "mempool-space_address_txs": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_address_txs",
+          "sha256": "e6f6b5a133275eb9f34a2ae6df11a54b5b5a08140395961ed82d4bdd15b89e9c"
+        },
+        "mempool-space_address_txs_chain": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_address_txs_chain",
+          "sha256": "08eb8d0d14b8838735bcc906948701d1c646bed53532fe3d3a102ac79750ca34"
+        },
+        "mempool-space_address_txs_mempool": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_address_txs_mempool",
+          "sha256": "db3d8b52150f4589dfcea0925aed564d01da5952edf31ed5ae836a6c1b289236"
+        },
+        "mempool-space_address_utxo": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_address_utxo",
+          "sha256": "c0d5b19bd1128cb5fe211bf1f6f1d0f8be53d11670ce0a2df2f063cf7c2bc922"
+        },
+        "mempool-space_block": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block",
+          "sha256": "e392b4a80e442168dcd6d5bf6ab17461559a5a42064d217a6816e8f3d192cdd6"
+        },
+        "mempool-space_block_audit_summary": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block_audit_summary",
+          "sha256": "e045f35995920a0a79b742fe8a7c568dae5afd11b72a201f74061eed0450cc44"
+        },
+        "mempool-space_block_feerates": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block_feerates",
+          "sha256": "46767d836b6b437719339342232fee706648e33a0b6bf83746bc3d1599bc1182"
+        },
+        "mempool-space_block_header": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block_header",
+          "sha256": "0c5b9c064f61729c414b7cef008de8268d491f70e937a20b0aa5a708ef785883"
+        },
+        "mempool-space_block_height": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block_height",
+          "sha256": "64231ddf2ea1c87b731f0ba46b463d4829ca820bf151fac379ae469248b2d0ec"
+        },
+        "mempool-space_block_predictions": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block_predictions",
+          "sha256": "79d87b193a47dbfd03081897e43c8f74946835ce4f3f448d32fde52702d221b4"
+        },
+        "mempool-space_block_raw": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block_raw",
+          "sha256": "14288755ff574eca0bab1b1d95eb3ae7347a6e67f04497b7bdd44562b90159e5"
+        },
+        "mempool-space_block_rewards": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block_rewards",
+          "sha256": "1e71548dfefd66b5f33543cea7ad1a932f82628b2341d4d4bed4bdfee1a1569f"
+        },
+        "mempool-space_block_sizes_and_weights": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block_sizes_and_weights",
+          "sha256": "84ee5f2cf8f447684b64e78bbaf49153ee97a5d54b63b2ceaa0470b632022451"
+        },
+        "mempool-space_block_status": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block_status",
+          "sha256": "03f3f1c965d5f4ac424763f0381033bac9492596dbfdf474180de08523a86906"
+        },
+        "mempool-space_block_txid": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block_txid",
+          "sha256": "4b03a887778719a92a654d75f11a058fb47cc2457c602cd9b1146437834dec1a"
+        },
+        "mempool-space_block_txids": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block_txids",
+          "sha256": "f8465585bc3d0c119cb2d8c97b71b032787e93004c50c7a4aa0fbe52935663f3"
+        },
+        "mempool-space_block_txs": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_block_txs",
+          "sha256": "2b93aeec832571891aae53db0348b26fc2692fdfd911a36cce01f9c6648ec8cf"
+        },
+        "mempool-space_blocks": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_blocks",
+          "sha256": "c51b461aece5d8ec6678e7eb2223e031b6590f8295f448faa12357d1ca2caf0c"
+        },
+        "mempool-space_blocks_audit_score": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_blocks_audit_score",
+          "sha256": "3bcadc89268dd5e72b676ada322e5993b00563a868e3b92840d4ca5fb34e31b0"
+        },
+        "mempool-space_blocks_audit_scores": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_blocks_audit_scores",
+          "sha256": "2e46fdd11d65771f58f5b4b3b2d71890952ac1155c5726630f8b5fffddb79f21"
+        },
+        "mempool-space_blocks_bulk": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_blocks_bulk",
+          "sha256": "558554002651ca4a561aec138f0ea966d7166e8a1cf7500e2cd984504a79a5f2"
+        },
+        "mempool-space_blocks_timestamp": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_blocks_timestamp",
+          "sha256": "96f6e83ec6bdb5dfae325a770ca1f7294cff13bc0359f8395d12b374dba7ed23"
+        },
+        "mempool-space_blocks_tip_hash": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_blocks_tip_hash",
+          "sha256": "2ff4245731848cd3421a9bfb1c4cd393c7b862dd2d9ce2186ece692b8e2712b0"
+        },
+        "mempool-space_blocks_tip_height": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_blocks_tip_height",
+          "sha256": "0e51769618e5534dca35d1ab0380080a0f257acd3b89428f659647045f4846bd"
+        },
+        "mempool-space_children_pay_for_parent": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_children_pay_for_parent",
+          "sha256": "a9858b860937b82adc96c61edce331a81024b3fb80d966c5c724973fcd679619"
+        },
+        "mempool-space_difficulty_adjustment": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_difficulty_adjustment",
+          "sha256": "84c734c5f6b9ed82f3368b15c6534aca33765cdd544585bed1c0a02e4b16f6ae"
+        },
+        "mempool-space_difficulty_adjustments": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_difficulty_adjustments",
+          "sha256": "54c5249114aa18b95750aa481a5cdfc14ce2183cd38bb7e81eed5579cc475392"
+        },
+        "mempool-space_fees_mempool_blocks": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_fees_mempool_blocks",
+          "sha256": "53ff8e6404c758efed6ba8828541653835f879f2c0545f07fa3649ffbfcba4c2"
+        },
+        "mempool-space_fees_recommended": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_fees_recommended",
+          "sha256": "a97df62fc1659e5acf43a3d31ec2c0886f3df5db776afef8ea1290d490cf1ae0"
+        },
+        "mempool-space_historical_price": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_historical_price",
+          "sha256": "410676dfc56daa649dcb45d2f8b8be2357ee22a946b2d749a82fd28b3d89f809"
+        },
+        "mempool-space_lightning_channels": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_channels",
+          "sha256": "fd222a260ec0981fa56e456b37b8e96be83959830c6232055ed0e32dd12201b9"
+        },
+        "mempool-space_lightning_channels_from_node_pubkey": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_channels_from_node_pubkey",
+          "sha256": "4962a8f92178f14d553f9fc99e1cad0d8d853df7aec7f3b1a7e3f241dfe76d06"
+        },
+        "mempool-space_lightning_channels_from_txid": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_channels_from_txid",
+          "sha256": "b76642cc2b73cd4ea9c649f681281fae8f73ba46c324aa5e8a10a8e7391b9de2"
+        },
+        "mempool-space_lightning_channels_geo": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_channels_geo",
+          "sha256": "5d6c8aa52ea1f4f8ff9948786030304125503ff8b6547a509643f8e2b975c22c"
+        },
+        "mempool-space_lightning_channels_geodata": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_channels_geodata",
+          "sha256": "41a106d7bf8e95d7c7c9f6e5ed7dc7d4be622da287bbf807d27c644a1f2fa71b"
+        },
+        "mempool-space_lightning_node_stats": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_node_stats",
+          "sha256": "157b5ca30f394548332ced3f4cdb687e412b410946866226396d2fee86755839"
+        },
+        "mempool-space_lightning_node_stats_per_country": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_node_stats_per_country",
+          "sha256": "6380ea7580934cda3df89946133693f198f46578ae4edab063664690abb23642"
+        },
+        "mempool-space_lightning_nodes": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_nodes",
+          "sha256": "0a47bf6a9b24bea4aa854359e878fd0c6c4fe5e2ed3cd148b9e1d6a4e645594a"
+        },
+        "mempool-space_lightning_nodes_channels": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_nodes_channels",
+          "sha256": "069646a84de14d9bc15a4be04b157d17684be120d603c52d6b0eef75679d0334"
+        },
+        "mempool-space_lightning_nodes_in_country": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_nodes_in_country",
+          "sha256": "7196c30c8b57ae63ff51bf2312e6846de84b089b620df4aa9bf024cda1074be0"
+        },
+        "mempool-space_lightning_nodes_isp_ranking": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_nodes_isp_ranking",
+          "sha256": "a4ae80e6e42a24401d6bd77c3005cafa7fd894d92accd9bcd5d47fe472c83f00"
+        },
+        "mempool-space_lightning_nodes_ranking": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_nodes_ranking",
+          "sha256": "4a8ca479be5a75c92e9809c25ecebe1e658a2ffa1dd133f42c47b78eb5f5a08e"
+        },
+        "mempool-space_lightning_nodes_ranking_age": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_nodes_ranking_age",
+          "sha256": "ca9b3db945577be3273d6dcba7306d8e0e666d9ba0006561b9f76b40d88b81e9"
+        },
+        "mempool-space_lightning_nodes_ranking_connectivity": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_nodes_ranking_connectivity",
+          "sha256": "bd60a9941e52b7a63fd33161e40f327c0fe8b0a49c9d86bb950c7b757f80afcd"
+        },
+        "mempool-space_lightning_nodes_ranking_liquidity": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_nodes_ranking_liquidity",
+          "sha256": "d8373d8fa8979bc16f95adfbc7928917f3e56aeb743fe30264ac982849b95905"
+        },
+        "mempool-space_lightning_nodes_statistics": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_nodes_statistics",
+          "sha256": "8c7df0a9b32c7cd222e4f01c48c8ca9fb37b15a3f60316c48019d6b50afc1675"
+        },
+        "mempool-space_lightning_nodes_stats_per_isp": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_nodes_stats_per_isp",
+          "sha256": "ede7f4cf351d7f5b1369a665651545c5cf62078c5cc8ca052860fce5e77c615c"
+        },
+        "mempool-space_lightning_search": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_search",
+          "sha256": "b089a01cb4571c6906cfb6a9b5279d98c4cff263a041df32c605ced8ab40780d"
+        },
+        "mempool-space_lightning_statistics": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_statistics",
+          "sha256": "ddb3c1704cce5d3ca896023cda2cccb9b3009b7edc34a0737106663e28a24733"
+        },
+        "mempool-space_lightning_top_nodes_by_connectivity": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_top_nodes_by_connectivity",
+          "sha256": "474ab91d9f9b9b57c8c1680199a9858c8b5212e909b637571e253be9d71d901d"
+        },
+        "mempool-space_lightning_top_nodes_by_liquidity": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_top_nodes_by_liquidity",
+          "sha256": "8915532c44ef99a03654da2142c0cb666c068bbee2f93873c3c17290b658db65"
+        },
+        "mempool-space_lightning_top_oldests_nodes": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_lightning_top_oldests_nodes",
+          "sha256": "bc40423dc2fef570ff4c6c9ddd99a9c9184278ed3a9a2e5146ebe4f4bc608e72"
+        },
+        "mempool-space_mempool": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_mempool",
+          "sha256": "3187be517885be1d557e8757f7784eb02496ed4a839e8b966a4f6709705e79e8"
+        },
+        "mempool-space_mempool_full_rbf_transactions": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_mempool_full_rbf_transactions",
+          "sha256": "347578cc5570ffae4e5b84b9603dde8b65ed1a76ad890098c55dd3b0f6556a45"
+        },
+        "mempool-space_mempool_rbf_transactions": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_mempool_rbf_transactions",
+          "sha256": "3dec839596153a50e3c68a1f762e0c8833327180d6f38288951e39740762782d"
+        },
+        "mempool-space_mempool_recent": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_mempool_recent",
+          "sha256": "fb89909b6d341c34d2fedd38be1f84e83d1a916c2c642c513ff51e84fcf6c993"
+        },
+        "mempool-space_mining_blocks_timestamp": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_mining_blocks_timestamp",
+          "sha256": "f2a29c83aff3a87e3314bc7f7cf17ffdfd7ffc5de1251c36db4b9177e3d503a3"
+        },
+        "mempool-space_mining_hashrate": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_mining_hashrate",
+          "sha256": "be13d0f68e43dd52d953c776298199bba97e1d1cc16038b0b6f46d8a09c5f434"
+        },
+        "mempool-space_mining_hashrate_pools": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_mining_hashrate_pools",
+          "sha256": "d3a4a2e857506d34e28ff1eec86cb0f6b030a48ab65ae215d3c556ff9354d87a"
+        },
+        "mempool-space_mining_pool": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_mining_pool",
+          "sha256": "62d7430a35d8fef11dc74a793932c3e0265d72940ee194ecb326c6935c8594aa"
+        },
+        "mempool-space_mining_pool_blocks": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_mining_pool_blocks",
+          "sha256": "7553b742c9209259bea824c0f922d140e266a9d9643578ed57274174a78cafcd"
+        },
+        "mempool-space_mining_pool_hashrate": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_mining_pool_hashrate",
+          "sha256": "c6386b0c341c68311a5d53cbef4003fc3aa28703b2844b619ecb116528644dad"
+        },
+        "mempool-space_mining_pools": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_mining_pools",
+          "sha256": "b9eee04646be9ae8c3da88ad08fa75d68b66fd5793edbdcc85270aa7debf0791"
+        },
+        "mempool-space_mining_reward_stats": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_mining_reward_stats",
+          "sha256": "9094818194db94d301c38923fe3f8ddb9fb7cf5bb788b87282e94e07b71d173c"
+        },
+        "mempool-space_post_transaction": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_post_transaction",
+          "sha256": "ae22d517eb4ce079189d199d9256a21d62b1bcf2a7f62d0f40b9103aac3bcf35"
+        },
+        "mempool-space_prices": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_prices",
+          "sha256": "1349b44a1ccaf4138577be445c9eb9a69aab55965166ea57bc4305f5a6c7a2d2"
+        },
+        "mempool-space_reachable": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_reachable",
+          "sha256": "337d1984f7be8fc1bc1d13ff6c2310f22216f19b92e19703d6ac880b97d7c916"
+        },
+        "mempool-space_transaction": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_transaction",
+          "sha256": "242cd8677422172158ea0c77ea0a6b7253c7faba6c8a52ea7afd9af9a7138c88"
+        },
+        "mempool-space_transaction_hex": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_transaction_hex",
+          "sha256": "c95eab712ee59675115d01ae744fa486c7593777c1540259786e938d77c52541"
+        },
+        "mempool-space_transaction_merkle_block_proof": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_transaction_merkle_block_proof",
+          "sha256": "37daa1c8536a910d8c2fcd0ec9cdaba42fa2f66daddb39b682ab266ed7457fa2"
+        },
+        "mempool-space_transaction_merkle_proof": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_transaction_merkle_proof",
+          "sha256": "3611cd6fa2833553aef01868524e00084f37147ef9e5a5bf5f7a0f2d5c10bbaa"
+        },
+        "mempool-space_transaction_outspend": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_transaction_outspend",
+          "sha256": "4c9f6ba08b25be7e889e53984d72f26e952cb3c924fb3c75a6f1873d99d08e27"
+        },
+        "mempool-space_transaction_outspends": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_transaction_outspends",
+          "sha256": "feb39059899b53c5225e686314190a0fec2585c56747a479ef230fd8945bea1a"
+        },
+        "mempool-space_transaction_raw": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_transaction_raw",
+          "sha256": "d9f5f7bc4f76e2d27f5bd06b337459588d8bb1d0ebe6de7846b89594b9d6ac1a"
+        },
+        "mempool-space_transaction_rbf_timeline": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_transaction_rbf_timeline",
+          "sha256": "c231c3883b9725eea1469e583bda1f9852440b1533d2a5f554f98ec2372f06e5"
+        },
+        "mempool-space_transaction_status": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_transaction_status",
+          "sha256": "99a84aa58821a64651ba6fa1257cf4ba48a06df408e95d2e6e888df855bb2c84"
+        },
+        "mempool-space_transaction_times": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_transaction_times",
+          "sha256": "4dc2ed5a8b7544deae482e4ec00c6172eb2f5ae5076d958526dc710f097df1c1"
+        },
+        "mempool-space_validate_address": {
+          "path": "mempool_space-x86_64-apple-darwin/mempool-space_validate_address",
+          "sha256": "7bda126cad8ddcaa5c5e4b80024b1046277566341d39803ab0664d3838e94b62"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/RandyMcMillan/mempool_space/releases/download/v0.0.60/mempool_space-aarch64-apple-darwin.tar.xz",
+      "sha256": "c2916132f32fa859577ab455fea7901ef3cdf6103dfc9bc4ff576553500c3371",
+      "size": 3439332,
+      "format": "tar.xz",
+      "releaseTag": "v0.0.60",
+      "binaries": {
+        "mempool-space": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space",
+          "sha256": "b2bc605c215ff19056f5aad833eb6189941ab714fdc6610ff132ec42af232bf1"
+        },
+        "mempool-space_address": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_address",
+          "sha256": "a9c3cbebb73661e0adc86c76b460b7df6de8ddc27fd2c1d00f3b046d8b736be1"
+        },
+        "mempool-space_address_txs": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_address_txs",
+          "sha256": "f6fb0d13743090f1913a97dd040f2bcf527f3accef0e2089f0a08517e4eec7c6"
+        },
+        "mempool-space_address_txs_chain": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_address_txs_chain",
+          "sha256": "c190c1df924c3c84b1c1bfae9090bb46ee370fa330aa8c01c6dc6ffd0819d047"
+        },
+        "mempool-space_address_txs_mempool": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_address_txs_mempool",
+          "sha256": "9efa08d00d988ad47458cc335cabb3696556a2bdcc4f300c893237a1f80a3d98"
+        },
+        "mempool-space_address_utxo": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_address_utxo",
+          "sha256": "edf62ebe19b11f479604ad4f965183614eabd2bc8150c20f2063a95f6e2f9842"
+        },
+        "mempool-space_block": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block",
+          "sha256": "9e65596e1beb396379a6cbf342706bb1823066c1329cb14c1712024ac3bc1558"
+        },
+        "mempool-space_block_audit_summary": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block_audit_summary",
+          "sha256": "ea3248e4f2b2eb1b40c6e023b9a345333ed91e4af79eb2f3902e8321e91d20f5"
+        },
+        "mempool-space_block_feerates": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block_feerates",
+          "sha256": "45f647f54069d0cc6919de9565323072ec9f66a28fe1fed31acb53c9859072f1"
+        },
+        "mempool-space_block_header": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block_header",
+          "sha256": "06c3bc7eedb8ed43e9d5bc68a399334f9a80e6d0b63de4e4df8695e64f1e3c2c"
+        },
+        "mempool-space_block_height": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block_height",
+          "sha256": "5c1b922a75016814e65ede4452ca148bfff98016432322a9afd9fa9a52749042"
+        },
+        "mempool-space_block_predictions": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block_predictions",
+          "sha256": "d41ac8522021de51975d21386e4fa45605c2cdcf45a9e2542145ff8fee1ef62c"
+        },
+        "mempool-space_block_raw": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block_raw",
+          "sha256": "60678f7daaeecb6e5359c2d0a024cb08134dd6631a5303ba1ee1b9f912b885d0"
+        },
+        "mempool-space_block_rewards": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block_rewards",
+          "sha256": "8dcb6a87201a8bc6877512c3fc68b7a1ebb26174eae991358b83ffc91f865c32"
+        },
+        "mempool-space_block_sizes_and_weights": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block_sizes_and_weights",
+          "sha256": "580b2c84f6ea26f247190c9d41409c120836ff8595f5b0aa593a6137a8b9717c"
+        },
+        "mempool-space_block_status": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block_status",
+          "sha256": "c716780be3639bbf224669c53e768f4faccc3555d5cea9a6108dfa067952404e"
+        },
+        "mempool-space_block_txid": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block_txid",
+          "sha256": "20a06677dd826d738bfdf1226dd4d3fe1a875b79213ae453131ae034e023f8ef"
+        },
+        "mempool-space_block_txids": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block_txids",
+          "sha256": "3293329b78af19abfb0824e30723d4c6eb9b9d0c2ce8b5e2fdafa78b6a80c89c"
+        },
+        "mempool-space_block_txs": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_block_txs",
+          "sha256": "bf0b10b922ec17924924c80e3d1944c1d20335694546915bdbb48b568b5b2789"
+        },
+        "mempool-space_blocks": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_blocks",
+          "sha256": "054cc61c1aaca4c39bd44fc161bd78494068d1e8cc69b24643c94b7eb5087983"
+        },
+        "mempool-space_blocks_audit_score": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_blocks_audit_score",
+          "sha256": "32e28a2bdbbb23c8b3804c01a104bc20dcba9cf62bc2c53f84115ee7079b1f7d"
+        },
+        "mempool-space_blocks_audit_scores": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_blocks_audit_scores",
+          "sha256": "73c305dc4c1e75925fc61c5a564d90c6b655a8ff1b1cd6428ef5c98f0dfa10e5"
+        },
+        "mempool-space_blocks_bulk": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_blocks_bulk",
+          "sha256": "7e19537386ec7fd02f933f9edc4dd9c3fb56eb293ec56ac498ed6fd539df60ad"
+        },
+        "mempool-space_blocks_timestamp": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_blocks_timestamp",
+          "sha256": "a80162a04c8da064ce1d6d5ddc3686c8887319db36dcc3073c701d82147c508d"
+        },
+        "mempool-space_blocks_tip_hash": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_blocks_tip_hash",
+          "sha256": "9fd3e2c5a5797ec64967e2a1734bfb71fff6431b09d0b4c33b2c15bbedd9c528"
+        },
+        "mempool-space_blocks_tip_height": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_blocks_tip_height",
+          "sha256": "414aeaadcd84dd80fa589d6b73be0e8d97c0417719e98c9d76acf8b5312975d2"
+        },
+        "mempool-space_children_pay_for_parent": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_children_pay_for_parent",
+          "sha256": "137edce8e863143cbc31a9f0523893840c2a2e92978ade8727d1e5a0656ecce5"
+        },
+        "mempool-space_difficulty_adjustment": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_difficulty_adjustment",
+          "sha256": "f7d6cfe37d8f8d8969b4f5282b74a4f5025e9aed4d9a4cba1caf7997f6fc1c6b"
+        },
+        "mempool-space_difficulty_adjustments": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_difficulty_adjustments",
+          "sha256": "95cd41f51ce88ac1ec16a79f956b02ce8fd0dd6271aa7cd0ae799ff071f97fa1"
+        },
+        "mempool-space_fees_mempool_blocks": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_fees_mempool_blocks",
+          "sha256": "3aa04b2d53b4ed92e132d1f05ebb0d39a7bbf07f20172ae952d93f4aa6f6317a"
+        },
+        "mempool-space_fees_recommended": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_fees_recommended",
+          "sha256": "fe617d6d1749820fe549459ac899ec80d5cfe911054e20998c3dea89ecb79ae0"
+        },
+        "mempool-space_historical_price": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_historical_price",
+          "sha256": "0ce317a5c73cd3f2e84a7b70cc27a4f9f81ef1888725ca8979fb38c931706cd6"
+        },
+        "mempool-space_lightning_channels": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_channels",
+          "sha256": "02d8c33f50109349e09d360c435a692bc691f286841b1492be8813c2ac92a2bf"
+        },
+        "mempool-space_lightning_channels_from_node_pubkey": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_channels_from_node_pubkey",
+          "sha256": "cceee57da0b355866f0d82d204aa6c23f0f11212f63950db70a8a2174a2c9e93"
+        },
+        "mempool-space_lightning_channels_from_txid": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_channels_from_txid",
+          "sha256": "4d6c509c27985b36827c127bcc6e0b04c6cbcf810029cc6dfd7fd15cdf5ea450"
+        },
+        "mempool-space_lightning_channels_geo": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_channels_geo",
+          "sha256": "13ae3dc41b433b2b22a7e53a92b6b3d943219711d36e14e435c1ad714b0a1c51"
+        },
+        "mempool-space_lightning_channels_geodata": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_channels_geodata",
+          "sha256": "fe8984748768661df359d41b61a4cea10e950337a5e9098d2c067eb1d3307510"
+        },
+        "mempool-space_lightning_node_stats": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_node_stats",
+          "sha256": "b092b7551a5fb625e05741e37b669779f07de4d5e02499a87b6f95dfd6482608"
+        },
+        "mempool-space_lightning_node_stats_per_country": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_node_stats_per_country",
+          "sha256": "9496ef6d963e9178602165164f87f3aeea68bf0504665186484cb3d1d512864d"
+        },
+        "mempool-space_lightning_nodes": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_nodes",
+          "sha256": "49ea219c5e66aaee791600cb0e66ba18a77c18070099e4bfd3b7c583d2f3a7dd"
+        },
+        "mempool-space_lightning_nodes_channels": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_nodes_channels",
+          "sha256": "e2e9b589f926f2568e668977837b88945f1597cc5c30169715499af024ba7551"
+        },
+        "mempool-space_lightning_nodes_in_country": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_nodes_in_country",
+          "sha256": "61f28633d58fb840bdfdcbb0c318766eadb05c5b07e24f7badb4cfdc59790792"
+        },
+        "mempool-space_lightning_nodes_isp_ranking": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_nodes_isp_ranking",
+          "sha256": "cb6ae923d3118c1c546191082e89b58f8627afd5037c78837e6e37bfe6f74c29"
+        },
+        "mempool-space_lightning_nodes_ranking": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_nodes_ranking",
+          "sha256": "823feccdc74bca4193429a6bb7770bfdf7fb3c84228db05a43a211bdffa9b018"
+        },
+        "mempool-space_lightning_nodes_ranking_age": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_nodes_ranking_age",
+          "sha256": "f31f32684390bfa78bc4daee7b9016b2020cc4fbf63dd686eedfbfa8b0b57fdd"
+        },
+        "mempool-space_lightning_nodes_ranking_connectivity": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_nodes_ranking_connectivity",
+          "sha256": "24c94a6534b3963277613d281ef40096b6f2973e9df926f6866f59d58ea4fd13"
+        },
+        "mempool-space_lightning_nodes_ranking_liquidity": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_nodes_ranking_liquidity",
+          "sha256": "eb1ebaa2ba7a2b7768f1da5c1df8665ef90d22f89438300c02d6c916c361155b"
+        },
+        "mempool-space_lightning_nodes_statistics": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_nodes_statistics",
+          "sha256": "f769209baff79b1ffdb7c47f0498262cadd132a2e13bca7c28426a621ea8d241"
+        },
+        "mempool-space_lightning_nodes_stats_per_isp": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_nodes_stats_per_isp",
+          "sha256": "e904bb7b6d90510e49a2b6a89499b5b96a9cc27ff59d9ceb400aa9ff42235661"
+        },
+        "mempool-space_lightning_search": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_search",
+          "sha256": "74ba2d3e8d55cec58066552ef7e8387377206cd51874fb6f0ba1fae5d44a4550"
+        },
+        "mempool-space_lightning_statistics": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_statistics",
+          "sha256": "a9e497c80b7bd6c102e5d32f9a51a826bda9c681673d757d547d0bd12b0d2b4e"
+        },
+        "mempool-space_lightning_top_nodes_by_connectivity": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_top_nodes_by_connectivity",
+          "sha256": "8cd90c9bfc9b84b139a2759e593bdcabde57fd2bdb2ba68aec7a860bf9a10dc3"
+        },
+        "mempool-space_lightning_top_nodes_by_liquidity": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_top_nodes_by_liquidity",
+          "sha256": "b3d8a6799d1f5447c2c5fb4113643c211a3b550b7acd19c53f719d195cf764e1"
+        },
+        "mempool-space_lightning_top_oldests_nodes": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_lightning_top_oldests_nodes",
+          "sha256": "c5cfe2ca82710ec6892b00f4c7543d2f66d755f1b0fdfda42507a5a82aa9ec86"
+        },
+        "mempool-space_mempool": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_mempool",
+          "sha256": "fa0d637aa4d39bef6f34f3d43c7a6ad1da567992c92cb536e0957b2fcd8d3584"
+        },
+        "mempool-space_mempool_full_rbf_transactions": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_mempool_full_rbf_transactions",
+          "sha256": "3bc01531fafb9fbb58b27e53e8d1edaf90f869d4b7a9b06c5e573f3143f3b894"
+        },
+        "mempool-space_mempool_rbf_transactions": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_mempool_rbf_transactions",
+          "sha256": "04365d06123a1ec63bf7129731331fad09608a379ce227bbf1489f9c009f6d32"
+        },
+        "mempool-space_mempool_recent": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_mempool_recent",
+          "sha256": "6655a82f9e6038e8172d086418bc4d590235c78490ade158eb9def4f1604d3fe"
+        },
+        "mempool-space_mining_blocks_timestamp": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_mining_blocks_timestamp",
+          "sha256": "22f6a1de3473ecf90692408232a577e19ac6b1b7ad7530712064ec06e597dc64"
+        },
+        "mempool-space_mining_hashrate": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_mining_hashrate",
+          "sha256": "b3c9fb2a35156c3576a92a39e90c6b2da56a982ed3da670b720e58900edf0a54"
+        },
+        "mempool-space_mining_hashrate_pools": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_mining_hashrate_pools",
+          "sha256": "5f0fb1d37c554c835e9727513f5c95500cfb44e59c68debe94e5e4860b685287"
+        },
+        "mempool-space_mining_pool": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_mining_pool",
+          "sha256": "5938253e57e7f10ed0bedc0b667ac39e2ca0eddc61466eacbcb72f16b17248ed"
+        },
+        "mempool-space_mining_pool_blocks": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_mining_pool_blocks",
+          "sha256": "fb436f5e24968652f23ce2fbc74105326ff6be052b7604d89e1f672b439a8396"
+        },
+        "mempool-space_mining_pool_hashrate": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_mining_pool_hashrate",
+          "sha256": "738f9a6fb270fe575be1b544cc0d25bd00b1f6bdd7870139fca7e9d1ade20a94"
+        },
+        "mempool-space_mining_pools": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_mining_pools",
+          "sha256": "b20707fbea204e1b11508c2841042833ab37bb7c1482a23a07087a2c7f0d3a04"
+        },
+        "mempool-space_mining_reward_stats": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_mining_reward_stats",
+          "sha256": "f24f41f8f06ba27e0638111a93d1b3ab7e2fcc29e9bf458512f07e5ced5ab2d8"
+        },
+        "mempool-space_post_transaction": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_post_transaction",
+          "sha256": "9e2352a8c86456c7157d1825d02b9dd0ad23badbe89478110bc4f4c371077ebd"
+        },
+        "mempool-space_prices": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_prices",
+          "sha256": "3c4df3c543d638929f30e1e4ff94e9cf097c5365a7e3ab343341b7343922351b"
+        },
+        "mempool-space_reachable": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_reachable",
+          "sha256": "ca93632d6ef7159b9b4bfb0c896d8f89d8bc465183ef3c22999eb896b9f14ffe"
+        },
+        "mempool-space_transaction": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_transaction",
+          "sha256": "63afb48d5ccecf22de75c02ce90df282f381c27b4e074871a8dcfb4d6c4c2703"
+        },
+        "mempool-space_transaction_hex": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_transaction_hex",
+          "sha256": "4467e950a166473cf34be09f67e682d6bb3a525e7ff106ebab37edb1462c02e1"
+        },
+        "mempool-space_transaction_merkle_block_proof": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_transaction_merkle_block_proof",
+          "sha256": "40b0c71a4eaa489c8dc57947a7fdceddbf7190215df664404267500c392259a6"
+        },
+        "mempool-space_transaction_merkle_proof": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_transaction_merkle_proof",
+          "sha256": "1c1dda6b3dd23e0e7196262bc50055b0f0de40a40f0bc60ace347cdbbd60d05e"
+        },
+        "mempool-space_transaction_outspend": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_transaction_outspend",
+          "sha256": "e8a49e320bd1ca7079e51e695418b03b9f8bd563d5aa48ac4ccfcbe738415c77"
+        },
+        "mempool-space_transaction_outspends": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_transaction_outspends",
+          "sha256": "78b7e2a89a480b8180f3a18b588f439d56cebf6ea9b2f996c89d9e9f2ee73cd0"
+        },
+        "mempool-space_transaction_raw": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_transaction_raw",
+          "sha256": "e6c025dc06b453d8e6741cc655a7f88d05c0c299dc477fb8bbf8665cdf25438a"
+        },
+        "mempool-space_transaction_rbf_timeline": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_transaction_rbf_timeline",
+          "sha256": "97c0ee0c4b8f1ba561db3526b4e78dfc3451fab4d4d7eb354bed094a512c1db2"
+        },
+        "mempool-space_transaction_status": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_transaction_status",
+          "sha256": "4ee8fc900b0cefff6af2d6c774acb8d5026b12c1ffcae019818869aaae6c73e9"
+        },
+        "mempool-space_transaction_times": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_transaction_times",
+          "sha256": "0c213ef0f8f138c76afd989be6631256b42db4cbedbd97423f10bb67150a0fb9"
+        },
+        "mempool-space_validate_address": {
+          "path": "mempool_space-aarch64-apple-darwin/mempool-space_validate_address",
+          "sha256": "32eed9417cca91db039689e797a91d807ff62f1f58f23c418c2908bfa9c7cc91"
+        }
+      }
+    }
+  }
+}
