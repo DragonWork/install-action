@@ -1,71 +1,84 @@
 {
   "schema": 1,
   "name": "stylua",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "repository": "JohnnyMorganz/StyLua",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-linux-x86_64.zip",
-      "releaseTag": "v2.6.0",
-      "sha256": "a485f72bbfa22e4642e77a84b5edc2611a5cab7477b34e2e709dd8f78e919895",
-      "size": 3329702,
+      "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-linux-x86_64.zip",
+      "sha256": "0614b17b21f02f8ac6f39723c5a2f1920c3421ecefa4e5a79e0e7a871d821849",
+      "size": 3329913,
       "format": "zip",
+      "releaseTag": "v2.7.0",
       "binaries": {
         "stylua": {
           "path": "stylua",
-          "sha256": "58f2f3056700c3a3c34b50da1c1e6316a24dc5713ecef436f01e77364e561270"
+          "sha256": "e3f73e8a9a229a648545b0c7a1eabcb54e14381ccbfc28a9f1bd7567263115ee"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-linux-aarch64.zip",
-      "releaseTag": "v2.6.0",
-      "sha256": "8e67539e5fdf7a81cd03cf592b0df18d3bb96ee17a5ea5d9bf67b86387b903b0",
-      "size": 3315900,
+      "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-linux-aarch64.zip",
+      "sha256": "c5e4b625c4b2c64ba12b43e3ad762c379c8d61610e144500c29a35547eb83c32",
+      "size": 3317497,
       "format": "zip",
+      "releaseTag": "v2.7.0",
       "binaries": {
         "stylua": {
           "path": "stylua",
-          "sha256": "f3102639cf8d52a105f503030d97c12ccc4b901a193f849095db282fb18c2993"
+          "sha256": "53b2e1ff4f96f0fae1afa16ad8e40153300a24a773e1758ba7493477b219f870"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-macos-x86_64.zip",
-      "releaseTag": "v2.6.0",
-      "sha256": "90779aa873837b2dff8eb3361bd27950303914c24265a59cae0a0d0629d71585",
-      "size": 3139236,
+      "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-macos-x86_64.zip",
+      "sha256": "c09647cf6c73b12f943b9423503663e5dc993ba9962fb844e515616aaa595e6d",
+      "size": 3140762,
       "format": "zip",
+      "releaseTag": "v2.7.0",
       "binaries": {
         "stylua": {
           "path": "stylua",
-          "sha256": "5eb095103ac2371b881f6288a8ed5f89ceaa64e802991db364702968e3cc7009"
+          "sha256": "bc4ee38f8876f2d0d9ff60921485f81de316d646291ad7a1c1f16b42e1d2341d"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-macos-aarch64.zip",
-      "releaseTag": "v2.6.0",
-      "sha256": "dab9b66d340ca5ffc8225211f1dcf89b84783e09b8cbec8c518497eba81f3c42",
-      "size": 3038001,
+      "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-macos-aarch64.zip",
+      "sha256": "34490cc709eecb943296cd4604580a723d875d456a61cf7403875bfd49e486dc",
+      "size": 3049471,
       "format": "zip",
+      "releaseTag": "v2.7.0",
       "binaries": {
         "stylua": {
           "path": "stylua",
-          "sha256": "c36d9bd2299c990d4fe9420a372a76b761f4b8db054dda248f778f59ddef4149"
+          "sha256": "0917746a0db5bba760cd381e5b22de21957eb51e81eadaa5053e6a7c6a3bd286"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-windows-x86_64.zip",
-      "releaseTag": "v2.6.0",
-      "sha256": "fd13b4014e3b779c244bbc03f2c282e357f15bc526de6a6fa5ecbc447538313c",
-      "size": 2946498,
+      "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-windows-x86_64.zip",
+      "sha256": "137708771affeb81cafae6f16fdc34c8c180a9948f7fb1782379bc46edc43c50",
+      "size": 2955869,
       "format": "zip",
+      "releaseTag": "v2.7.0",
       "binaries": {
         "stylua.exe": {
           "path": "stylua.exe",
-          "sha256": "8be0383e979b3c699bf6bfbfc0770038534d071b0479fee188636c4b54cd338b"
+          "sha256": "63fdde17f1f1d8bf15787d3b428087777def5d26c6389518451bcfc37655d102"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-windows-aarch64.zip",
+      "sha256": "6fa69e78cbb7780d16f9f25da8aad5b9e72db821475c29f5dee24fe4e02e788f",
+      "size": 2815036,
+      "format": "zip",
+      "releaseTag": "v2.7.0",
+      "binaries": {
+        "stylua.exe": {
+          "path": "stylua.exe",
+          "sha256": "e421fc6ff7a289cde5dd2980748c2c8d82e19364a99ca767e6d171ebbd82afac"
         }
       }
     }
