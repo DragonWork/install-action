@@ -83,3 +83,66 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  prune-deployments:
+    needs: deploy
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      deployments: write
+    steps:
+      - name: Keep the newest Pages deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          # Collect every page before deleting records so pagination stays stable.
+          # shellcheck disable=SC2016 # GraphQL supplies $endCursor.
+          ids=$(gh api graphql --paginate --slurp -f query='
+            query($endCursor: String) {
+              repository(owner: "DragonWork", name: "install-action") {
+                deployments(environments: ["github-pages"], first: 100, after: $endCursor,
+                            orderBy: {field: CREATED_AT, direction: DESC}) {
+                  nodes { databaseId state }
+                  pageInfo { hasNextPage endCursor }
+                }
+              }
+            }' | jq -r '
+              [.[].data.repository.deployments.nodes[]]
+              | select(.[0].state == "ACTIVE")
+              | .[1:][] | select(.state == "INACTIVE") | .databaseId')
+          removed=0
+          for id in $ids; do
+            gh api --method DELETE "repos/$GITHUB_REPOSITORY/deployments/$id"
+            ((++removed))
+            sleep 1
+          done
+          echo "Removed $removed inactive Pages deployments."
+
+  prune-runs:
+    needs: build
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      actions: write
+    steps:
+      - name: Remove completed workflow runs after 90 days
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          runs="repos/$GITHUB_REPOSITORY/actions/runs"
+          cutoff=$(date -u -d '90 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          # Keep recent reruns and drain any backlog in batches across catalog builds.
+          ids=$(gh api --method GET --paginate --slurp "$runs" \
+            -f status=completed -f created="<$cutoff" -F per_page=100 |
+            jq -r --arg cutoff "$cutoff" '
+              [.[].workflow_runs[] | select(.status == "completed" and .updated_at and .updated_at < $cutoff)]
+              | sort_by(.updated_at)[:100][].id')
+          removed=0
+          for id in $ids; do
+            gh api --method DELETE "$runs/$id"
+            ((++removed))
+            sleep 1
+          done
+          echo "Removed $removed completed workflow runs."
