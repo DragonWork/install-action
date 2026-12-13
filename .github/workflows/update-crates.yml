@@ -23,11 +23,10 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-26.04
     timeout-minutes: 30
-    permissions:
-      contents: write
     outputs:
       head: ${{ steps.base.outputs.head }}
       artifact: ${{ steps.upload.outputs.artifact-id }}
+      plan: ${{ steps.plan.outputs.artifact-id }}
       work: ${{ steps.update.outputs.work }}
       matrix: ${{ steps.update.outputs.matrix }}
     steps:
@@ -37,9 +36,6 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
-      - run: node scripts/init-registry.cjs
-        env:
-          GH_TOKEN: ${{ github.token }}
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: crates.io
@@ -77,6 +73,15 @@ jobs:
           CRATE_NAMES: ${{ inputs.crates }}
           GH_TOKEN: ${{ github.token }}
         run: node scripts/update-tools.cjs plan
+      - id: plan
+        if: steps.update.outputs.work == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: shard-plan
+          path: registry/update-plan.json
+          if-no-files-found: error
+          retention-days: 3
+          overwrite: true
       - id: upload
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -108,7 +113,7 @@ jobs:
           node-version: '24'
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          artifact-ids: ${{ needs.plan.outputs.artifact }}
+          artifact-ids: ${{ needs.plan.outputs.plan }}
           path: registry
           merge-multiple: true
       - run: node scripts/update-tools.cjs prepare
@@ -145,6 +150,8 @@ jobs:
         with:
           ref: ${{ needs.plan.outputs.head }}
           path: registry
+          sparse-checkout: /tools/
+          sparse-checkout-cone-mode: false
           persist-credentials: false
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
@@ -224,6 +231,8 @@ jobs:
         with:
           ref: ${{ needs.plan.outputs.head }}
           path: registry
+          sparse-checkout: /tools/
+          sparse-checkout-cone-mode: false
           persist-credentials: false
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
