@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "tsalign",
+  "version": "9.0.1",
+  "repository": "algbio/tsalign",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/algbio/tsalign/releases/download/tsalign-v9.0.1/tsalign-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "f310d1802f7c7229cffe644702eaf9f447c3e8442392a2a9167bff5dc344b44c",
+      "size": 4746592,
+      "format": "tar.xz",
+      "releaseTag": "tsalign-v9.0.1",
+      "binaries": {
+        "tsalign": {
+          "path": "tsalign-x86_64-unknown-linux-musl/tsalign",
+          "sha256": "3610e983215eb4f3a6c9641bd730b407506fdbd5a1db047b982c781e3c6e1a12"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/algbio/tsalign/releases/download/tsalign-v9.0.1/tsalign-aarch64-unknown-linux-musl.tar.xz",
+      "sha256": "516001a9e7972e359986130b16080313639dbcadc8180d3fb7ee821444c3c194",
+      "size": 4163704,
+      "format": "tar.xz",
+      "releaseTag": "tsalign-v9.0.1",
+      "binaries": {
+        "tsalign": {
+          "path": "tsalign-aarch64-unknown-linux-musl/tsalign",
+          "sha256": "0de42a8b4c61e9d06b318fccbd8914a6ec6297df4fca8b9815169c6cba2bfb92"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/algbio/tsalign/releases/download/tsalign-v9.0.1/tsalign-x86_64-apple-darwin.tar.xz",
+      "sha256": "64f1f8dd18159368eab0970e44ed4f0c7236a011c7bc516a75e980295f9cd299",
+      "size": 4212712,
+      "format": "tar.xz",
+      "releaseTag": "tsalign-v9.0.1",
+      "binaries": {
+        "tsalign": {
+          "path": "tsalign-x86_64-apple-darwin/tsalign",
+          "sha256": "f8e0065cad6627550fbd46f2236022f15cb4e3356f84028d77cfb8a66419522a"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/algbio/tsalign/releases/download/tsalign-v9.0.1/tsalign-aarch64-apple-darwin.tar.xz",
+      "sha256": "379a64f810c26f4fa775a90d1b8e277c744223a9284d98a93a269d6e3c5dab10",
+      "size": 3850168,
+      "format": "tar.xz",
+      "releaseTag": "tsalign-v9.0.1",
+      "binaries": {
+        "tsalign": {
+          "path": "tsalign-aarch64-apple-darwin/tsalign",
+          "sha256": "4a1f84af464457eb06d92e4873a6f9b39577d070a06670f204fe6e0327e279f3"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/algbio/tsalign/releases/download/tsalign-v9.0.1/tsalign-x86_64-pc-windows-msvc.zip",
+      "sha256": "7e7e14dfd4e385ecce383554f011b8d35fc364156632e1e1fc4d17ffa533b0b7",
+      "size": 6216261,
+      "format": "zip",
+      "releaseTag": "tsalign-v9.0.1",
+      "binaries": {
+        "tsalign.exe": {
+          "path": "tsalign.exe",
+          "sha256": "f873567b34586ce4bcb4500a928b876704b215b1acd978ea088521c92d4d71f3"
+        }
+      }
+    }
+  }
+}
