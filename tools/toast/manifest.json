@@ -1,32 +1,84 @@
 {
   "schema": 1,
   "name": "toast",
-  "version": "0.48.0",
+  "version": "0.48.1",
   "repository": "stepchowfun/toast",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "v0.48.0",
-      "sha256": "19352cf093cb6569cdfecc4a58f123fc71684307723eb5b2ba56f8c9143d27c8",
-      "size": 1943040,
+    "linux-x64": {
+      "url": "https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-x86_64-unknown-linux-musl",
+      "sha256": "91f850472982ea102b8fd8dce19cb1cb4356fd763ef522bc99fc384df3963655",
+      "size": 2564560,
       "format": "binary",
+      "releaseTag": "v0.48.1",
+      "binaries": {
+        "toast": {
+          "path": "toast-x86_64-unknown-linux-musl",
+          "sha256": "91f850472982ea102b8fd8dce19cb1cb4356fd763ef522bc99fc384df3963655"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-unknown-linux-musl",
+      "sha256": "cfe00152056b107c8627095bda4567314d28f3eb3713f2ef94d09421f45ae77c",
+      "size": 2550144,
+      "format": "binary",
+      "releaseTag": "v0.48.1",
+      "binaries": {
+        "toast": {
+          "path": "toast-aarch64-unknown-linux-musl",
+          "sha256": "cfe00152056b107c8627095bda4567314d28f3eb3713f2ef94d09421f45ae77c"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-x86_64-apple-darwin",
+      "sha256": "cf99d208a2a6a9abad01accdb76cbdd2f4552646c9ffa4206cafc71779531d7e",
+      "size": 2206744,
+      "format": "binary",
+      "releaseTag": "v0.48.1",
+      "binaries": {
+        "toast": {
+          "path": "toast-x86_64-apple-darwin",
+          "sha256": "cf99d208a2a6a9abad01accdb76cbdd2f4552646c9ffa4206cafc71779531d7e"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-apple-darwin",
+      "sha256": "3a18f99a69cf24bd6ee177d3b59b37c35e943961c8aa58e850e0fbd0ad3cf448",
+      "size": 2155232,
+      "format": "binary",
+      "releaseTag": "v0.48.1",
+      "binaries": {
+        "toast": {
+          "path": "toast-aarch64-apple-darwin",
+          "sha256": "3a18f99a69cf24bd6ee177d3b59b37c35e943961c8aa58e850e0fbd0ad3cf448"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-x86_64-pc-windows-msvc.exe",
+      "sha256": "a070c0bfee9b5c68cadd356f0bfb28fbbc505f2d690f4ed280af8bf63cafb0fa",
+      "size": 1952256,
+      "format": "binary",
+      "releaseTag": "v0.48.1",
       "binaries": {
         "toast.exe": {
           "path": "toast-x86_64-pc-windows-msvc.exe",
-          "sha256": "19352cf093cb6569cdfecc4a58f123fc71684307723eb5b2ba56f8c9143d27c8"
+          "sha256": "a070c0bfee9b5c68cadd356f0bfb28fbbc505f2d690f4ed280af8bf63cafb0fa"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-aarch64-pc-windows-msvc.exe",
-      "releaseTag": "v0.48.0",
-      "sha256": "941e83c905a468258bcb6ee9224891451c006f54f9a91049e50de13e29d2e1c5",
-      "size": 1666560,
+      "url": "https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-pc-windows-msvc.exe",
+      "sha256": "6092cd3e42563a7324a738bb9226dd8c888cca8b4f9c833004bea220de2fb90e",
+      "size": 1691136,
       "format": "binary",
+      "releaseTag": "v0.48.1",
       "binaries": {
         "toast.exe": {
           "path": "toast-aarch64-pc-windows-msvc.exe",
-          "sha256": "941e83c905a468258bcb6ee9224891451c006f54f9a91049e50de13e29d2e1c5"
+          "sha256": "6092cd3e42563a7324a738bb9226dd8c888cca8b4f9c833004bea220de2fb90e"
         }
       }
     }
