@@ -1,58 +1,84 @@
 {
   "schema": 1,
   "name": "rnx2crx",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "repository": "nav-solutions/rnx2crx",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/nav-solutions/rnx2crx/releases/download/v1.8.1/rnx2crx-v1.8.1-x86_64-unknown-linux-gnu.tar.gz",
-      "releaseTag": "v1.8.1",
-      "sha256": "4d162cf70bfd34c6e428ba5932993bd384a0556d3801a0c5f1da6bc22c651d8a",
-      "size": 758822,
+      "url": "https://github.com/nav-solutions/rnx2crx/releases/download/v1.8.2/rnx2crx-v1.8.2-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "03bffdc7769d56f9054aeab69e77c3e535b2c73193c6060ed1c502601db94849",
+      "size": 737007,
       "format": "tar.gz",
+      "releaseTag": "v1.8.2",
       "binaries": {
         "rnx2crx": {
-          "path": "rnx2crx-v1.8.1-x86_64-unknown-linux-gnu/rnx2crx",
-          "sha256": "794c58b81825ca384f19c395ec999540989a53d251c4a245bda825609fc38671"
+          "path": "rnx2crx-v1.8.2-x86_64-unknown-linux-musl/rnx2crx",
+          "sha256": "a560866dac9a1dce43444cee713ae798604c03be8320a705a6e74443419eb791"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/nav-solutions/rnx2crx/releases/download/v1.8.2/rnx2crx-v1.8.2-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "0bf68a048bc621421ff39750a9d9beb04ad838e9936eefd503775b4b3afd9f76",
+      "size": 691650,
+      "format": "tar.gz",
+      "releaseTag": "v1.8.2",
+      "binaries": {
+        "rnx2crx": {
+          "path": "rnx2crx-v1.8.2-aarch64-unknown-linux-musl/rnx2crx",
+          "sha256": "27f5e74b8c9945f79ee5d35f1f1eeea09618e60ff2517de2f9869bf4c50b3736"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/nav-solutions/rnx2crx/releases/download/v1.8.1/rnx2crx-v1.8.1-x86_64-apple-darwin.tar.gz",
-      "releaseTag": "v1.8.1",
-      "sha256": "b2b62810ab202a360851530cb09caa6e058857f6c0429298dbd608acae2d4496",
-      "size": 735918,
+      "url": "https://github.com/nav-solutions/rnx2crx/releases/download/v1.8.2/rnx2crx-v1.8.2-x86_64-apple-darwin.tar.gz",
+      "sha256": "f904c75b657e6d0dec9cd0a932a6b24f224997e00103f69af66d0462a078fefe",
+      "size": 671693,
       "format": "tar.gz",
+      "releaseTag": "v1.8.2",
       "binaries": {
         "rnx2crx": {
-          "path": "rnx2crx-v1.8.1-x86_64-apple-darwin/rnx2crx",
-          "sha256": "e8b991d160a74ba55f8bf2025e3d52df846f1d6128b159f1dccce79cf197fbfc"
+          "path": "rnx2crx-v1.8.2-x86_64-apple-darwin/rnx2crx",
+          "sha256": "56ed36a2a9a9c5732377375cd98cd4f60b98babefc70e8da6218d85d63f8b010"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/nav-solutions/rnx2crx/releases/download/v1.8.1/rnx2crx-v1.8.1-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v1.8.1",
-      "sha256": "f6d6d4293cea7005d59d0ebf9fd2382d8a012da315bdc6265c837b9d66f2cef9",
-      "size": 683178,
+      "url": "https://github.com/nav-solutions/rnx2crx/releases/download/v1.8.2/rnx2crx-v1.8.2-aarch64-apple-darwin.tar.gz",
+      "sha256": "00c5f00836b050a297ec9dbf95393e7b69186b0a15ebb39400dba094fde1663d",
+      "size": 622670,
       "format": "tar.gz",
+      "releaseTag": "v1.8.2",
       "binaries": {
         "rnx2crx": {
-          "path": "rnx2crx-v1.8.1-aarch64-apple-darwin/rnx2crx",
-          "sha256": "67e06425bfc93fa8f8eaef8e4f9d4f23f63f3c5fabfed2bb9cdbf46484668ec0"
+          "path": "rnx2crx-v1.8.2-aarch64-apple-darwin/rnx2crx",
+          "sha256": "4c1439a9442ab31e4f58edf1ab721b92a6327448ce2d893e23cef64a86c3cd76"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/nav-solutions/rnx2crx/releases/download/v1.8.1/rnx2crx-v1.8.1-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v1.8.1",
-      "sha256": "b3b581e34151ba94be7d12d9d78d4d70a4e6d38e8c522650f5d121bb3545b1ef",
-      "size": 651816,
+      "url": "https://github.com/nav-solutions/rnx2crx/releases/download/v1.8.2/rnx2crx-v1.8.2-x86_64-pc-windows-msvc.zip",
+      "sha256": "735ca39d3c6941ad07ff69293538826c20c6911b0618de1ddc714e9afadc8988",
+      "size": 628730,
       "format": "zip",
+      "releaseTag": "v1.8.2",
       "binaries": {
         "rnx2crx.exe": {
-          "path": "rnx2crx-v1.8.1-x86_64-pc-windows-msvc/rnx2crx.exe",
-          "sha256": "9b7f772e0c5bf808435bffe633a85f119ddd0e003792b05e4a6f281de4532071"
+          "path": "rnx2crx-v1.8.2-x86_64-pc-windows-msvc/rnx2crx.exe",
+          "sha256": "d6773dff9a46146f7b244bbf1a536702222bf6e9f5e4192867dc2f84e79242db"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/nav-solutions/rnx2crx/releases/download/v1.8.2/rnx2crx-v1.8.2-aarch64-pc-windows-msvc.zip",
+      "sha256": "0e5402cfa0dfbafd11781ed8314894c5f20a10c5bf02c9b96c71260137769609",
+      "size": 592910,
+      "format": "zip",
+      "releaseTag": "v1.8.2",
+      "binaries": {
+        "rnx2crx.exe": {
+          "path": "rnx2crx-v1.8.2-aarch64-pc-windows-msvc/rnx2crx.exe",
+          "sha256": "ccf1623c2255e507873f480af50801597333dfb06f6853a2f906f4e885e62330"
         }
       }
     }
