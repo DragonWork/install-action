@@ -4,18 +4,32 @@
   "version": "0.5.0",
   "repository": "arkedge/kble",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/arkedge/kble/releases/download/v0.5.0/kble-serialport-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "v0.5.0",
-      "sha256": "3d9487254351dda70c9f34a7f1967a1cd11d18671cd3cfbdc157954e9cbc5b21",
-      "size": 3027968,
+    "linux-x64": {
+      "url": "https://github.com/arkedge/kble/releases/download/v0.5.0/kble-c2a-x86_64-unknown-linux-musl",
+      "sha256": "9c7e0c2250745966ece1123f0d8220859c0c53361042efb1205b3286353a0695",
+      "size": 3413000,
       "format": "binary",
+      "releaseTag": "v0.5.0",
       "binaries": {
-        "kble-c2a.exe": {
-          "path": "kble-serialport-x86_64-pc-windows-msvc.exe",
-          "sha256": "3d9487254351dda70c9f34a7f1967a1cd11d18671cd3cfbdc157954e9cbc5b21"
+        "kble-c2a": {
+          "path": "kble-c2a-x86_64-unknown-linux-musl",
+          "sha256": "9c7e0c2250745966ece1123f0d8220859c0c53361042efb1205b3286353a0695"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/arkedge/kble/releases/download/v0.5.0/kble-c2a-aarch64-unknown-linux-musl",
+      "sha256": "16e6f6c504f2bab4fb350dbf6f76303d5a21053e35bdd4b5773b1a1de18d1caf",
+      "size": 3389720,
+      "format": "binary",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "kble-c2a": {
+          "path": "kble-c2a-aarch64-unknown-linux-musl",
+          "sha256": "16e6f6c504f2bab4fb350dbf6f76303d5a21053e35bdd4b5773b1a1de18d1caf"
         }
       }
     }
-  }
+  },
+  "revision": 1
 }
