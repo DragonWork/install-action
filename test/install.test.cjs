@@ -33,12 +33,50 @@ test('standalone executables are checksum-verified and installed directly', asyn
   const { manifest } = sample();
   const binary = Buffer.concat([Buffer.from([127, 69, 76, 70]), Buffer.alloc(60)]);
   const artifact = manifest.artifacts['linux-x64'];
-  Object.assign(artifact, { format: 'binary', sha256: sha256(binary), size: binary.length });
+  Object.assign(artifact, { format: 'binary', sha256: sha256(binary), size: binary.length,
+    url: artifact.url.replace('sample-cli.tar.gz', 'sample-cli_linux_x64_bin') });
   artifact.binaries['sample-cli'] = { path: 'sample-cli_linux_x64_bin', sha256: sha256(binary) };
   const result = await install(manifest, root, { platform: 'linux-x64', fetcher: async () => new Response(binary) });
   assert.deepEqual(await fs.readFile(path.join(result.bin, 'sample-cli')), binary);
   artifact.binaries['sample-cli'].sha256 = '0'.repeat(64);
   await assert.rejects(install(manifest, root, { platform: 'linux-x64', fetcher: assert.fail }), /Executable SHA-256/);
+});
+
+test('direct pins reject sibling executables before downloading and leave valid platforms usable', async t => {
+  const root = await temporary(t);
+  const fixture = sample();
+  const manifest = { ...fixture.manifest, name: 'second', version: '3.2.1', repository: 'example/toolbox' };
+  const linux = manifest.artifacts['linux-x64'];
+  const base = 'https://github.com/example/toolbox/releases/download/3.2.1/';
+  Object.assign(linux, { url: base + 'bundle.tar.gz', releaseTag: '3.2.1' });
+  for (const [platform, cpu] of [['win32-x64', 'x86_64'], ['win32-arm64', 'aarch64']]) {
+    const asset = cpu + '-pc-windows-msvc-first.exe';
+    const artifact = { ...linux, format: 'binary', url: base + asset,
+      binaries: { 'second.exe': { path: asset, sha256: linux.sha256 } } };
+    manifest.artifacts[platform] = artifact;
+    for (const file of [asset, asset.replace('first', 'second')]) {
+      artifact.binaries['second.exe'].path = file;
+      await assert.rejects(install(manifest, root, { platform, fetcher: assert.fail }), /Mismatched standalone/);
+    }
+  }
+  assert.deepEqual(await fs.readdir(root), []);
+  await install(manifest, root, { platform: 'linux-x64', fetcher: fixture.fetcher });
+});
+
+test('standalone pins support crate aliases and reviewed upstream filenames', async t => {
+  const root = await temporary(t);
+  const bytes = Buffer.from('pinned');
+  for (const [repository, name, command, file] of [
+    ['dbrgn/tealdeer', 'tealdeer', 'tldr', 'tealdeer-linux-x86_64'],
+    ['jameslittle230/stork', 'stork-search', 'stork', 'stork-amazon-linux'],
+  ]) {
+    const artifact = { format: 'binary', url: `https://github.com/${repository}/releases/download/v1.6.0/${file}`,
+      releaseTag: 'v1.6.0', size: bytes.length, sha256: sha256(bytes),
+      binaries: { [command]: { path: file, sha256: sha256(bytes) } } };
+    const manifest = { schema: 1, name, repository, version: '1.6.0', artifacts: { 'linux-x64': artifact } };
+    const { bin } = await install(manifest, root, { platform: 'linux-x64', fetcher: async () => new Response(bytes) });
+    assert.deepEqual(await fs.readFile(path.join(bin, command)), bytes);
+  }
 });
 
 test('ZIP installation handles streaming entries and unrelated Unicode files on every runner', async t => {

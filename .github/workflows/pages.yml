@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths:
       - site/**
+      - lib/common.cjs
+      - lib/standalone.cjs
+      - scripts/check.cjs
       - scripts/build-catalog.cjs
       - scripts/update-tools.cjs
       - scripts/popularity.cjs
@@ -48,6 +51,10 @@ jobs:
         with:
           ref: crates.io
           path: registry
+          sparse-checkout: |
+            /tools/
+            /catalog.json
+          sparse-checkout-cone-mode: false
           persist-credentials: false
       - run: node scripts/build-catalog.cjs
       - id: changed

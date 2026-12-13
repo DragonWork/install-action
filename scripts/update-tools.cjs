@@ -5,6 +5,7 @@ const path = require('node:path');
 const os = require('node:os');
 const { assert, NAME, VERSION, MAX_ARCHIVE, sha256, download, extractBinary, archivePath, validateManifest,
   archiveEntries, releaseTags, writeCommand, failure } = require('../lib/common.cjs');
+const { standaloneBinary } = require('../lib/standalone.cjs');
 const { api } = require('./github.cjs');
 const { popularity } = require('./popularity.cjs');
 const { nativeBinary, binaryPlatforms } = require('./binaries.cjs');
@@ -221,17 +222,6 @@ async function canonicalRepository(repository) {
   const canonical = response.data?.repository?.nameWithOwner;
   assert(canonical && repositoryOf(`https://github.com/${canonical}`) === canonical, 'No supported upstream release repository.');
   return canonical;
-}
-
-// A release can contain standalone executables for several crates.
-function standaloneBinary(asset, crate, binaries) {
-  const suffix = /^(?:v?\d+|x86|x64|amd64|arm64|aarch64|linux|win(?:dows|32|64)?|darwin|macos|osx|apple|gnu|musl|universal|static|bin|exe|cli)$/i;
-  const matches = name => {
-    const match = new RegExp(`(?:^|[-_.])${RegExp.escape(name)}(?:$|[-_.]+([^-_.]+))`, 'i').exec(asset);
-    return match && (!match[1] || suffix.test(match[1]));
-  };
-  const named = binaries.filter(matches).sort((a, b) => b.length - a.length);
-  return named[0] || (binaries.length === 1 && matches(crate) ? binaries[0] : undefined);
 }
 
 async function inspectAsset(asset, name, binaries, temporary) {

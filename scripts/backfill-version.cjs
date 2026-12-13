@@ -5,6 +5,7 @@ const path = require('node:path');
 const { assert, NAME, VERSION, validateManifest, writeCommand, failure } = require('../lib/common.cjs');
 const { api, contents, signedCommit, tagCommit, assertMainContains } = require('./github.cjs');
 const { compareVersions, cratesApi, generate, wrapper } = require('./update-tools.cjs');
+const { checkArtifacts } = require('../lib/standalone.cjs');
 const { checkRegistry } = require('./check.cjs');
 const { validationMatrix } = require('./workflow-matrix.cjs');
 
@@ -61,6 +62,8 @@ async function publish(directory) {
   const { name, version, base } = context();
   const manifests = await checkRegistry(directory);
   assert(manifests.length === 1 && manifests[0].name === name && manifests[0].version === version, 'Unexpected backfill manifest.');
+  assert(!manifests[0].revision, 'Backfills cannot publish manifest revisions.');
+  checkArtifacts(manifests[0]);
   const prefix = `tools/${name}/`;
   const files = {};
   for (const file of ['manifest.json', 'action.yml']) files[prefix + file] = await fs.readFile(path.join(directory, prefix, file), 'utf8');

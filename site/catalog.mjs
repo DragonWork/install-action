@@ -15,11 +15,13 @@ export function filterTools(tools, query, platform, order = 'popular') {
 export function installationSteps(engine, tool) {
   const sha = /^[a-f0-9]{40}$/, version = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/;
   if (!sha.test(engine.sha) || !sha.test(tool.sha) || !version.test(engine.version)
-    || !version.test(tool.version) || !/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$/.test(tool.name)) {
+    || !version.test(tool.version) || !/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$/.test(tool.name)
+    || (tool.revision !== undefined && (!Number.isSafeInteger(tool.revision) || tool.revision <= 0))) {
     throw new Error('Invalid action reference.');
   }
   return `steps:\n  - uses: DragonWork/install-action@${engine.sha} # v${engine.version}\n`
-    + `  - uses: DragonWork/install-action/tools/${tool.name}@${tool.sha} # ${tool.name}/v${tool.version}\n`;
+    + `  - uses: DragonWork/install-action/tools/${tool.name}@${tool.sha} # ${tool.name}/v${tool.version}`
+    + (tool.revision ? `+rev.${tool.revision}\n` : '\n');
 }
 
 function element(tag, className, text) {

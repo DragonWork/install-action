@@ -58,7 +58,7 @@ test('the catalog omits mismatched standalone pins without hiding valid platform
   other.artifacts['win32-x64'].binaries = { 'other.exe': { path: 'other-x64.exe', sha256: linux.sha256 } };
   const refs = new Map([['v1.0.0', 'a'.repeat(40)], ['sample-cli/v1.0.0', 'b'.repeat(40)], ['other/v1.0.0', 'c'.repeat(40)]]);
   const tools = (...items) => catalogIndex(items, refs, { schema: 3, yanked: {} }).tools;
-  assert.deepEqual(tools(manifest)[0].platforms, ['linux-x64', 'win32-x64']);
+  assert.deepEqual(tools(manifest)[0].platforms, ['linux-x64']);
   assert.deepEqual(tools(manifest, other).map(tool => tool.platforms), [['win32-x64'], ['linux-x64']]);
   other.version = '1.1.0';
   other.artifacts['win32-x64'].releaseTag = 'v1.1.0';
@@ -66,6 +66,23 @@ test('the catalog omits mismatched standalone pins without hiding valid platform
   refs.set('other/v1.1.0', 'd'.repeat(40));
   delete manifest.artifacts['linux-x64'];
   assert.deepEqual(tools(manifest, other).map(tool => tool.name), ['other']);
+});
+
+test('a revised manifest requires its own immutable tag and keeps the crate version', async () => {
+  const { installationSteps } = await import('../site/catalog.mjs');
+  const { manifest } = sample();
+  const refs = new Map([['v1.2.3', 'a'.repeat(40)], ['sample-cli/v1.0.0', 'b'.repeat(40)]]);
+  const build = () => catalogIndex([manifest], refs, { schema: 3, yanked: { 'sample-cli': ['1.0.0'] } });
+  manifest.revision = 1;
+  assert.throws(build, /Missing version tag/);
+  refs.set('sample-cli/v1.0.0+rev.1', 'c'.repeat(40));
+  const { engine, tools: [tool] } = build();
+  assert.equal(tool.version, '1.0.0');
+  assert(tool.yanked);
+  assert(installationSteps(engine, tool).includes(`@${'c'.repeat(40)} # sample-cli/v1.0.0+rev.1`));
+  manifest.revision = 0;
+  assert.throws(build, /Invalid manifest revision/);
+  assert.throws(() => installationSteps(engine, { ...tool, revision: '1\nrun: bad' }));
 });
 
 test('search combines crate names, executable names, and platform filters', async () => {

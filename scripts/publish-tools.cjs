@@ -3,7 +3,8 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const { createHash } = require('node:crypto');
-const { assert, failure } = require('../lib/common.cjs');
+const { assert, failure, toolTag } = require('../lib/common.cjs');
+const { checkArtifacts } = require('../lib/standalone.cjs');
 const { checkRegistry } = require('./check.cjs');
 const { compareVersions } = require('./update-tools.cjs');
 const { api, contents, signedCommit, tagCommit, tagRefs, assertMainContains } = require('./github.cjs');
@@ -38,7 +39,9 @@ async function main({ tags } = {}) {
   for (const manifest of manifests) {
     const name = manifest.name;
     const prefix = `tools/${name}/`;
-    const tag = `${name}/v${manifest.version}`;
+    const tag = toolTag(manifest);
+    // Same-version corrections are reviewed and tagged separately.
+    if (manifest.revision) assert(tags.has(tag) && !changed.has(name), `Unexpected revision for ${tag}.`);
     let tagged;
     if (tags.has(tag)) {
       if (!changed.has(name)) continue;
@@ -46,6 +49,7 @@ async function main({ tags } = {}) {
       assert(tagged.commit.verification.verified && tagged.files.length && tagged.files.every(file => file.filename.startsWith(prefix)),
         `Unexpected publication commit for ${tag}.`);
     }
+    checkArtifacts(manifest);
     const changes = {};
     let previous;
     for (const file of ['manifest.json', 'action.yml']) {

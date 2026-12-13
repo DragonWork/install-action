@@ -555,6 +555,14 @@ test('tool publication skips existing tags and recovers missing tags without Git
   tagManifest = '{}';
   await assert.rejects(publishTools({ tags }), /Refusing to replace/);
   assert(calls.every(call => call.method === 'GET'));
+
+  const artifact = manifest.artifacts['linux-x64'];
+  artifact.format = 'binary';
+  artifact.url = artifact.url.replace('sample-cli.tar.gz', 'other-linux-x64');
+  artifact.binaries['sample-cli'] = { path: 'other-linux-x64', sha256: artifact.sha256 };
+  await fs.writeFile(path.join(folder, 'manifest.json'), JSON.stringify(manifest));
+  await assert.rejects(publishTools({ tags: new Set() }), /Mismatched standalone/);
+  assert(calls.every(call => call.method === 'GET'));
 });
 
 test('preparation workers merge distinct tools and defer temporary failures', async t => {
@@ -601,12 +609,13 @@ test('installer publication still creates a GitHub Release without moving its ta
   global.fetch = async (url, options) => {
     if (url.includes('/git/ref/tags/')) return Response.json({ object: { type: 'commit', sha: 'a'.repeat(40) } });
     if (url.includes('/releases/tags/')) return Response.json({}, { status: 404 });
-    writes.push({ url, method: options.method });
+    writes.push({ url, method: options.method, body: JSON.parse(options.body) });
     return Response.json({ id: 1 });
   };
   await release('DragonWork/install-action', 'v1.0.0', 'a'.repeat(40), 'notes');
   assert.equal(writes.length, 1);
   assert(writes[0].url.endsWith('/releases'));
+  assert.equal(writes[0].body.body, 'notes');
   assert.equal(writes[0].method, 'POST');
 });
 
