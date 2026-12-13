@@ -1,19 +1,45 @@
 {
   "schema": 1,
   "name": "bilal",
-  "version": "1.11.0",
+  "version": "1.11.1",
   "repository": "azzamsa/bilal",
   "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/azzamsa/bilal/releases/download/v1.11.1/bilal-v1.11.1-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "613bf20a1949a22fcf1273ac344422b54657391e97b0ca855f9113a7577556b0",
+      "size": 818624,
+      "format": "tar.gz",
+      "releaseTag": "v1.11.1",
+      "binaries": {
+        "bilal": {
+          "path": "bilal-v1.11.1-x86_64-unknown-linux-musl/bilal",
+          "sha256": "662433b548ea2d9fa336e05182ab2d2115e93d1ed9f5b1d40f16aebe38baa9fd"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/azzamsa/bilal/releases/download/v1.11.1/bilal-v1.11.1-x86_64-apple-darwin.tar.gz",
+      "sha256": "239f4edeeff78f4f0bdb3241d8e5f4b5c9195bf10e7a21a6f9b729bb45b6545b",
+      "size": 712421,
+      "format": "tar.gz",
+      "releaseTag": "v1.11.1",
+      "binaries": {
+        "bilal": {
+          "path": "bilal-v1.11.1-x86_64-apple-darwin/bilal",
+          "sha256": "8e704a72adde927fe951dcfc79e4a7909c0faaa2f4f5bac70d884e632b04c715"
+        }
+      }
+    },
     "win32-x64": {
-      "url": "https://github.com/azzamsa/bilal/releases/download/v1.11.0/bilal-1.11.0-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v1.11.0",
-      "sha256": "5cfba8d0dafa77c177711fa118b02656978ad463f00d0876c2c8717b66961828",
-      "size": 615674,
+      "url": "https://github.com/azzamsa/bilal/releases/download/v1.11.1/bilal-v1.11.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "b5df80f7c674d77eb82263af3b861692f1b6967e77629b4de720e3ac4b654f1c",
+      "size": 628738,
       "format": "zip",
+      "releaseTag": "v1.11.1",
       "binaries": {
         "bilal.exe": {
-          "path": "bilal.exe",
-          "sha256": "cc430ae64385449e70d950475a2b7e14927aa161e64a49422e76b225be8b2a88"
+          "path": "bilal-v1.11.1-x86_64-pc-windows-msvc/bilal.exe",
+          "sha256": "747a6e00b283954da710fd2d7ac77a3c2551359c11cf5de4f6f3739bada17f8d"
         }
       }
     }
