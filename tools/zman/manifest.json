@@ -1,19 +1,45 @@
 {
   "schema": 1,
   "name": "zman",
-  "version": "3.1.3",
+  "version": "3.1.4",
   "repository": "azzamsa/zman",
   "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/azzamsa/zman/releases/download/v3.1.4/zman-v3.1.4-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "11acbb5779d9270fbc3770261fd8424a15faf285473397bff4694fe66c318b32",
+      "size": 643071,
+      "format": "tar.gz",
+      "releaseTag": "v3.1.4",
+      "binaries": {
+        "zman": {
+          "path": "zman-v3.1.4-x86_64-unknown-linux-musl/zman",
+          "sha256": "36b89224a3880de8ca0cad82ae6dec84335fa990ce1260774660d9dc9395d515"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/azzamsa/zman/releases/download/v3.1.4/zman-v3.1.4-x86_64-apple-darwin.tar.gz",
+      "sha256": "bed224efc69c32f46bb56ed2e012dbaedc69e63079eb33b326e4b959c9f197b6",
+      "size": 561570,
+      "format": "tar.gz",
+      "releaseTag": "v3.1.4",
+      "binaries": {
+        "zman": {
+          "path": "zman-v3.1.4-x86_64-apple-darwin/zman",
+          "sha256": "7b77b4b4f95f797ce1fc8b2ef2ee939dba96c03d27d3dc8eaf83893e60a78522"
+        }
+      }
+    },
     "win32-x64": {
-      "url": "https://github.com/azzamsa/zman/releases/download/v3.1.3/zman-3.1.3-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v3.1.3",
-      "sha256": "d3030425707cd53641139924e1dd2174868881d88547b5276abcddeddbc3fc2e",
-      "size": 482218,
+      "url": "https://github.com/azzamsa/zman/releases/download/v3.1.4/zman-v3.1.4-x86_64-pc-windows-msvc.zip",
+      "sha256": "0c7ff109a0729d011226087c7371cb9380a6506f203a2acbe6f101f0823357c6",
+      "size": 502111,
       "format": "zip",
+      "releaseTag": "v3.1.4",
       "binaries": {
         "zman.exe": {
-          "path": "zman.exe",
-          "sha256": "443551eb7573353f601a061726a1ff57ecbd98b8b39f95ae32ecfc6b99cb01e6"
+          "path": "zman-v3.1.4-x86_64-pc-windows-msvc/zman.exe",
+          "sha256": "cccf65424eaa7638d9b24fd21bd40e57df91216059263b2ecb59d8e1b8f7bf91"
         }
       }
     }
