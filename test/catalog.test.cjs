@@ -2,13 +2,14 @@
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const { createHash } = require('node:crypto');
+const fs = require('node:fs/promises');
+const path = require('node:path');
 const { buildCatalog, catalogIndex } = require('../scripts/build-catalog.cjs');
 const { sample } = require('./fixtures.cjs');
 const { popularity } = require('../scripts/popularity.cjs');
 
-test('catalog timestamps follow publication and only content changes require a deployment', async t => {
-  const fs = require('node:fs/promises');
-  const path = require('node:path');
+test('catalog builds a self-contained page and only content changes require a deployment', async t => {
   const directory = await fs.mkdtemp(path.join(require('node:os').tmpdir(), 'install-action-pages-'));
   t.after(() => fs.rm(directory, { recursive: true }));
   const output = path.join(directory, '_site');
@@ -20,6 +21,18 @@ test('catalog timestamps follow publication and only content changes require a d
   await build();
   const data = JSON.parse(await fs.readFile(path.join(output, 'tools.json')));
   assert(Date.parse(data.updatedAt) >= start && Date.parse(data.updatedAt) <= Date.now());
+  await t.test('the page embeds the catalog and permits only its own inline assets', async () => {
+    const html = await fs.readFile(path.join(output, 'index.html'), 'utf8');
+    assert.doesNotMatch(html, /<link rel="stylesheet"|<script[^>]+src=|unsafe-inline|\{\{\w+\}\}/);
+    const embedded = html.match(/<script id="catalog-data" type="application\/json">([\s\S]*?)<\/script>/)[1];
+    assert.deepEqual(JSON.parse(embedded), data);
+    for (const [type, file, tag] of [['style', 'style.css', 'style'], ['script', 'catalog.mjs', 'script type="module"']]) {
+      const source = await fs.readFile(path.join(__dirname, '..', 'site', file), 'utf8');
+      assert(source.trim() && html.includes(`<${tag}>${source}</${type}>`));
+      const hash = createHash('sha256').update(source).digest('base64');
+      assert(html.includes(`${type}-src 'sha256-${hash}'`));
+    }
+  });
   const original = await fingerprint();
   await build();
   assert.equal(await fingerprint(), original);

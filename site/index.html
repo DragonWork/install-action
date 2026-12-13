@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Find prebuilt crates.io CLI tools and copy SHA-pinned GitHub Actions steps.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-{{scriptHash}}'; style-src 'sha256-{{styleHash}}'; img-src data:; base-uri 'none'; form-action 'self'">
   <title>Tool catalog · DragonWork/install-action</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./catalog.mjs"></script>
+  <style>{{style}}</style>
 </head>
 <body>
   <main>
@@ -83,5 +82,7 @@
       <span id="copy-status" role="status"></span>
     </div>
   </dialog>
+  <script id="catalog-data" type="application/json">{{catalog}}</script>
+  <script type="module">{{script}}</script>
 </body>
 </html>

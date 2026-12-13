@@ -31,10 +31,17 @@ function element(tag, className, text) {
   return node;
 }
 
-async function start() {
+async function loadCatalog() {
+  const data = document.querySelector('#catalog-data');
+  if (data) return JSON.parse(data.textContent);
+  // Cached pages from before the catalog was embedded still load this module.
   const response = await fetch('./tools.json', { cache: 'no-cache' });
   if (!response.ok) throw new Error('Catalog unavailable.');
-  const catalog = await response.json();
+  return response.json();
+}
+
+async function start() {
+  const catalog = await loadCatalog();
   if (catalog.schema !== 1 || !Array.isArray(catalog.tools)) throw new Error('Invalid catalog.');
   const query = document.querySelector('#query'), platform = document.querySelector('#platform');
   const order = document.querySelector('#order');

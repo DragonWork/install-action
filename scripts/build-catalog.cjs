@@ -48,8 +48,7 @@ async function buildCatalog({ directory = path.resolve('registry'), output = pat
   const manifests = await checkRegistry(directory);
   const catalog = JSON.parse(await fs.readFile(path.join(directory, 'catalog.json'), 'utf8'));
   const index = catalogIndex(manifests, refs || await tagRefs(), catalog);
-  const assets = ['index.html', 'style.css', 'catalog.mjs'];
-  const allowed = new Set([...assets, 'tools.json', '.nojekyll', 'build-id.txt']);
+  const allowed = new Set(['index.html', 'style.css', 'catalog.mjs', 'tools.json', '.nojekyll', 'build-id.txt']);
   await fs.mkdir(output, { recursive: true });
   const stat = await fs.lstat(output);
   assert(stat.isDirectory() && !stat.isSymbolicLink()
@@ -60,14 +59,28 @@ async function buildCatalog({ directory = path.resolve('registry'), output = pat
   for (const entry of await fs.readdir(output, { withFileTypes: true })) {
     assert(allowed.has(entry.name) && entry.isFile(), 'Site output contains unrelated files.');
   }
-  for (const file of assets) await fs.copyFile(path.join(__dirname, '..', 'site', file), path.join(output, file));
-  await fs.writeFile(path.join(output, '.nojekyll'), '');
+  const read = file => fs.readFile(path.join(__dirname, '..', 'site', file), 'utf8');
+  const [template, style, script] = await Promise.all([read('index.html'), read('style.css'), read('catalog.mjs')]);
+  assert(style.trim() && script.trim() && !/<\/style/i.test(style) && !/<\/script/i.test(script), 'Invalid inline catalog assets.');
   // Rebuilding identical content should keep the deployment and its displayed timestamp.
-  const fingerprint = createHash('sha256').update(JSON.stringify(index));
-  for (const file of assets) fingerprint.update(await fs.readFile(path.join(output, file)));
+  const fingerprint = createHash('sha256').update(JSON.stringify(index)).update(template).update(style).update(script);
   index.updatedAt = new Date().toISOString();
-  await fs.writeFile(path.join(output, 'tools.json'), JSON.stringify(index) + '\n');
-  await fs.writeFile(path.join(output, 'build-id.txt'), fingerprint.digest('hex') + '\n');
+  const json = JSON.stringify(index);
+  // Pages can serve an empty asset even when the uploaded archive is intact.
+  const hash = text => createHash('sha256').update(text).digest('base64');
+  const fields = { style, script, styleHash: hash(style), scriptHash: hash(script), catalog: json.replaceAll('<', '\\u003c') };
+  const html = template.replace(/\{\{(\w+)\}\}/g, (_, key) => {
+    assert(Object.hasOwn(fields, key), 'Unknown catalog template field.');
+    return fields[key];
+  });
+  const write = (file, content) => fs.writeFile(path.join(output, file), content);
+  await write('index.html', html);
+  // Keep the original URLs available for cached HTML and direct downloads.
+  await write('style.css', style);
+  await write('catalog.mjs', script);
+  await write('tools.json', json + '\n');
+  await write('.nojekyll', '');
+  await write('build-id.txt', fingerprint.digest('hex') + '\n');
   console.log(`Built catalog: ${index.tools.length} tools; installer v${index.engine.version}.`);
   return index;
 }
