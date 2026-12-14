@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "cmakefmt-rust",
+  "version": "2.4.0",
+  "repository": "cmakefmt/cmakefmt",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/cmakefmt/cmakefmt/releases/download/v2.4.0/cmakefmt-2.4.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "eac9f9f81291032466de31a0e628fc17a87294bf5cf537d5dce7a788b59c5805",
+      "size": 3232817,
+      "format": "tar.gz",
+      "releaseTag": "v2.4.0",
+      "binaries": {
+        "cmakefmt": {
+          "path": "cmakefmt-2.4.0-x86_64-unknown-linux-musl/cmakefmt",
+          "sha256": "c0c3707421047199f97c7aa64f75b7f9d4cacf26aff4c167705aba7eba4a6a91"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/cmakefmt/cmakefmt/releases/download/v2.4.0/cmakefmt-2.4.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "9f7cd2e32e35c0e5360efd9aa711e8feedd3b9f5a18584f918c003ff63fa6029",
+      "size": 2869048,
+      "format": "tar.gz",
+      "releaseTag": "v2.4.0",
+      "binaries": {
+        "cmakefmt": {
+          "path": "cmakefmt-2.4.0-aarch64-unknown-linux-gnu/cmakefmt",
+          "sha256": "f3f9ea4943115c46aff0c9987e4e620ff1a642fd4c53fc2a3f4964ba2e98d98d"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/cmakefmt/cmakefmt/releases/download/v2.4.0/cmakefmt-2.4.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "c3e20f5601877596cfdf238b0891de1bc073c0205c23011c84bce011617e871b",
+      "size": 3002266,
+      "format": "tar.gz",
+      "releaseTag": "v2.4.0",
+      "binaries": {
+        "cmakefmt": {
+          "path": "cmakefmt-2.4.0-x86_64-apple-darwin/cmakefmt",
+          "sha256": "c11a7d788a78329031f177e081d86b734887a638c1386aa0bb102f790c797711"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/cmakefmt/cmakefmt/releases/download/v2.4.0/cmakefmt-2.4.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "a20c80159db8f5dbe32fc20e82a6840dbe9367d7b571a7a1f81a06070b6d16cc",
+      "size": 2759262,
+      "format": "tar.gz",
+      "releaseTag": "v2.4.0",
+      "binaries": {
+        "cmakefmt": {
+          "path": "cmakefmt-2.4.0-aarch64-apple-darwin/cmakefmt",
+          "sha256": "a66ee1bac6125b3dae903d38584141886e05c3d1d44b2472ae65ec4d65b67d73"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/cmakefmt/cmakefmt/releases/download/v2.4.0/cmakefmt-2.4.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "9509f7253e3f5eaf235dd6f4d8f477026bd143d31b81e99b1ab9414e9a2b81d3",
+      "size": 3349950,
+      "format": "zip",
+      "releaseTag": "v2.4.0",
+      "binaries": {
+        "cmakefmt.exe": {
+          "path": "cmakefmt-2.4.0-x86_64-pc-windows-msvc/cmakefmt.exe",
+          "sha256": "a9194e34e130974106e2e05a56accc78cc9795317ae629fc926dad90c0749652"
+        }
+      }
+    }
+  }
+}
