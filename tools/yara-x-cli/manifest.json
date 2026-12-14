@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "name": "yara-x-cli",
+  "version": "1.25.0",
+  "repository": "VirusTotal/yara-x",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/VirusTotal/yara-x/releases/download/v1.25.0/yara-x-v1.25.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "d41f47bf8f22fd68c70ca4d72c1d26276a81b247b23afb48acc19944ac2a3cd8",
+      "size": 10443569,
+      "format": "tar.gz",
+      "releaseTag": "v1.25.0",
+      "binaries": {
+        "yr": {
+          "path": "yr",
+          "sha256": "5f50312c9f838956eff6c394fdcc6b684c9f4c50718e8086baccbb79871644f3"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/VirusTotal/yara-x/releases/download/v1.25.0/yara-x-v1.25.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "06d73202cfccaa842c883083988812fe1e484241f563f41a2c0bfcd2d33a51c4",
+      "size": 9356743,
+      "format": "tar.gz",
+      "releaseTag": "v1.25.0",
+      "binaries": {
+        "yr": {
+          "path": "yr",
+          "sha256": "969a806cc298bd5b3cb0e6abda47eac0e716d8dd3915b8938bdc1305d318bd16"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/VirusTotal/yara-x/releases/download/v1.25.0/yara-x-v1.25.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "a18674b2412a332a86fd3821a63a99f067d84ecb73d39a4d7965d9b6d86d8b08",
+      "size": 9550659,
+      "format": "tar.gz",
+      "releaseTag": "v1.25.0",
+      "binaries": {
+        "yr": {
+          "path": "yr",
+          "sha256": "5aa1591e5416c8ff90998d4e215fa3bdc79037d506fd55c0e72b58df14da5072"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/VirusTotal/yara-x/releases/download/v1.25.0/yara-x-v1.25.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "67d44ab94d746a1f493315764a60b1c17f5aeb2bd0bc2ad7848545a572a3f099",
+      "size": 8515264,
+      "format": "tar.gz",
+      "releaseTag": "v1.25.0",
+      "binaries": {
+        "yr": {
+          "path": "yr",
+          "sha256": "c7d4c588ebd20c13ba71033ccd64da22e8ed18d45eefde20a460c3c571ae1176"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/VirusTotal/yara-x/releases/download/v1.25.0/yara-x-v1.25.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "9798c3bcb81652df005f00b9b72e92732c998e925a2973dbd2558ad6f5ccc0ea",
+      "size": 9150304,
+      "format": "zip",
+      "releaseTag": "v1.25.0",
+      "binaries": {
+        "yr.exe": {
+          "path": "yr.exe",
+          "sha256": "0bcbc58048bef61b7a6a37602d68fdf2d23780bc1cf35abc25aaa3e4678979ec"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/VirusTotal/yara-x/releases/download/v1.25.0/yara-x-v1.25.0-aarch64-pc-windows-msvc.zip",
+      "sha256": "63f477a6e462ef96a32950adf1beb6ca428eb261e458318ac067fc61191e997c",
+      "size": 7901898,
+      "format": "zip",
+      "releaseTag": "v1.25.0",
+      "binaries": {
+        "yr.exe": {
+          "path": "yr.exe",
+          "sha256": "c3e4460f8bce49aa553b9669409a550a0beddba0ff124673a3716d2205ba0c02"
+        }
+      }
+    }
+  }
+}
