@@ -1,19 +1,58 @@
 {
   "schema": 1,
   "name": "python-project-generator",
-  "version": "4.2.2",
+  "version": "4.3.0",
   "repository": "sanders41/python-project-generator",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/sanders41/python-project-generator/releases/download/v4.2.2/python-project-generator-windows-amd64.exe",
-      "releaseTag": "v4.2.2",
-      "sha256": "62ffbb7b88d55e3b78341c616626546ed0a8c67cdb2e9175501e81395030618d",
-      "size": 1750528,
+    "linux-x64": {
+      "url": "https://github.com/sanders41/python-project-generator/releases/download/v4.3.0/python-project-generator_4.3.0_amd64.deb",
+      "sha256": "546e5a0a52ac2862b59f6208da585224293f02685dfed0b9279e64bb863e8570",
+      "size": 541056,
+      "format": "deb",
+      "releaseTag": "v4.3.0",
+      "binaries": {
+        "python-project": {
+          "path": "./usr/bin/python-project",
+          "sha256": "e1c7f0347332c21dc94262655844543aa7093bcb422100665f44d953cbc1530f"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/sanders41/python-project-generator/releases/download/v4.3.0/python-project-generator-macos-amd64",
+      "sha256": "bc8e55a6744418276a1b920e0060d2bde0203c5805a6706175d33be6db39e71b",
+      "size": 1983144,
       "format": "binary",
+      "releaseTag": "v4.3.0",
+      "binaries": {
+        "python-project": {
+          "path": "python-project-generator-macos-amd64",
+          "sha256": "bc8e55a6744418276a1b920e0060d2bde0203c5805a6706175d33be6db39e71b"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/sanders41/python-project-generator/releases/download/v4.3.0/python-project-generator-macos-aarch64",
+      "sha256": "7f5605b30975d3cb6eadfeb39835520f0e277bc597c5a2299562af7f576a95df",
+      "size": 1931088,
+      "format": "binary",
+      "releaseTag": "v4.3.0",
+      "binaries": {
+        "python-project": {
+          "path": "python-project-generator-macos-aarch64",
+          "sha256": "7f5605b30975d3cb6eadfeb39835520f0e277bc597c5a2299562af7f576a95df"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/sanders41/python-project-generator/releases/download/v4.3.0/python-project-generator-windows-amd64.exe",
+      "sha256": "da77abb24f6483d884a3d69ebbb6d39b965beea2d3a5a2c063d4ef6719f4ba0f",
+      "size": 1660928,
+      "format": "binary",
+      "releaseTag": "v4.3.0",
       "binaries": {
         "python-project.exe": {
           "path": "python-project-generator-windows-amd64.exe",
-          "sha256": "62ffbb7b88d55e3b78341c616626546ed0a8c67cdb2e9175501e81395030618d"
+          "sha256": "da77abb24f6483d884a3d69ebbb6d39b965beea2d3a5a2c063d4ef6719f4ba0f"
         }
       }
     }
