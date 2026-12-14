@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "hyperlight-unikraft",
-  "version": "0.22.0",
+  "version": "0.22.1",
   "repository": "hyperlight-dev/hyperlight-unikraft",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/hyperlight-dev/hyperlight-unikraft/releases/download/v0.22.0/hluk-v0.22.0-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "ed0768e47495affc484647663ef8f5cc9fb21fa028c2517fd619d073809fbc97",
-      "size": 4627625,
+      "url": "https://github.com/hyperlight-dev/hyperlight-unikraft/releases/download/v0.22.1/hluk-v0.22.1-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "f64f8d4667a1ed67a87b2b74b032908150adc99cb422494e0f7cdb3e851a217f",
+      "size": 4632879,
       "format": "tar.gz",
-      "releaseTag": "v0.22.0",
+      "releaseTag": "v0.22.1",
       "binaries": {
         "hluk": {
           "path": "hluk",
-          "sha256": "2ef27224e68a85a7555bba9d06f5b9b019e32d2129fe27ac007a6a29addb17a0"
+          "sha256": "61d6f5144ff925f9bd02b7bb30e9f3412332f81d155ea7a9c4eed11dbae48f01"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/hyperlight-dev/hyperlight-unikraft/releases/download/v0.22.0/hluk-v0.22.0-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "91b171dc511c2ea4f14e77f0b9103fd31253820f9e6c5fbc060e156a7fd00565",
-      "size": 4463640,
+      "url": "https://github.com/hyperlight-dev/hyperlight-unikraft/releases/download/v0.22.1/hluk-v0.22.1-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "9b58d2df89e1f3b9b82f5b270714c792d8dbad8d69fe06dd35cf774bfa6e825b",
+      "size": 4469854,
       "format": "tar.gz",
-      "releaseTag": "v0.22.0",
+      "releaseTag": "v0.22.1",
       "binaries": {
         "hluk": {
           "path": "hluk",
-          "sha256": "ae28382c63dbad6d1cf065f2261ce003066a13a3a57e34b63dbf2476bf7257d0"
+          "sha256": "a8c8b86d50fff13ef8b8f5535b6d47dfd52fe70c05e5e0ce39dc4ce0683e535b"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/hyperlight-dev/hyperlight-unikraft/releases/download/v0.22.0/hluk-v0.22.0-aarch64-apple-darwin.tar.gz",
-      "sha256": "e46992abc01669be48881d4ae2b4cb498ce6465071f3a2b70cd4184ab460958c",
-      "size": 3984942,
+      "url": "https://github.com/hyperlight-dev/hyperlight-unikraft/releases/download/v0.22.1/hluk-v0.22.1-aarch64-apple-darwin.tar.gz",
+      "sha256": "c069f30ae8f8d5ef5f2b27afbb566804e362aaf71439f835938c8016097edb71",
+      "size": 3988119,
       "format": "tar.gz",
-      "releaseTag": "v0.22.0",
+      "releaseTag": "v0.22.1",
       "binaries": {
         "hluk": {
           "path": "hluk",
-          "sha256": "8bf39c49ac095afd59ad00953eadb5920f494ca304e8db57b5b757b85b830e57"
+          "sha256": "b38ddf0b0f8510fe9655fc4879d7a82441c7649e6ff08dfbd1be94c1fdde86fb"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/hyperlight-dev/hyperlight-unikraft/releases/download/v0.22.0/hluk-v0.22.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "e2e314ad6b3e2425a6aed00ac2963500ea8ff769244a531583f6d7714c1adab8",
-      "size": 4078386,
+      "url": "https://github.com/hyperlight-dev/hyperlight-unikraft/releases/download/v0.22.1/hluk-v0.22.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "2934a70e8e95d66cd5ebde409cbc8de0c3f5b1587ce1a218b3e957dab3ba1ec7",
+      "size": 4075914,
       "format": "zip",
-      "releaseTag": "v0.22.0",
+      "releaseTag": "v0.22.1",
       "binaries": {
         "hluk.exe": {
           "path": "hluk.exe",
-          "sha256": "c936137d68bd16e559e05367aff6a90fb9fbefe008fc4f3d1af52eef0fad2ddc"
+          "sha256": "271216b27aabb5e0166d02c357f7d0cb0f72a59ba3de5de29af32bcb25f9c782"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/hyperlight-dev/hyperlight-unikraft/releases/download/v0.22.0/hluk-v0.22.0-aarch64-pc-windows-msvc.zip",
-      "sha256": "eac77ce7ac9643690e2012fbe8adc91b19847093e7d9aa0c4da756af708d9bdf",
-      "size": 3859255,
+      "url": "https://github.com/hyperlight-dev/hyperlight-unikraft/releases/download/v0.22.1/hluk-v0.22.1-aarch64-pc-windows-msvc.zip",
+      "sha256": "6abe116a38d68b1660a70443441bf1c8a264dcb6685ca76a2dad6c8356f9b995",
+      "size": 3858394,
       "format": "zip",
-      "releaseTag": "v0.22.0",
+      "releaseTag": "v0.22.1",
       "binaries": {
         "hluk.exe": {
           "path": "hluk.exe",
-          "sha256": "1d36c4d25197887bc86369e8ae40f9e87c736da27b90bc5a07443efc203ac5c6"
+          "sha256": "b074ad83c3b980a7bd7862262848ea360c9c748fc566f508dbdc68cce7e534c0"
         }
       }
     }
