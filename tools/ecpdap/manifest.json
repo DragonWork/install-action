@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "ecpdap",
+  "version": "0.4.0",
+  "repository": "adamgreig/ecpdap",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/adamgreig/ecpdap/releases/download/v0.4.0/ecpdap_linux_x86_64",
+      "sha256": "348c7abec644d1c15ab4e2d8e3766ebe6d4ad140535ef03421acd2a6741a63c4",
+      "size": 2726944,
+      "format": "binary",
+      "releaseTag": "v0.4.0",
+      "binaries": {
+        "ecpdap": {
+          "path": "ecpdap_linux_x86_64",
+          "sha256": "348c7abec644d1c15ab4e2d8e3766ebe6d4ad140535ef03421acd2a6741a63c4"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/adamgreig/ecpdap/releases/download/v0.4.0/ecpdap_windows_x86_64.exe",
+      "sha256": "297b0dad3c728ac4bc90540d27c82f1ace97cee3d51a92805c20b292a6ec0e57",
+      "size": 4122796,
+      "format": "binary",
+      "releaseTag": "v0.4.0",
+      "binaries": {
+        "ecpdap.exe": {
+          "path": "ecpdap_windows_x86_64.exe",
+          "sha256": "297b0dad3c728ac4bc90540d27c82f1ace97cee3d51a92805c20b292a6ec0e57"
+        }
+      }
+    }
+  }
+}
