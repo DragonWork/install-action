@@ -1,32 +1,19 @@
 {
   "schema": 1,
   "name": "nsh-windows-host",
-  "version": "0.7.2",
+  "version": "0.10.0",
   "repository": "longbridge/nsh",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/longbridge/nsh/releases/download/v0.7.2/nsh-windows-x86_64.zip",
-      "sha256": "f22684757c75e744a3ede334ee0f3c395970f81e975349f33295d61734b7d640",
-      "size": 85237941,
-      "format": "zip",
-      "releaseTag": "v0.7.2",
-      "binaries": {
-        "nsh-windows-host.exe": {
-          "path": "nsh/runtime/windows/nsh-windows-host.exe",
-          "sha256": "c50dca0a3b7b4de7829a32d293104edb3dab403b63a1a93ee2103e64fa51871c"
-        }
-      }
-    },
     "win32-arm64": {
-      "url": "https://github.com/longbridge/nsh/releases/download/v0.7.2/nsh-windows-arm64.zip",
-      "sha256": "bc31a0682a0906929f5e8420cb955cd976384e606a8ce1629208431dd0458c30",
-      "size": 79848492,
+      "url": "https://github.com/longbridge/nsh/releases/download/v0.10.0/nsh-windows-arm64.zip",
+      "sha256": "8258493089f6c46e251851f187eb8cbadc891052139cf2b5d70686b9e7577742",
+      "size": 94531415,
       "format": "zip",
-      "releaseTag": "v0.7.2",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "nsh-windows-host.exe": {
           "path": "nsh/runtime/windows/nsh-windows-host.exe",
-          "sha256": "20feaeec75f3a141a465b4a7ccb37c57cfc261148d9ecb778a15623001e50aa5"
+          "sha256": "dc651db8dff9654045ff4414cce06959cde0a5a96abb80bf9fdb229cc830100c"
         }
       }
     }
