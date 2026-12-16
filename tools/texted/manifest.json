@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "name": "texted",
+  "version": "1.4.2",
+  "repository": "thiagomg/texted",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/thiagomg/texted/releases/download/1.4.2/texted-1.4.2-fedora-32-x86_64.tar.gz",
+      "sha256": "58d34eddc68943573b4dfc35d8ce654ef8ec48f121b56f163b99969d5a496e56",
+      "size": 5425854,
+      "format": "tar.gz",
+      "releaseTag": "1.4.2",
+      "binaries": {
+        "texted": {
+          "path": "texted-1.4.2-fedora-32-x86_64/texted",
+          "sha256": "58eef26b309de3df56d6ef3ce3f2463b5f1cc47fa5bf9e6cd580887067f951c3"
+        },
+        "texted-tool": {
+          "path": "texted-1.4.2-fedora-32-x86_64/texted-tool",
+          "sha256": "275c12aa70750a1692220157e603390231e590d840b2e3dd8c37317d5e9ca4b8"
+        }
+      }
+    }
+  }
+}
