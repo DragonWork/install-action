@@ -1,116 +1,116 @@
 {
   "schema": 1,
   "name": "uv",
-  "version": "0.13.15",
+  "version": "0.13.16",
   "repository": "astral-sh/uv",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "9312d81a64fc84137f4dadcd7159dbe5d646abb5d1d409a7f3c5a3ba2f6eed3b",
-      "size": 19281840,
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "c8fea3319e17287db480499fc84d24047001f5d556415e119101efefa16b1121",
+      "size": 19444407,
       "format": "tar.gz",
-      "releaseTag": "0.13.15",
+      "releaseTag": "0.13.16",
       "binaries": {
         "uv": {
           "path": "uv-x86_64-unknown-linux-musl/uv",
-          "sha256": "be196a44ad79ce40a1a83441a55f1469c0d988de81ee4a723a1b5feecb78d711"
+          "sha256": "6231a036341a2e7fff289fd6eb86895f3d75ddc3d66ba7e34e6e4b1b21fcfed3"
         },
         "uvx": {
           "path": "uv-x86_64-unknown-linux-musl/uvx",
-          "sha256": "7e4f55a012fa9411ee47a85edef283190636338a7ae59946cfb8c48a4bcdfbf5"
+          "sha256": "c97ac80529ac37bfed21ab214a9d2be67623d595c535184f1c35c99f5a67a12c"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "eab6756903bfbaf27015064efa62cf673666824af90cae099f5ba309005fd133",
-      "size": 17731596,
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "c77507dc9736990c165d85d770dd71429145adbca18e26e08a0576d095521511",
+      "size": 17802455,
       "format": "tar.gz",
-      "releaseTag": "0.13.15",
+      "releaseTag": "0.13.16",
       "binaries": {
         "uv": {
           "path": "uv-aarch64-unknown-linux-musl/uv",
-          "sha256": "a4c4f6c41e233c74432c56cb0cdf178c0702d723fc208d7164ee1df14fef63a7"
+          "sha256": "83faac65b4acf73ff00c7a64c7a3fd068f830948d2b4e830e15b2aaf197a7b39"
         },
         "uvx": {
           "path": "uv-aarch64-unknown-linux-musl/uvx",
-          "sha256": "b1b309350f516e061034e7d155182054c7c3fd73e0b20b13649b800580bf6f95"
+          "sha256": "e0c4cc06e27f7dfdf56271b1f99e0a9457af94a39da52512e9a34af5c12dd82e"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-apple-darwin.tar.gz",
-      "sha256": "75e3ab5a3697d6dcc63c1a164d22e1737b7f3d14f81ee0a139eae6727f95def5",
-      "size": 18025455,
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-x86_64-apple-darwin.tar.gz",
+      "sha256": "e76e05d64074f93886ea529d35cbadea6e416761c901912ccf2e921529b51ef2",
+      "size": 18082272,
       "format": "tar.gz",
-      "releaseTag": "0.13.15",
+      "releaseTag": "0.13.16",
       "binaries": {
         "uv": {
           "path": "uv-x86_64-apple-darwin/uv",
-          "sha256": "f142d73713a262299c1ace1550bf4773a8c46b9f1f931b59433cfee18356a364"
+          "sha256": "f017efaca7b552b7f909b36a2321911afc4bc7bc066106cfea055230a5241e3d"
         },
         "uvx": {
           "path": "uv-x86_64-apple-darwin/uvx",
-          "sha256": "6566fd7403c5d7cd097076ac585d21d07b71f515fa3148da0a5e16e6acdf10e6"
+          "sha256": "c67213eda58e99664df04a605562b54b1b1a2fcec43669ab30a296350a636b92"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-apple-darwin.tar.gz",
-      "sha256": "fd5de59c5e2bb987ee79ecfc4176973a0ad0befa8a8833e2dbf09a17678a6c21",
-      "size": 14977747,
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-aarch64-apple-darwin.tar.gz",
+      "sha256": "6705a3fdf9d789910aeb02bcd0b5aa865c62e7a524c5ef997599f263d98ec94c",
+      "size": 15120799,
       "format": "tar.gz",
-      "releaseTag": "0.13.15",
+      "releaseTag": "0.13.16",
       "binaries": {
         "uv": {
           "path": "uv-aarch64-apple-darwin/uv",
-          "sha256": "fbcf4b4edc568df6bf7340a5d2521bc8e1312f95f04a69b6f0e82e28214e1d30"
+          "sha256": "b11923505108c3343b5ef9ff14189067a1da3e9efa7cb931d83ad40360b46263"
         },
         "uvx": {
           "path": "uv-aarch64-apple-darwin/uvx",
-          "sha256": "32d0c49be96e6674798d4a70e3c6b491ee43c512693c93b34c954b03b579886f"
+          "sha256": "f6aabb05ea39e1b28bcf86ad6bafb540a3057b6eaea90bdf41cdbd3801f268df"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-pc-windows-msvc.zip",
-      "sha256": "acd56d3aa1f34368c52f7f5d3230abdf3e17f43247c396c0096821f5219b5c6c",
-      "size": 16060919,
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-x86_64-pc-windows-msvc.zip",
+      "sha256": "340717c4fb84fe07e4ffe8fa44c2108626992f7a0c8607dfe780ff7cb915c351",
+      "size": 16127513,
       "format": "zip",
-      "releaseTag": "0.13.15",
+      "releaseTag": "0.13.16",
       "binaries": {
         "uv.exe": {
           "path": "uv.exe",
-          "sha256": "45c687af6312f73abf226c5ac9f5cb982511106ffd129e1116126db670feb607"
+          "sha256": "f54ba9ab20247e7cf5953e4922e6aaffc608b638427597a1086f56f75dfae072"
         },
         "uvw.exe": {
           "path": "uvw.exe",
-          "sha256": "2cb48dfeffc437ff245c8f4dbd59c3c80cb7155af4d1e96e35f0d5a2d13a7947"
+          "sha256": "2dc72bebd8cb638c7fe2127bb122a57743d629dceeca3624d087fe5f784abdee"
         },
         "uvx.exe": {
           "path": "uvx.exe",
-          "sha256": "4b74e28420af16031333470abccd08b74f42b0fb50f44b1b2066163e4b8c4ba0"
+          "sha256": "965fc07356a1a66f16f73a7124d69aa6092b095790acefd1f48260522d5cf74b"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-pc-windows-msvc.zip",
-      "sha256": "3992b7145b046670430ef0b7797c6df30072f934c944cc3cd0ef67630eef2055",
-      "size": 16191729,
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-aarch64-pc-windows-msvc.zip",
+      "sha256": "9d09bd370f43ddaeca5cafab8e4df35388ddd4997a93313c2e7bcb567f7af2c6",
+      "size": 16354280,
       "format": "zip",
-      "releaseTag": "0.13.15",
+      "releaseTag": "0.13.16",
       "binaries": {
         "uv.exe": {
           "path": "uv.exe",
-          "sha256": "cae1bde71e56ddb730a27a992b1811cde67a6c7f39164b3129f8794d25240c69"
+          "sha256": "ee859624ed0319f6239a6bf5632ea493d5cb6ed7c27a5c44ee5ad1aa7df46de1"
         },
         "uvw.exe": {
           "path": "uvw.exe",
-          "sha256": "99553ba05f5b3974d6f7623605e08d4c7b4b2412462ab2301116dd44245f5628"
+          "sha256": "0c5bc3d27812eef3815c9b05fc7479ee33c0db97a60eaa9c90a0333213a40d02"
         },
         "uvx.exe": {
           "path": "uvx.exe",
-          "sha256": "b729836660d024e6f5aca8c2a696b58d44807ebf8cb5abcfda8adb180624f5f0"
+          "sha256": "6e0e5bf6a52635cdd640a46a198adb0f0cae82c6f92c371c439f845c8844b890"
         }
       }
     }
