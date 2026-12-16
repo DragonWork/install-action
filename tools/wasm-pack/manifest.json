@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "wasm-pack",
-  "version": "0.15.1",
+  "version": "0.15.2",
   "repository": "wasm-bindgen/wasm-pack",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "410101009739b9d01c7d5affaaad6e9c9a24b4cba6791a4805db8e89b9bf7af2",
-      "size": 2886204,
+      "url": "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "2de6f571dc0dcaa5e141930310b2ac63be16d93712f74897c110399a16203adf",
+      "size": 3331559,
       "format": "tar.gz",
-      "releaseTag": "v0.15.1",
+      "releaseTag": "v0.15.2",
       "binaries": {
         "wasm-pack": {
-          "path": "wasm-pack-v0.15.1-x86_64-unknown-linux-musl/wasm-pack",
-          "sha256": "beeec12d4600d64cc220af50c944ae8e21b7bcedc853d7ccfbbe0a30a7f4c3d4"
+          "path": "wasm-pack-v0.15.2-x86_64-unknown-linux-musl/wasm-pack",
+          "sha256": "5b90dfdcf2d891c351bd0b6b17729f3e74df9f7f71ebf5689d8231cfb6d84526"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "7004853c7925ae1984033b5f25866ec604bbc921ef956d5e6c5595bc5af6d30c",
-      "size": 2777886,
+      "url": "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "67add01f837e0f1596606dd03aa7ff923dbc66abc2504ae2b480c31d6702307a",
+      "size": 3207266,
       "format": "tar.gz",
-      "releaseTag": "v0.15.1",
+      "releaseTag": "v0.15.2",
       "binaries": {
         "wasm-pack": {
-          "path": "wasm-pack-v0.15.1-aarch64-unknown-linux-musl/wasm-pack",
-          "sha256": "d2ee9ee1f74d8bfea3e07cce20106c2160eba335a493c5df806ee1922a4fde4f"
+          "path": "wasm-pack-v0.15.2-aarch64-unknown-linux-musl/wasm-pack",
+          "sha256": "da86aac6000b4f0a6816f25033152ebb67887d729fd4257263e27337be3adfea"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-x86_64-apple-darwin.tar.gz",
-      "sha256": "9387715ad345a1fe58751d60c80f49d9139957540728bafd0668d005a37cef62",
-      "size": 2631654,
+      "url": "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-x86_64-apple-darwin.tar.gz",
+      "sha256": "f04cf7e055c6aba1b25ceca082db4469d553e8a58adb1491b3c7b86394dcc721",
+      "size": 3019989,
       "format": "tar.gz",
-      "releaseTag": "v0.15.1",
+      "releaseTag": "v0.15.2",
       "binaries": {
         "wasm-pack": {
-          "path": "wasm-pack-v0.15.1-x86_64-apple-darwin/wasm-pack",
-          "sha256": "ebe9a7538d0fe0a9455e560b5e730aa762cf29f2163faae8e647b9836ab221d5"
+          "path": "wasm-pack-v0.15.2-x86_64-apple-darwin/wasm-pack",
+          "sha256": "a7bf4263e78e117ea35318915a8ff0950f9da0d4ee45920e72b1ef7f12ff61ea"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-aarch64-apple-darwin.tar.gz",
-      "sha256": "bcaf2a418ae39c874b072ea122fec58e11970862cbd8fd4eca2f00a17f76c536",
-      "size": 2451628,
+      "url": "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-aarch64-apple-darwin.tar.gz",
+      "sha256": "c8a41df50f9ae19ebc4eb61bbfcfc4669259c84c254bbcd815824ea229dfcb5a",
+      "size": 2849849,
       "format": "tar.gz",
-      "releaseTag": "v0.15.1",
+      "releaseTag": "v0.15.2",
       "binaries": {
         "wasm-pack": {
-          "path": "wasm-pack-v0.15.1-aarch64-apple-darwin/wasm-pack",
-          "sha256": "3758e5a99a2f0203eb34761265410fd7ebe2af1260e4c322b6c338ea1f3a546e"
+          "path": "wasm-pack-v0.15.2-aarch64-apple-darwin/wasm-pack",
+          "sha256": "7f012cbfc6cdd441fc099adbd7728345d64cf08082e6b385c5e0221cd0ecee02"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-x86_64-pc-windows-msvc.tar.gz",
-      "sha256": "80afe1f95aaa3f7442917c4457c8316bd1a383c1f27eb0e40601ff3ee3217583",
-      "size": 2318270,
+      "url": "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-x86_64-pc-windows-msvc.tar.gz",
+      "sha256": "654ec99ea00e815f9558d470ea1170e83f5e76c95cdc87ea7aef499e38099947",
+      "size": 2657837,
       "format": "tar.gz",
-      "releaseTag": "v0.15.1",
+      "releaseTag": "v0.15.2",
       "binaries": {
         "wasm-pack.exe": {
-          "path": "wasm-pack-v0.15.1-x86_64-pc-windows-msvc/wasm-pack.exe",
-          "sha256": "a79049abec10ae21657458c5a553ae7632f16d800cffd0703c07e45aaef0d6c7"
+          "path": "wasm-pack-v0.15.2-x86_64-pc-windows-msvc/wasm-pack.exe",
+          "sha256": "229b2953ecba928c873637e79fba22c0dcaefeb6aa7b2362a166124207c2f84f"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.1/wasm-pack-v0.15.1-aarch64-pc-windows-msvc.tar.gz",
-      "sha256": "ea0d7da57b84fe256885ae0ee9d29f510303c9abc0c8253aa2d7dfbad49dbec8",
-      "size": 2209772,
+      "url": "https://github.com/wasm-bindgen/wasm-pack/releases/download/v0.15.2/wasm-pack-v0.15.2-aarch64-pc-windows-msvc.tar.gz",
+      "sha256": "9a81c07c2c79cb319809447d823f3d6d4e29a2e535c90879bfd46045ce0775eb",
+      "size": 2512025,
       "format": "tar.gz",
-      "releaseTag": "v0.15.1",
+      "releaseTag": "v0.15.2",
       "binaries": {
         "wasm-pack.exe": {
-          "path": "wasm-pack-v0.15.1-aarch64-pc-windows-msvc/wasm-pack.exe",
-          "sha256": "dfe6cf7a6373371613d93ca4db8cc81f9a27ab1ba7bbc98e39f433c55b5b54e8"
+          "path": "wasm-pack-v0.15.2-aarch64-pc-windows-msvc/wasm-pack.exe",
+          "sha256": "b1109a5af1f9cba6d19ad1f60e00fac4c6b24ee8a75a7d98d83fe9b38739d069"
         }
       }
     }
