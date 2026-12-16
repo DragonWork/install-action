@@ -1,32 +1,45 @@
 {
   "schema": 1,
   "name": "lux-cli",
-  "version": "0.55.6",
+  "version": "0.55.10",
   "repository": "lumen-oss/lux",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/lumen-oss/lux/releases/download/v0.55.6/lux-0.55.6-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "29a3369fc031a07bdca52528a7143fdb23d3b166828b7c4f71ea42576e031ce5",
-      "size": 96470344,
+      "url": "https://github.com/lumen-oss/lux/releases/download/v0.55.10/lux-0.55.10-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "fcdec62f1ca0cfc4d4f861b08eb913e19314b5c145fe4292e28006e80e43afa0",
+      "size": 96544677,
       "format": "tar.gz",
-      "releaseTag": "v0.55.6",
+      "releaseTag": "v0.55.10",
       "binaries": {
         "lx": {
           "path": "lx",
-          "sha256": "e89a55c5c2e81d38642cc37ba60068c6050cecce2a2349d0e8674906655454af"
+          "sha256": "1625de3c9c036fbde108aa16466c27569a2049ff554952d49e375e46bb0f3139"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/lumen-oss/lux/releases/download/v0.55.6/lux-0.55.6-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "ab67b38d6bb7d9999bf14a52ba76359dcbfc4d22f93104ada91ee09a423fcd24",
-      "size": 95676016,
+      "url": "https://github.com/lumen-oss/lux/releases/download/v0.55.10/lux-0.55.10-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "ee32ca72504398ff601803dae4529ac5bdf2525b2a1805b731a31a1bc75cae70",
+      "size": 95735511,
       "format": "tar.gz",
-      "releaseTag": "v0.55.6",
+      "releaseTag": "v0.55.10",
       "binaries": {
         "lx": {
           "path": "lx",
-          "sha256": "3b590a0492743ebe71de8ca67d0eb2327f0f1423eb6b4d58bc1f2a2598e06b1f"
+          "sha256": "f7aad53d4dbc39e4a586148527e1671c3483601221b934d07404231123e602f3"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/lumen-oss/lux/releases/download/v0.55.10/lx-aarch64-apple-darwin.tar.gz",
+      "sha256": "6be3e0c050d8531b7122dbf5e098a3c863b73c3570ca884caf6d2269e8d30d0b",
+      "size": 13446834,
+      "format": "tar.gz",
+      "releaseTag": "v0.55.10",
+      "binaries": {
+        "lx": {
+          "path": "lx",
+          "sha256": "1aa1de3d160858098dd64c5bb9b17b0a95def612c9b4c83989115adc4e9f0b40"
         }
       }
     }
