@@ -1,45 +1,84 @@
 {
   "schema": 1,
   "name": "aicommit",
-  "version": "0.1.143",
+  "version": "0.3.0",
   "repository": "suenot/aicommit",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/suenot/aicommit/releases/download/v0.1.143/aicommit-linux-x86_64",
-      "sha256": "6f3680c8678c5f353525c52919e71f7fc45f7db05035ef53ac5895001b7d22dd",
-      "size": 8963904,
-      "format": "binary",
-      "releaseTag": "v0.1.143",
+      "url": "https://github.com/suenot/aicommit/releases/download/v0.3.0/aicommit_0.3.0_amd64.deb",
+      "sha256": "4c51459d5c2105e9ca3f15670d619fe3d05ed68bbdd1c5418b132bb86fab6664",
+      "size": 4269284,
+      "format": "deb",
+      "releaseTag": "v0.3.0",
       "binaries": {
         "aicommit": {
-          "path": "aicommit-linux-x86_64",
-          "sha256": "6f3680c8678c5f353525c52919e71f7fc45f7db05035ef53ac5895001b7d22dd"
+          "path": "./usr/bin/aicommit",
+          "sha256": "232aaf1e0d215bc23ae6c6a9fb10ae85db97137c542e2f8178ddcd916e726361"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/suenot/aicommit/releases/download/v0.3.0/aicommit_0.3.0_arm64.deb",
+      "sha256": "19afc787590268f534f3f36f6935815d69f395cad9ba04d0efe8d7eb126e9833",
+      "size": 4323714,
+      "format": "deb",
+      "releaseTag": "v0.3.0",
+      "binaries": {
+        "aicommit": {
+          "path": "./usr/bin/aicommit",
+          "sha256": "e49ee7d8e0afc29c81e22b507436f88fc9ba8fe339c644092ab632eeaea7918d"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/suenot/aicommit/releases/download/v0.1.143/aicommit-macos-x86_64",
-      "sha256": "a8e5efc5f0d2d68d8584a612715d63a4ca2f3fc6ac358378064bc4342144e9bb",
-      "size": 7527940,
+      "url": "https://github.com/suenot/aicommit/releases/download/v0.3.0/aicommit-macos-x86_64",
+      "sha256": "676336ed72582f7d78fb6f6491d9f840501b776f6f4b5b050cd6d74418f2521d",
+      "size": 10473264,
       "format": "binary",
-      "releaseTag": "v0.1.143",
+      "releaseTag": "v0.3.0",
       "binaries": {
         "aicommit": {
           "path": "aicommit-macos-x86_64",
-          "sha256": "a8e5efc5f0d2d68d8584a612715d63a4ca2f3fc6ac358378064bc4342144e9bb"
+          "sha256": "676336ed72582f7d78fb6f6491d9f840501b776f6f4b5b050cd6d74418f2521d"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/suenot/aicommit/releases/download/v0.1.143/aicommit-macos-aarch64",
-      "sha256": "521f9f36ebdd878497612ecfdca5679771a5ec2762dd450536ebc5da14995073",
-      "size": 7340288,
+      "url": "https://github.com/suenot/aicommit/releases/download/v0.3.0/aicommit-macos-aarch64",
+      "sha256": "6bf1968dbe68c120be0ba0f488975da63d38443e9c0a74cdf0cea0667b25d755",
+      "size": 10110000,
       "format": "binary",
-      "releaseTag": "v0.1.143",
+      "releaseTag": "v0.3.0",
       "binaries": {
         "aicommit": {
           "path": "aicommit-macos-aarch64",
-          "sha256": "521f9f36ebdd878497612ecfdca5679771a5ec2762dd450536ebc5da14995073"
+          "sha256": "6bf1968dbe68c120be0ba0f488975da63d38443e9c0a74cdf0cea0667b25d755"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/suenot/aicommit/releases/download/v0.3.0/aicommit-windows-x86_64.exe",
+      "sha256": "eb6f3394ec655fc8e744b66663ba6f7869ccb70c22f4ae264e16cba36b127568",
+      "size": 9103360,
+      "format": "binary",
+      "releaseTag": "v0.3.0",
+      "binaries": {
+        "aicommit.exe": {
+          "path": "aicommit-windows-x86_64.exe",
+          "sha256": "eb6f3394ec655fc8e744b66663ba6f7869ccb70c22f4ae264e16cba36b127568"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/suenot/aicommit/releases/download/v0.3.0/aicommit-windows-aarch64.exe",
+      "sha256": "381d48294b36e705e53c377f6957b776741d8923034ede0f562e3e87e6f11865",
+      "size": 7856128,
+      "format": "binary",
+      "releaseTag": "v0.3.0",
+      "binaries": {
+        "aicommit.exe": {
+          "path": "aicommit-windows-aarch64.exe",
+          "sha256": "381d48294b36e705e53c377f6957b776741d8923034ede0f562e3e87e6f11865"
         }
       }
     }
