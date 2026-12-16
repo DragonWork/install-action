@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "ntpd",
+  "version": "1.9.0",
+  "repository": "trifectatechfoundation/statime",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/trifectatechfoundation/statime/releases/download/v1.9.0/ntpd-rs_1.9.0-1_amd64.deb",
+      "sha256": "bfb1cb83bdc3705ef6a945ed81b00d8da2443057e57dfb8e7f4b61f695317a4d",
+      "size": 2887312,
+      "format": "deb",
+      "releaseTag": "v1.9.0",
+      "binaries": {
+        "ntp-ctl": {
+          "path": "./usr/bin/ntp-ctl",
+          "sha256": "f1d88ad69e394969050bce704e7753b8ef6aea485c79be8692f769c5f83f1b3f"
+        },
+        "ntp-daemon": {
+          "path": "./usr/bin/ntp-daemon",
+          "sha256": "5fa4efdcbe8b8ae32b4420f7ef5de6cb6018a61a4ce53837af45539ab204ff3f"
+        },
+        "ntp-metrics-exporter": {
+          "path": "./usr/bin/ntp-metrics-exporter",
+          "sha256": "6cf70cde2a92bab807b4600b0819be0e63f3537f705f97aab680e653530337eb"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/trifectatechfoundation/statime/releases/download/v1.9.0/ntpd-rs_1.9.0-1_arm64.deb",
+      "sha256": "5a542f4039ec758475d70b99b43f73382b57e89adb06a1e41a52ce2c7821e104",
+      "size": 2477396,
+      "format": "deb",
+      "releaseTag": "v1.9.0",
+      "binaries": {
+        "ntp-ctl": {
+          "path": "./usr/bin/ntp-ctl",
+          "sha256": "5dd1960f994b35dd3eeb1574099c7c28a944e88c31ef4340838eaa9460127448"
+        },
+        "ntp-daemon": {
+          "path": "./usr/bin/ntp-daemon",
+          "sha256": "ede8993380e6a66713abed17e81513926fc8e18b1f3c3a1d866aeeecdfd76d8f"
+        },
+        "ntp-metrics-exporter": {
+          "path": "./usr/bin/ntp-metrics-exporter",
+          "sha256": "915c5edee9098989a5ccc17d9e64441ab5edab5001b740cf73aadd6d39d5875c"
+        }
+      }
+    }
+  }
+}
