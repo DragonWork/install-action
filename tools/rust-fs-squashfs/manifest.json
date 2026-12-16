@@ -1,32 +1,58 @@
 {
   "schema": 1,
   "name": "rust-fs-squashfs",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "repository": "antimatter-studios/rust-fs-squashfs",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/antimatter-studios/rust-fs-squashfs/releases/download/v0.4.0/rust-fs-squashfs-0.4.0-linux-x86_64.tar.gz",
-      "sha256": "8b550dc5717f54b65b313c92f628b61eed2847c9ee1c39fa4ceea71a99793986",
-      "size": 750349,
+      "url": "https://github.com/antimatter-studios/rust-fs-squashfs/releases/download/v0.5.0/rust-fs-squashfs-0.5.0-linux-x86_64.tar.gz",
+      "sha256": "872c24c32968dd1f54dd1a92b6862f3139ae71fe1e9a7633bf4eb8a62fd1e53a",
+      "size": 923048,
       "format": "tar.gz",
-      "releaseTag": "v0.4.0",
+      "releaseTag": "v0.5.0",
       "binaries": {
         "rust-fs-squashfs": {
           "path": "bin/rust-fs-squashfs",
-          "sha256": "b7c812956fb2e8bcd76ff18852fc6cf9ff24279d72576a5d364eb71d900386fb"
+          "sha256": "1382a9e3d587a3b46a36964576e7b92592c6ce161e1f04d33354831b267f9359"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/antimatter-studios/rust-fs-squashfs/releases/download/v0.4.0/rust-fs-squashfs-0.4.0-darwin-arm64.tar.gz",
-      "sha256": "086cd289fcb80f2261b4392a202f3c6b15c4e5beea88bee1143950e8a35038cb",
-      "size": 673135,
+      "url": "https://github.com/antimatter-studios/rust-fs-squashfs/releases/download/v0.5.0/rust-fs-squashfs-0.5.0-darwin-arm64.tar.gz",
+      "sha256": "a0217f03d3c726a6a5179de443385bfce3ef5622aee6f982aae115e7f21bc3f5",
+      "size": 815205,
       "format": "tar.gz",
-      "releaseTag": "v0.4.0",
+      "releaseTag": "v0.5.0",
       "binaries": {
         "rust-fs-squashfs": {
           "path": "bin/rust-fs-squashfs",
-          "sha256": "8a94ef72215009c1c62a45fe48949fcbe7b7ab7947c6d69a3d52cd89a943e43b"
+          "sha256": "cee7280c7d062aeb27af68e72ef2ade4753417af12375c04fb418a8a2756d277"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/antimatter-studios/rust-fs-squashfs/releases/download/v0.5.0/rust-fs-squashfs-0.5.0-windows-x86_64.zip",
+      "sha256": "32ac2c126b062dce06325649af427bd5c7e8b5a6180d34e6d509dec07a3cc6be",
+      "size": 1744077,
+      "format": "zip",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "rust-fs-squashfs.exe": {
+          "path": "bin/rust-fs-squashfs.exe",
+          "sha256": "f2a655bbd34c81dbe73ff3dbd0e78ce77fdf022740d9a0c8b4217ab819be80f9"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/antimatter-studios/rust-fs-squashfs/releases/download/v0.5.0/rust-fs-squashfs-0.5.0-windows-arm64.zip",
+      "sha256": "9ed4316d5616e5ba5c67d81de1ac9bbcb3e5b2ed39c332ec3acee32e133916e9",
+      "size": 1612057,
+      "format": "zip",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "rust-fs-squashfs.exe": {
+          "path": "bin/rust-fs-squashfs.exe",
+          "sha256": "bc2cac114a27de72ef8c426ee512f690f8d8eba2454f663f558513dfbdbbf079"
         }
       }
     }
