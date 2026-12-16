@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "name": "qsv",
+  "version": "16.1.0",
+  "repository": "dathere/qsv",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/dathere/qsv/releases/download/16.1.0/qsv-16.1.0-x86_64-unknown-linux-musl.zip",
+      "sha256": "5ffbb518136a67ad8729ea6687575338354e09e58ca2c894bfac598caa3dbdae",
+      "size": 62444457,
+      "format": "zip",
+      "releaseTag": "16.1.0",
+      "binaries": {
+        "qsv": {
+          "path": "qsv",
+          "sha256": "48888b1300d7ba14e779532de796f23bac14afd4fe3eeb555e8f94ab765c463e"
+        },
+        "qsvlite": {
+          "path": "qsvlite",
+          "sha256": "05b66af33083deb11e7982eadc312bdb90a940fbe480c028e374e9815bccea22"
+        },
+        "qsvdp": {
+          "path": "qsvdp",
+          "sha256": "2c2545e285feea8a048706fa26478cf2ec3760edc0102dbffd2cb9227ae18d4f"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/dathere/qsv/releases/download/16.1.0/qsv-16.1.0-aarch64-unknown-linux-gnu.zip",
+      "sha256": "d1b9a3e2a01f91fbcdcc75b0f12073ce62ec3afc683ad505d12969857d0e8ac5",
+      "size": 57220867,
+      "format": "zip",
+      "releaseTag": "16.1.0",
+      "binaries": {
+        "qsv": {
+          "path": "qsv",
+          "sha256": "7340f86ed55a1a034e64641348b538071b0ae6722ed40e0182840f90f6ee7cdd"
+        },
+        "qsvlite": {
+          "path": "qsvlite",
+          "sha256": "0dd024e707672ce2f4c044dec9df06bb6f85bdacee5e454d5725d456664b2c76"
+        },
+        "qsvdp": {
+          "path": "qsvdp",
+          "sha256": "36bacb22d6ebdc7a90a2ad6061644ff44a540d674e5a84ed6871de37ef0e3d41"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/dathere/qsv/releases/download/16.1.0/qsv-16.1.0-x86_64-pc-windows-gnu.zip",
+      "sha256": "778d4535d3ab2199d27a83ceaf3a7f26d9daea2a6b4f3dc3cc83ed07e0e770fe",
+      "size": 116249462,
+      "format": "zip",
+      "releaseTag": "16.1.0",
+      "binaries": {
+        "qsv.exe": {
+          "path": "qsv.exe",
+          "sha256": "db860e198479bd066134421f2f39930b8d24f2864e9f1167c674db1d02426838"
+        },
+        "qsvlite.exe": {
+          "path": "qsvlite.exe",
+          "sha256": "efa1d104ee3dec219cd93f13ae292e98e8a67931d3dc72e3d2f26ce31df1b345"
+        },
+        "qsvdp.exe": {
+          "path": "qsvdp.exe",
+          "sha256": "e6a7729d36fcf26811c46c506d1c5b45ee7834ff794230d6befb2286269b4df6"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/dathere/qsv/releases/download/16.1.0/qsv-16.1.0-aarch64-pc-windows-msvc.zip",
+      "sha256": "653099ca2f74bdd1892504ef56dfc570006988914b35a66255574db39f4c71ec",
+      "size": 48516667,
+      "format": "zip",
+      "releaseTag": "16.1.0",
+      "binaries": {
+        "qsv.exe": {
+          "path": "qsv.exe",
+          "sha256": "75369e21df041ced1e6a1115d936b7b78b8a59ed8b2183634ada3cee14699b53"
+        },
+        "qsvlite.exe": {
+          "path": "qsvlite.exe",
+          "sha256": "0a11764182c253c002b79d48a8d336dacf6b9790d9b42a48500adf9ec875b3c1"
+        }
+      }
+    }
+  }
+}
