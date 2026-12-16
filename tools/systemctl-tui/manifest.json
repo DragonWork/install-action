@@ -1,32 +1,32 @@
 {
   "schema": 1,
   "name": "systemctl-tui",
-  "version": "0.7.0",
+  "version": "0.9.2",
   "repository": "rgwood/systemctl-tui",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/rgwood/systemctl-tui/releases/download/v0.7.0/systemctl-tui-x86_64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v0.7.0",
-      "sha256": "dbcae6c7abc0fef381e9c6a7195dd3efcdb590439f758614efefbd2698f70f87",
-      "size": 1923449,
+      "url": "https://github.com/rgwood/systemctl-tui/releases/download/v0.9.2/systemctl-tui-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "3be23b93972eaf54aceef91231f22b557b83672d57f56820ed690e83a3c3e908",
+      "size": 2018154,
       "format": "tar.gz",
+      "releaseTag": "v0.9.2",
       "binaries": {
         "systemctl-tui": {
           "path": "systemctl-tui",
-          "sha256": "7d8974d0a0cb7ca26b6fd83d69c3ac53571d0f2c11dc3bf8689db627da675911"
+          "sha256": "111145bbd8090b4fed97c740797b26c5db0ba129b573c4a231efe9c629dd5713"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/rgwood/systemctl-tui/releases/download/v0.7.0/systemctl-tui-aarch64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v0.7.0",
-      "sha256": "4b163f365003e5c7c90bdaaf64d12c30c8fe7bb3992ebc51b1e82663106c143d",
-      "size": 1987627,
+      "url": "https://github.com/rgwood/systemctl-tui/releases/download/v0.9.2/systemctl-tui-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "45641bd2db66f9d6b18137c2aafdd7af70115fd0f081dc2c9764f8fca4159e5e",
+      "size": 2084831,
       "format": "tar.gz",
+      "releaseTag": "v0.9.2",
       "binaries": {
         "systemctl-tui": {
           "path": "systemctl-tui",
-          "sha256": "9a25366aecc3f1ae9e8ba996ef4415cbbf178daa96540c19c6eb45eea3d6d350"
+          "sha256": "5786e9b103f452df618705e67de8e96190e31b0ac49fca3ff555ebde51bddf30"
         }
       }
     }
