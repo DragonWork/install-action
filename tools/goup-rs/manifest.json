@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "goup-rs",
-  "version": "0.16.12",
+  "version": "0.16.15",
   "repository": "thinkgos/goup-rs",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/thinkgos/goup-rs/releases/download/v0.16.12/goup-x86_64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v0.16.12",
-      "sha256": "0daaf4464cb9cdd8e06b0fcc471a2ca7049dba9cd93df3abfd20f278eb18ae49",
-      "size": 3172516,
+      "url": "https://github.com/thinkgos/goup-rs/releases/download/v0.16.15/goup-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "e2d75f83baab212838fdb2679ef7e40bb664a9844b4b9864faf0dc6b7930e08d",
+      "size": 2892511,
       "format": "tar.gz",
+      "releaseTag": "v0.16.15",
       "binaries": {
         "goup": {
           "path": "goup",
-          "sha256": "f6e0b1ffa6c73219fe2cea5d1fee66a80006f4579961bda640484f3e298dcfed"
+          "sha256": "82af16a1511426913f208f01739923104e9c4a01cb6e7c08edc6ef48f1faf4de"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/thinkgos/goup-rs/releases/download/v0.16.12/goup-aarch64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v0.16.12",
-      "sha256": "b22039ec3ee90ac04ae11929c0b51033e542ee68591666a0ad4ee1ec3eaa0677",
-      "size": 2859600,
+      "url": "https://github.com/thinkgos/goup-rs/releases/download/v0.16.15/goup-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "eb137cb59871f92903f83cbd4acbdac4857c72d3b5017a3f3269fcc42efad5db",
+      "size": 2576125,
       "format": "tar.gz",
+      "releaseTag": "v0.16.15",
       "binaries": {
         "goup": {
           "path": "goup",
-          "sha256": "6439a7275ffd22f6ff52cd568c5cc9dc66e24835383eb15db997a0ef0b217f89"
+          "sha256": "151cfe8c59fd6594d2835b95f249f8f8078e8fd97eab09881fdcc35ba14a93de"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/thinkgos/goup-rs/releases/download/v0.16.12/goup-x86_64-apple-darwin.tar.gz",
-      "releaseTag": "v0.16.12",
-      "sha256": "0e16de333d1e1e452160e3a8f5ce59421d452dfc1af3813ce2d3eb4323c1879e",
-      "size": 2822183,
+      "url": "https://github.com/thinkgos/goup-rs/releases/download/v0.16.15/goup-x86_64-apple-darwin.tar.gz",
+      "sha256": "8e5d348f8fa11085241fa90cddfd935b59059668393bf2040e19b3d8ce9fb194",
+      "size": 2524648,
       "format": "tar.gz",
+      "releaseTag": "v0.16.15",
       "binaries": {
         "goup": {
           "path": "goup",
-          "sha256": "7ba0331f5e9dfc1fc7d542de019a127db1e75005d748d1330d1a76e0217ca3f7"
+          "sha256": "ac5b0727fde1236ad8c947afbf4219c925c6434fbb4a5e5cff4938ef6f56c935"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/thinkgos/goup-rs/releases/download/v0.16.12/goup-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v0.16.12",
-      "sha256": "994986a260580ca81640e2037bcc1d79b8d3dae96591a77b680335e29e5320fb",
-      "size": 2600268,
+      "url": "https://github.com/thinkgos/goup-rs/releases/download/v0.16.15/goup-aarch64-apple-darwin.tar.gz",
+      "sha256": "a7a77983af262d0330050238f468b98a256804a2626310eb54ac6847abfb76d6",
+      "size": 2304554,
       "format": "tar.gz",
+      "releaseTag": "v0.16.15",
       "binaries": {
         "goup": {
           "path": "goup",
-          "sha256": "2d7cc758c3fa6818593014e4b1b5a725fb353ec77ea718340ec2dae28eeb4a60"
+          "sha256": "f719ff94e35a5df852c6bbdf547c1070b10cd20e0ea7728e5a56798c38f820ba"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/thinkgos/goup-rs/releases/download/v0.16.12/goup-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v0.16.12",
-      "sha256": "bd709001e967de486c9b623493135210235ca0262b8789b1730d19486747f6e4",
-      "size": 2640426,
+      "url": "https://github.com/thinkgos/goup-rs/releases/download/v0.16.15/goup-x86_64-pc-windows-msvc.zip",
+      "sha256": "0c478c61d7ca042408ab93d56909cb2ce535c0df95e62ea09f488fa927e1adf9",
+      "size": 2403869,
       "format": "zip",
+      "releaseTag": "v0.16.15",
       "binaries": {
         "goup.exe": {
           "path": "goup.exe",
-          "sha256": "c5cc960a798c0504a0bf4a5744f080aa8f8915afc58c369dadf2af4353a1d71c"
+          "sha256": "25157154edf497aa2e672a1eb72c6198b1349fb194cc898e751dce2a1e790b63"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/thinkgos/goup-rs/releases/download/v0.16.12/goup-aarch64-pc-windows-msvc.zip",
-      "releaseTag": "v0.16.12",
-      "sha256": "5416491605ead822172a19ce9619ff100de71465d15f8e08c4a66c395c419efe",
-      "size": 2489009,
+      "url": "https://github.com/thinkgos/goup-rs/releases/download/v0.16.15/goup-aarch64-pc-windows-msvc.zip",
+      "sha256": "79e38d22af4f225f2870d339f94fe17c39474e0a1868a7b10250b6878d0c99f6",
+      "size": 2269011,
       "format": "zip",
+      "releaseTag": "v0.16.15",
       "binaries": {
         "goup.exe": {
           "path": "goup.exe",
-          "sha256": "9c6c7ad26d7452838c36ac26d74ce7edabad851717e877c3ba6e9294ffe1f354"
+          "sha256": "8661864d760b65e4852a54f9e8c1413ddc3e0595a7489fe2e0f47bf5120c71e4"
         }
       }
     }
