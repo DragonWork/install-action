@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "name": "retrom-client",
+  "version": "0.7.51",
+  "repository": "JMBeresford/retrom",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/JMBeresford/retrom/releases/download/v0.7.51/Retrom_0.7.51_amd64.deb",
+      "sha256": "a2c81c823b10e4f3b68cf6671099732cf373641b0e116745dde149278bfcd279",
+      "size": 29216610,
+      "format": "deb",
+      "releaseTag": "v0.7.51",
+      "binaries": {
+        "Retrom": {
+          "path": "usr/bin/Retrom",
+          "sha256": "a5b72bb634bef42b77f16001167cdfb0637545e87b5cde582862b29024a4ac7a"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/JMBeresford/retrom/releases/download/v0.7.51/Retrom_0.7.51_arm64.deb",
+      "sha256": "4f65b16613844b7e91604dba3f635f225ab69780afb356b43f09a05ef2e36d83",
+      "size": 29542068,
+      "format": "deb",
+      "releaseTag": "v0.7.51",
+      "binaries": {
+        "Retrom": {
+          "path": "usr/bin/Retrom",
+          "sha256": "e83bfa34449b6e1a129de4b6736d3af0b3d76a318c1a1b50f65497a2db25fe15"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/JMBeresford/retrom/releases/download/v0.7.51/Retrom_x64.app.tar.gz",
+      "sha256": "25681ac507fe7ae1ad85cf92ea3b0bfc0e3f5d4d54c412ccbcba4eb4afe61aac",
+      "size": 28603779,
+      "format": "tar.gz",
+      "releaseTag": "v0.7.51",
+      "binaries": {
+        "Retrom": {
+          "path": "Retrom.app/Contents/MacOS/Retrom",
+          "sha256": "d6fe034b0bc11f4c2ad0f4fa8e20fd6b6b846aeec1b8bbde407ae4b80d0e917d"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/JMBeresford/retrom/releases/download/v0.7.51/Retrom_aarch64.app.tar.gz",
+      "sha256": "3db95417805b6798921e4c89e4f717fa53b80164a9f108b7a096b8b7606e015b",
+      "size": 27590280,
+      "format": "tar.gz",
+      "releaseTag": "v0.7.51",
+      "binaries": {
+        "Retrom": {
+          "path": "Retrom.app/Contents/MacOS/Retrom",
+          "sha256": "4b4ca4f61038986ba9882802bba3208679992ae1e87a267e6c5b2356876fc79e"
+        }
+      }
+    }
+  }
+}
