@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "pasejo",
-  "version": "2026.12.11",
+  "version": "2026.12.17",
   "repository": "metio/pasejo",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/metio/pasejo/releases/download/2026.12.11/pasejo-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "8fb1bf171ad471d26671b342ef5e3cf89399312147fa8b56b8170f2ee64ffe03",
-      "size": 14221088,
+      "url": "https://github.com/metio/pasejo/releases/download/2026.12.17/pasejo-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "2d4773a9cfe3e530c4e9866a05c5f539d6357d03b43064f939ded9cdb87d2a1e",
+      "size": 14210559,
       "format": "tar.gz",
-      "releaseTag": "2026.12.11",
+      "releaseTag": "2026.12.17",
       "binaries": {
         "pasejo": {
           "path": "pasejo",
-          "sha256": "1fc9b90d9e3fdc382786f0ca760ef1f931a1c3b872b5903b3726d7daedad6945"
+          "sha256": "9b7da224ecafb018453699ce09f82475ecd4d54819c1c6826713270f558e0545"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/metio/pasejo/releases/download/2026.12.11/pasejo-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "c02b426eb06bfb1759aec9a2cb53708b40b72aea6d27205ea63f111c27fcd75d",
-      "size": 13747437,
+      "url": "https://github.com/metio/pasejo/releases/download/2026.12.17/pasejo-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "2f53552550aa808656e2c08d2e582c893c079a64fc971feab9edcec595cac95a",
+      "size": 13757899,
       "format": "tar.gz",
-      "releaseTag": "2026.12.11",
+      "releaseTag": "2026.12.17",
       "binaries": {
         "pasejo": {
           "path": "pasejo",
-          "sha256": "87bd10987991539ef9d6d022dda934429f2b1ab3657425d0270aa82f0c76f8f5"
+          "sha256": "715d7c274b810a52bb3f284e890c1be103144105a16c214f6f7fcee1bee41d9b"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/metio/pasejo/releases/download/2026.12.11/pasejo-x86_64-apple-darwin.tar.gz",
-      "sha256": "295f5f446cd1335a54a49fea782ef1fc7868e901c4d8f2149ae38cafced38334",
-      "size": 11307941,
+      "url": "https://github.com/metio/pasejo/releases/download/2026.12.17/pasejo-x86_64-apple-darwin.tar.gz",
+      "sha256": "a8b056f46fb2848dd41c1d258d79f27e597e7ec0191dbb840b255ad417b4e4ff",
+      "size": 11320866,
       "format": "tar.gz",
-      "releaseTag": "2026.12.11",
+      "releaseTag": "2026.12.17",
       "binaries": {
         "pasejo": {
           "path": "pasejo",
-          "sha256": "8ed851ede2ba42a1c1ca29bd5b69a6f95a870cdf298589451f578fcbbb240307"
+          "sha256": "7f79877204d7c64d9a08d5939b7fdf2da34c04217e31d99fba8c752d493888d5"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/metio/pasejo/releases/download/2026.12.11/pasejo-aarch64-apple-darwin.tar.gz",
-      "sha256": "67b7c2fcfacff62a4025fdf08898490675946b0ca21850fc57a127fa47eea6bf",
-      "size": 10684958,
+      "url": "https://github.com/metio/pasejo/releases/download/2026.12.17/pasejo-aarch64-apple-darwin.tar.gz",
+      "sha256": "c07d1cdba3f8608726c96fab87b271c585326ef6360b54ddcaabc9353bba0591",
+      "size": 10712113,
       "format": "tar.gz",
-      "releaseTag": "2026.12.11",
+      "releaseTag": "2026.12.17",
       "binaries": {
         "pasejo": {
           "path": "pasejo",
-          "sha256": "02e2442dfc23c7cea159439e60b67a892f05457bfa7a28c049ba3c7e6aff87b8"
+          "sha256": "38797eec087971b416912af4f4ba41e6c6974b826104bc200783dc62ed6ec918"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/metio/pasejo/releases/download/2026.12.11/pasejo-x86_64-pc-windows-msvc.zip",
-      "sha256": "f5e148ae2cacf8553218366cc7a7bd282a20ef2f9a2d36f3da5e0b01a3ac3125",
-      "size": 10563970,
+      "url": "https://github.com/metio/pasejo/releases/download/2026.12.17/pasejo-x86_64-pc-windows-msvc.zip",
+      "sha256": "fc8334a41b0f580113fce52a4176aabcefc38055ae031e722ff4370cff78718e",
+      "size": 10586181,
       "format": "zip",
-      "releaseTag": "2026.12.11",
+      "releaseTag": "2026.12.17",
       "binaries": {
         "pasejo.exe": {
           "path": "pasejo.exe",
-          "sha256": "1064ca48f0edb132c97c8e75b789ecac7ac8e2cc887e6487ac99764ff162270e"
+          "sha256": "3c9b7271d867c36d971a81fd2079d97ede434f4f80a9e4b7867876eb27d5958e"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/metio/pasejo/releases/download/2026.12.11/pasejo-aarch64-pc-windows-msvc.zip",
-      "sha256": "cf4e627be69b04fe7945fa312ade477cdf587f3ab5238628a3a2108cebe6b224",
-      "size": 9908221,
+      "url": "https://github.com/metio/pasejo/releases/download/2026.12.17/pasejo-aarch64-pc-windows-msvc.zip",
+      "sha256": "38920f4ba18121cf071d6c5c88c5487c04f853a333136c68e1c3567b09679f9f",
+      "size": 9898390,
       "format": "zip",
-      "releaseTag": "2026.12.11",
+      "releaseTag": "2026.12.17",
       "binaries": {
         "pasejo.exe": {
           "path": "pasejo.exe",
-          "sha256": "e02343acc404d6bf6760b9d2ba5e4505bc2530ad54d53017821ef507ffba679a"
+          "sha256": "0365a05a31e336b6f072dd2a55753ae50ba42ad621107882473c03cc8880cd74"
         }
       }
     }
