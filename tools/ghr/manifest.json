@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "ghr",
+  "version": "0.5.1",
+  "repository": "siketyan/ghr",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/siketyan/ghr/releases/download/v0.5.1/ghr-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "a868e82c3efeecfe0d1ed3c6adfd7850665058677c314e70b4f1e47729bef9de",
+      "size": 5469957,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.1",
+      "binaries": {
+        "ghr": {
+          "path": "ghr",
+          "sha256": "b156bd0934b7d9e2d604bd000b75ff00d364022d9da3a35fabd268a9ca0b030e"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/siketyan/ghr/releases/download/v0.5.1/ghr-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "05e0134f6017d906e5613b5b7491d32b75a617485b09c5f17acc0435ae8ecb1b",
+      "size": 5451841,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.1",
+      "binaries": {
+        "ghr": {
+          "path": "ghr",
+          "sha256": "0b2d49f68509a96f3beb635ea090baca6c6a7ee3932cb6af18f904e9e2a12406"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/siketyan/ghr/releases/download/v0.5.1/ghr-x86_64-apple-darwin.tar.gz",
+      "sha256": "eaf41597a354862010634bb460eb76f218205336f57dfdc2e34c4a5e8bb453bd",
+      "size": 4146998,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.1",
+      "binaries": {
+        "ghr": {
+          "path": "ghr",
+          "sha256": "2a24c84d4b01e88df88808b4eeebec0246649f65a680ddb9d7d3976cca4e9a30"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/siketyan/ghr/releases/download/v0.5.1/ghr-aarch64-apple-darwin.tar.gz",
+      "sha256": "d37e61119492e2e31d99e8e20f024c80371da7c1c3e27f8a5db373b8701f9e4d",
+      "size": 3991438,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.1",
+      "binaries": {
+        "ghr": {
+          "path": "ghr",
+          "sha256": "d84b6496687f5b8e65bc9acb58736757a34645020837ba1b247d9371cbbbfcb0"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/siketyan/ghr/releases/download/v0.5.1/ghr-x86_64-pc-windows-msvc.tar.gz",
+      "sha256": "6e98972d8ac444a031acc90e05c865fe4fcb5df0d286c45e56a6a2a32a72a97b",
+      "size": 4050143,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.1",
+      "binaries": {
+        "ghr.exe": {
+          "path": "ghr.exe",
+          "sha256": "9f12e30bfeaf9966687ff9e12c8830dbe7ff6516c065c78b30a54fe64df633af"
+        }
+      }
+    }
+  }
+}
