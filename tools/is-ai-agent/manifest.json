@@ -1,84 +1,71 @@
 {
   "schema": 1,
   "name": "is-ai-agent",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "repository": "sdairs/is-ai-agent",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/sdairs/is-ai-agent/releases/download/v0.9.0/is-ai-agent-v0.9.0-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "7679b50db95d0b8b53232c83da8976d403753f47e15978c2cd5139484dbff6a2",
-      "size": 234982,
+      "url": "https://github.com/sdairs/is-ai-agent/releases/download/v0.10.0/is-ai-agent-v0.10.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "44739268aa8bc922c7fea7da0561d764743d6e4962db9b1cd3de7c46647ed83e",
+      "size": 235962,
       "format": "tar.gz",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "is-ai-agent": {
           "path": "is-ai-agent",
-          "sha256": "66e9789adfb30fdf852f35928b5f9099c679cb18df8514bdb22a33a13c92ed3a"
+          "sha256": "1b8cd3995995047ca1506408722d739a9f6ded1190a6577e544b5c950a92a89e"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/sdairs/is-ai-agent/releases/download/v0.9.0/is-ai-agent-v0.9.0-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "ffcb12cda403b164c60789f6b3eda681a0cea4ad7f67844f6a5dbe49a6468c04",
-      "size": 224346,
+      "url": "https://github.com/sdairs/is-ai-agent/releases/download/v0.10.0/is-ai-agent-v0.10.0-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "4fbde60eaf94982cdd5d6fc7f2399fa76811b6eb37c9a049a8fccf3993f8c696",
+      "size": 224534,
       "format": "tar.gz",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "is-ai-agent": {
           "path": "is-ai-agent",
-          "sha256": "6efb1c98ea1d76df95e03fc618beb7b9ae3d07a7891c3eebe0a2814ae30b402f"
-        }
-      }
-    },
-    "darwin-x64": {
-      "url": "https://github.com/sdairs/is-ai-agent/releases/download/v0.9.0/is-ai-agent-v0.9.0-x86_64-apple-darwin.tar.gz",
-      "sha256": "75f2a8fe9867feb2abaf4877e5c151a86b3c41946d71ec23a774c48de148b78c",
-      "size": 189475,
-      "format": "tar.gz",
-      "releaseTag": "v0.9.0",
-      "binaries": {
-        "is-ai-agent": {
-          "path": "is-ai-agent",
-          "sha256": "a6abb5d69ba9453d61d1c3d6c8b067ad85efb0d4803a57d0d596aeb553769d6b"
+          "sha256": "60105c977cc1cfd2be50783f165b1800b783e00d763035fce8c8e0abb11b2e5f"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/sdairs/is-ai-agent/releases/download/v0.9.0/is-ai-agent-v0.9.0-aarch64-apple-darwin.tar.gz",
-      "sha256": "c53432352cc1445ca774264d2892109eaf65d6340a8128e583c3d2824fb693ac",
-      "size": 178962,
+      "url": "https://github.com/sdairs/is-ai-agent/releases/download/v0.10.0/is-ai-agent-v0.10.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "1324c0f1183773189f08c32d4519411973956ceadee44fc6f51d7688cb377a1f",
+      "size": 179781,
       "format": "tar.gz",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "is-ai-agent": {
           "path": "is-ai-agent",
-          "sha256": "996a48ac9b26c770805a0496848a02936eaaf7dc54b5b6999887f5b70efb8f89"
+          "sha256": "e70d57c5b60fc3d08b10632a34ce4088c5350d84dd6dacdd822f313e39ff5f1d"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/sdairs/is-ai-agent/releases/download/v0.9.0/is-ai-agent-v0.9.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "ab577db5a1ab2eaa29cb772ccb829c94be74eda564ed6d75520626a109720aff",
-      "size": 107815,
+      "url": "https://github.com/sdairs/is-ai-agent/releases/download/v0.10.0/is-ai-agent-v0.10.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "bbf330aec4f44d124c095d0ddd7000c6561d9a7ec5985bf52ad7bc8f6c457f27",
+      "size": 108558,
       "format": "zip",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "is-ai-agent.exe": {
           "path": "is-ai-agent.exe",
-          "sha256": "43b7fdff74a0811cf3a3f3ef10dc06a8f048f09250374e8c260121ef0f1e958e"
+          "sha256": "954d252a5eb07f0302a40dce391cfa6119991d96db761e670d275dee19cddae8"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/sdairs/is-ai-agent/releases/download/v0.9.0/is-ai-agent-v0.9.0-aarch64-pc-windows-msvc.zip",
-      "sha256": "21a8c5acbf982282c061344b07fa9904713ec9a3b6127499154131753fab15b3",
-      "size": 104522,
+      "url": "https://github.com/sdairs/is-ai-agent/releases/download/v0.10.0/is-ai-agent-v0.10.0-aarch64-pc-windows-msvc.zip",
+      "sha256": "1405d177bd8f6f880cac3c6f5f67cd7d833c649c16c9d363cf6b638a664dc51c",
+      "size": 105266,
       "format": "zip",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "is-ai-agent.exe": {
           "path": "is-ai-agent.exe",
-          "sha256": "f7662b919fbe14e0f5799079b2763b487125ad2dc15a5cd770dcd806f9ddf216"
+          "sha256": "cf84296facff96b4ffaae88e1643760d0a5d159bd5764bb624cd627126968f32"
         }
       }
     }
