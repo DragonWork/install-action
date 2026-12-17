@@ -1,91 +1,71 @@
 {
   "schema": 1,
   "name": "pg-embed-setup-unpriv",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "repository": "leynos/pg-embed-setup-unpriv",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/leynos/pg-embed-setup-unpriv/releases/download/v0.8.0/pg-embed-setup-unpriv-x86_64-unknown-linux-gnu-v0.8.0.tgz",
-      "sha256": "c4f3fcfb5c5039591f62b104bdbef904ba09871ef6a965c3460f734d1abbb75c",
-      "size": 5786599,
+      "url": "https://github.com/leynos/pg-embed-setup-unpriv/releases/download/v0.9.0/pgtestkit-x86_64-unknown-linux-gnu-v0.9.0.tgz",
+      "sha256": "75e9ceb43cde77e3eacffc6c10a7bee465716851a39e031b84e253ff35b7fe10",
+      "size": 5419657,
       "format": "tar.gz",
-      "releaseTag": "v0.8.0",
+      "releaseTag": "v0.9.0",
       "binaries": {
-        "pg_embedded_setup_unpriv": {
-          "path": "pg-embed-setup-unpriv-x86_64-unknown-linux-gnu-v0.8.0/pg_embedded_setup_unpriv",
-          "sha256": "c3ec5a6c757d444feb4a5b192f9829aa64ebeb28ff5cce89c042d2890581d672"
-        },
         "pg_worker": {
-          "path": "pg-embed-setup-unpriv-x86_64-unknown-linux-gnu-v0.8.0/pg_worker",
-          "sha256": "d751a2a1c7387567a52b449aa8d0d62f5006f409a2f42433b74d8a8f87699ac5"
+          "path": "pgtestkit-x86_64-unknown-linux-gnu-v0.9.0/pg_worker",
+          "sha256": "e1adeaa74271d86a11a2bc473baf7ee0f468eb22c755304074a4ff0c2cdcdf1d"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/leynos/pg-embed-setup-unpriv/releases/download/v0.8.0/pg-embed-setup-unpriv-aarch64-unknown-linux-gnu-v0.8.0.tgz",
-      "sha256": "c02d5b55e3d497cb96c1e8ab19c98dfb7d4b4851ad1c048e5ecadcccc5d1bc62",
-      "size": 5520557,
+      "url": "https://github.com/leynos/pg-embed-setup-unpriv/releases/download/v0.9.0/pgtestkit-aarch64-unknown-linux-gnu-v0.9.0.tgz",
+      "sha256": "aaa79e7f56bf0257de06ac8f73ada29d5a55c1d8f250df641870897f9fef777f",
+      "size": 5131974,
       "format": "tar.gz",
-      "releaseTag": "v0.8.0",
+      "releaseTag": "v0.9.0",
       "binaries": {
-        "pg_embedded_setup_unpriv": {
-          "path": "pg-embed-setup-unpriv-aarch64-unknown-linux-gnu-v0.8.0/pg_embedded_setup_unpriv",
-          "sha256": "76b1f518bf0da576cf5826547eac4a09610c36cce9583b9ba69a3701ce67c4cf"
-        },
         "pg_worker": {
-          "path": "pg-embed-setup-unpriv-aarch64-unknown-linux-gnu-v0.8.0/pg_worker",
-          "sha256": "c198b791221e9f1e43f9aceb2a59607f918910ad741c1cac2b1f5551879a5ab8"
+          "path": "pgtestkit-aarch64-unknown-linux-gnu-v0.9.0/pg_worker",
+          "sha256": "a66f33ce23c6dc985937aea01d02f5ddddd699c8a0d301eb850493c4186733ac"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/leynos/pg-embed-setup-unpriv/releases/download/v0.8.0/pg-embed-setup-unpriv-x86_64-apple-darwin-v0.8.0.tgz",
-      "sha256": "e8d7f7b7c9fdfc78610aaed38af415b84bda1a4e8d3340a1a6f40ccfac9cb9c3",
-      "size": 5081960,
+      "url": "https://github.com/leynos/pg-embed-setup-unpriv/releases/download/v0.9.0/pgtestkit-x86_64-apple-darwin-v0.9.0.tgz",
+      "sha256": "4372bd6bfc81d4ce7e9fb66cb4517f07e1fc57efc2c2273f5bcfe2d2effcb0e4",
+      "size": 4743589,
       "format": "tar.gz",
-      "releaseTag": "v0.8.0",
+      "releaseTag": "v0.9.0",
       "binaries": {
-        "pg_embedded_setup_unpriv": {
-          "path": "pg-embed-setup-unpriv-x86_64-apple-darwin-v0.8.0/pg_embedded_setup_unpriv",
-          "sha256": "7ddd8c133721d53fca97fb053f2235508533429335fd0c82eecedf5057d9c99d"
-        },
         "pg_worker": {
-          "path": "pg-embed-setup-unpriv-x86_64-apple-darwin-v0.8.0/pg_worker",
-          "sha256": "78a807b63af759ab66264b257caf824b6410f1c9f520969e69bb6724fd4c820b"
+          "path": "pgtestkit-x86_64-apple-darwin-v0.9.0/pg_worker",
+          "sha256": "809ae498d7464070405c0c896b6bd35285362e20ea0ca3e7fd71d0f27dc789f2"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/leynos/pg-embed-setup-unpriv/releases/download/v0.8.0/pg-embed-setup-unpriv-aarch64-apple-darwin-v0.8.0.tgz",
-      "sha256": "9a329fca90d1b8253b7b1ffe036071da6464ad626369f6eae25c07d50cac1628",
-      "size": 4951484,
+      "url": "https://github.com/leynos/pg-embed-setup-unpriv/releases/download/v0.9.0/pgtestkit-aarch64-apple-darwin-v0.9.0.tgz",
+      "sha256": "f403c4326915f6adb43acc4dc46902c473dc5865f810812f63e072ec82b29bf1",
+      "size": 4621040,
       "format": "tar.gz",
-      "releaseTag": "v0.8.0",
+      "releaseTag": "v0.9.0",
       "binaries": {
-        "pg_embedded_setup_unpriv": {
-          "path": "pg-embed-setup-unpriv-aarch64-apple-darwin-v0.8.0/pg_embedded_setup_unpriv",
-          "sha256": "2cb56852199d94bc5b59c19ee6695d4f2b2187a0b5bf1c91dee6369343c99293"
-        },
         "pg_worker": {
-          "path": "pg-embed-setup-unpriv-aarch64-apple-darwin-v0.8.0/pg_worker",
-          "sha256": "3e7eec96875197467efce6c54a20c404352e09fcb201eacb873d774523ea7347"
+          "path": "pgtestkit-aarch64-apple-darwin-v0.9.0/pg_worker",
+          "sha256": "ba7d32f811929050ce88835e354dd662be19d5b4de163fdaf421795192b31734"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/leynos/pg-embed-setup-unpriv/releases/download/v0.8.0/pg-embed-setup-unpriv-x86_64-pc-windows-msvc-v0.8.0.tgz",
-      "sha256": "dd8e5ad414fd34cd726a494e2a79293601f7a5dee20212257bd2605d42f08a38",
-      "size": 2894392,
+      "url": "https://github.com/leynos/pg-embed-setup-unpriv/releases/download/v0.9.0/pgtestkit-x86_64-pc-windows-msvc-v0.9.0.tgz",
+      "sha256": "8444539c7cd3b5242da76d97870d71c9feda30107db5ae1eb861743d0a01fee8",
+      "size": 4272913,
       "format": "tar.gz",
-      "releaseTag": "v0.8.0",
+      "releaseTag": "v0.9.0",
       "binaries": {
-        "pg_embedded_setup_unpriv.exe": {
-          "path": "pg-embed-setup-unpriv-x86_64-pc-windows-msvc-v0.8.0/pg_embedded_setup_unpriv.exe",
-          "sha256": "9d932866b9b2a6451335691dcc8a1748bab9a343587d5f5a44931f79f9fb36b1"
-        },
         "pg_worker.exe": {
-          "path": "pg-embed-setup-unpriv-x86_64-pc-windows-msvc-v0.8.0/pg_worker.exe",
-          "sha256": "4b61bb2acb996844f2332631afe1adeff192567db2094fe8dd4adcd1d244eb0d"
+          "path": "pgtestkit-x86_64-pc-windows-msvc-v0.9.0/pg_worker.exe",
+          "sha256": "8a20edcd2ba2761c4fd9c876115c106d65e1620087d4031ff8865a55f0d4edd6"
         }
       }
     }
