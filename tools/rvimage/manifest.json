@@ -1,32 +1,45 @@
 {
   "schema": 1,
   "name": "rvimage",
-  "version": "0.9.7",
+  "version": "0.9.11",
   "repository": "bertiqwerty/rvimage",
   "artifacts": {
     "darwin-x64": {
-      "url": "https://github.com/bertiqwerty/rvimage/releases/download/v0.9.7/rvimage-v0.9.7-x86_64-apple-darwin.tar.gz",
-      "sha256": "5f5b7b0f501bfd3e2597a36f1d9b36ba2452144ffcf2fe048dd5ab5550b27a70",
-      "size": 17817073,
+      "url": "https://github.com/bertiqwerty/rvimage/releases/download/v0.9.11/rvimage-v0.9.11-x86_64-apple-darwin.tar.gz",
+      "sha256": "b27137d948fa8e285a63dfbe731dc107a31091de6519f19fd35ac9c96dca3d4a",
+      "size": 18603742,
       "format": "tar.gz",
-      "releaseTag": "v0.9.7",
+      "releaseTag": "v0.9.11",
       "binaries": {
         "rvimage": {
-          "path": "rvimage-v0.9.7-x86_64-apple-darwin/rvimage",
-          "sha256": "44b3fe983ee904991a242c201b20d688b2c4a1cc6e1dac11d7fea9cfc556aa4b"
+          "path": "rvimage-v0.9.11-x86_64-apple-darwin/rvimage",
+          "sha256": "757928897b6aa405853fd9a787f316b47c0d4e8656c1b3bb13bf9962f17a99ed"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/bertiqwerty/rvimage/releases/download/v0.9.11/rvimage-v0.9.11-aarch64-apple-darwin.tar.gz",
+      "sha256": "12298edcf4b75d0df4c3dfce54fb0ae72ccb78dfd681cfc720d5a107a2d45340",
+      "size": 17929395,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.11",
+      "binaries": {
+        "rvimage": {
+          "path": "rvimage-v0.9.11-aarch64-apple-darwin/rvimage",
+          "sha256": "02c5e4b799403b659d612be7cac3cc0441865cd914f3785abb37015d9f928ca5"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/bertiqwerty/rvimage/releases/download/v0.9.7/rvimage-v0.9.7-x86_64-pc-windows-msvc.zip",
-      "sha256": "cc993e52b4cb3e1d6ca7f8e6c728bd5feaee870164a83ef13a106ba6607fc667",
-      "size": 16175810,
+      "url": "https://github.com/bertiqwerty/rvimage/releases/download/v0.9.11/rvimage-v0.9.11-x86_64-pc-windows-msvc.zip",
+      "sha256": "1ba1b1ec16bec10424f62326d4db10f165a73e75c1707475b0c1de7b7c35bb16",
+      "size": 16890691,
       "format": "zip",
-      "releaseTag": "v0.9.7",
+      "releaseTag": "v0.9.11",
       "binaries": {
         "rvimage.exe": {
-          "path": "rvimage-v0.9.7-x86_64-pc-windows-msvc/rvimage.exe",
-          "sha256": "057fca9708cf95ac062a55b292325efd68061740ef7d96e6676293e05d09adb9"
+          "path": "rvimage-v0.9.11-x86_64-pc-windows-msvc/rvimage.exe",
+          "sha256": "9dbf4b0d80748ded5f87707c3dc262f448797023cf5b04d87dd4aa267f87c4f2"
         }
       }
     }
