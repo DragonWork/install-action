@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "jobrog",
+  "version": "2.0.3",
+  "repository": "dfhoughton/jobrog",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/dfhoughton/jobrog/releases/download/2.0.3/jobrog--2.0.3.x86_64_linux.bottle.tar.gz",
+      "sha256": "5ea83ad3bdfe525a51e44f32ad990a8b53ea549200e1aa974f4f1b8930b4d396",
+      "size": 1378456,
+      "format": "tar.gz",
+      "releaseTag": "2.0.3",
+      "binaries": {
+        "job": {
+          "path": "jobrog/2.0.3/bin/job",
+          "sha256": "b2b46eac00d076ac64a276e0e5feebdc7a1e6af911d779a800fdd5cf0c40546a"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/dfhoughton/jobrog/releases/download/2.0.3/jobrog--2.0.3.sequoia.bottle.tar.gz",
+      "sha256": "cfd582041456a7debcc6939b3e77832493ce02db37a04f603ece1d35eb4d7a85",
+      "size": 1309187,
+      "format": "tar.gz",
+      "releaseTag": "2.0.3",
+      "binaries": {
+        "job": {
+          "path": "jobrog/2.0.3/bin/job",
+          "sha256": "029c813127dcf63179e0b887f2581906d64097a3cb879b8710a1cad74cfcbdbf"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/dfhoughton/jobrog/releases/download/2.0.3/jobrog--2.0.3.arm64_sonoma.bottle.tar.gz",
+      "sha256": "48827ec980d9b242ac565653ca88d1d78541f9d56c44f8423947e4903241df10",
+      "size": 1186582,
+      "format": "tar.gz",
+      "releaseTag": "2.0.3",
+      "binaries": {
+        "job": {
+          "path": "jobrog/2.0.3/bin/job",
+          "sha256": "58cf32fc9b91a58abd63a20ca8ff214dad54f2d18ae5d71a28b7138bf1c4d2cb"
+        }
+      }
+    }
+  }
+}
