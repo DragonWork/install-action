@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "ranagrams",
+  "version": "2.0.1",
+  "repository": "dfhoughton/ranagrams",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/dfhoughton/ranagrams/releases/download/2.0.1/ranagrams--2.0.1.x86_64_linux.bottle.tar.gz",
+      "sha256": "cbc1b5a53a6fb22961bace21560c7a3fae249c43c930bebcde70a5579443a195",
+      "size": 405793,
+      "format": "tar.gz",
+      "releaseTag": "2.0.1",
+      "binaries": {
+        "rana": {
+          "path": "ranagrams/2.0.1/bin/rana",
+          "sha256": "ee0dc95e888986e1b2f7eaaf4a69dad1f20fde3b7f5d6815713fea8d4e31403c"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/dfhoughton/ranagrams/releases/download/2.0.1/ranagrams--2.0.1.sequoia.bottle.tar.gz",
+      "sha256": "7cbf517710105ff92cb04bc5d1726ebfd059c394a450f21ebf753b3b6ea9b7ff",
+      "size": 380299,
+      "format": "tar.gz",
+      "releaseTag": "2.0.1",
+      "binaries": {
+        "rana": {
+          "path": "ranagrams/2.0.1/bin/rana",
+          "sha256": "1af4b6727d012ba2d29c5cc2ac4511d05192f9d78a6cff5e1bb2e6c6e9658e80"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/dfhoughton/ranagrams/releases/download/2.0.1/ranagrams--2.0.1.arm64_sonoma.bottle.tar.gz",
+      "sha256": "bf107089284b47b68ddace31bdb43f818160ee758cb3d9f77b10135031652e58",
+      "size": 348282,
+      "format": "tar.gz",
+      "releaseTag": "2.0.1",
+      "binaries": {
+        "rana": {
+          "path": "ranagrams/2.0.1/bin/rana",
+          "sha256": "93661adc229041a5cb7dc90b8bf677175e1f57e78b4f4b54a2a192dde9d2be51"
+        }
+      }
+    }
+  }
+}
