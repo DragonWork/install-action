@@ -1,108 +1,108 @@
 {
   "schema": 1,
   "name": "tun2proxy",
-  "version": "0.8.9",
+  "version": "0.8.10",
   "repository": "tun2proxy/tun2proxy",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/tun2proxy/tun2proxy/releases/download/v0.8.9/tun2proxy-x86_64-unknown-linux-musl.zip",
-      "sha256": "27273f87dae49b24db5dcb2c820068863bf185879b200ad428a5f17be0ccf931",
-      "size": 4606700,
+      "url": "https://github.com/tun2proxy/tun2proxy/releases/download/v0.8.10/tun2proxy-x86_64-unknown-linux-musl.zip",
+      "sha256": "73631100c99a908c09345e83216230c5f083da780dc8ff2317d888dd5d37b55d",
+      "size": 4636046,
       "format": "zip",
-      "releaseTag": "v0.8.9",
+      "releaseTag": "v0.8.10",
       "binaries": {
         "tun2proxy-bin": {
           "path": "tun2proxy-bin",
-          "sha256": "40b96a841e92b2a1b64778178f7a59e1d0ef7a23e9d140f748801871d938e775"
+          "sha256": "1dccf3916b19cd219c06413d464bb60ee6344341f958c63d9acaa20381405a0b"
         },
         "udpgw-server": {
           "path": "udpgw-server",
-          "sha256": "d9ead37a9a2712723412671d06168117cb35cbc791543e1a40d006dd383c4175"
+          "sha256": "6e67de9a1bc6f52fce0bccab4dd895e08be8ae5ab829fbfacec068dec87b8d9b"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/tun2proxy/tun2proxy/releases/download/v0.8.9/tun2proxy-aarch64-unknown-linux-gnu.zip",
-      "sha256": "d6773aa85fe79a57c7fd3877832b6bca2aedbda02614d2a018819c48db4a20c1",
-      "size": 7742799,
+      "url": "https://github.com/tun2proxy/tun2proxy/releases/download/v0.8.10/tun2proxy-aarch64-unknown-linux-musl.zip",
+      "sha256": "5f6a3d06ee6f76d7ed76b071f5bea8dba8f867b2dcfd3fe7c437bb6ce2d25489",
+      "size": 4505023,
       "format": "zip",
-      "releaseTag": "v0.8.9",
+      "releaseTag": "v0.8.10",
       "binaries": {
         "tun2proxy-bin": {
           "path": "tun2proxy-bin",
-          "sha256": "3b6f28b21d542ba4bd46eabc71e544eaef7aae04a30746ed5e71fc4ea9c2df10"
+          "sha256": "4a14d7451d9422fc83a0cab4ae76982d74fd6bf43179351a665dd4a1e2c9d8c0"
         },
         "udpgw-server": {
           "path": "udpgw-server",
-          "sha256": "213ea7651b7918d4f4c628823bb0e0117bf1d42d854df69fd6f6d345c9baea2b"
+          "sha256": "7ce7095da08c2c54efba46ca352eb3316ffeb42def89b68413c27b87bff26b7a"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/tun2proxy/tun2proxy/releases/download/v0.8.9/tun2proxy-x86_64-apple-darwin.zip",
-      "sha256": "a4b25363b967497fadd172799933d926cbf92027f4f0d19b5a8b1282ca96234f",
-      "size": 5104421,
+      "url": "https://github.com/tun2proxy/tun2proxy/releases/download/v0.8.10/tun2proxy-x86_64-apple-darwin.zip",
+      "sha256": "f02a9f0668ca4c16ac8862270318592d15a85334038b88e9b95f2aa999995541",
+      "size": 5172215,
       "format": "zip",
-      "releaseTag": "v0.8.9",
+      "releaseTag": "v0.8.10",
       "binaries": {
         "tun2proxy-bin": {
           "path": "tun2proxy-bin",
-          "sha256": "13b77de9227be80109a81ed532d223525a23ea354fef7040b0dfdba07ca62229"
+          "sha256": "a770d36828981820f436b3dd74e3232079bf570cc2d74f08604a55533c14d8b5"
         },
         "udpgw-server": {
           "path": "udpgw-server",
-          "sha256": "19c06b23826023f0a435e52b3d7345119b6051da7b52f01b58bfdf0e5ce6b6fa"
+          "sha256": "664453a114bf358e5c41b441815cf926499c7894e5a62c11be06dfe6c55a8b88"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/tun2proxy/tun2proxy/releases/download/v0.8.9/tun2proxy-aarch64-apple-darwin.zip",
-      "sha256": "ff90868321a4bf26335ca99e08e191ee72d811227d8c3029114f4082bf418f01",
-      "size": 4880626,
+      "url": "https://github.com/tun2proxy/tun2proxy/releases/download/v0.8.10/tun2proxy-aarch64-apple-darwin.zip",
+      "sha256": "9de2e9233af17ace59cf38886300fee17864ccbf8d88149faac71079414aa457",
+      "size": 4950485,
       "format": "zip",
-      "releaseTag": "v0.8.9",
+      "releaseTag": "v0.8.10",
       "binaries": {
         "tun2proxy-bin": {
           "path": "tun2proxy-bin",
-          "sha256": "f46a1e630bfffe42b2034231ee35715cdcad1df2c424014469fd53e520129fcc"
+          "sha256": "3fe8f84323f61514bb1b92e5bb4db4123cf3c20162fdc872b0fdb1c5bd3fb265"
         },
         "udpgw-server": {
           "path": "udpgw-server",
-          "sha256": "91693c192d704cdf46253bb0c62d405e7eb6fb7d396d488be1bbe36571dbbe95"
+          "sha256": "1e4054d955229e3ed94bbe9a7381d836d0d2deb35fd1e73bf075f08f449be26b"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/tun2proxy/tun2proxy/releases/download/v0.8.9/tun2proxy-x86_64-pc-windows-msvc.zip",
-      "sha256": "4bb708c2bc775aa507af95bfa7af26c8383cd5f2192e53955b2e0f9efebd1b76",
-      "size": 4959244,
+      "url": "https://github.com/tun2proxy/tun2proxy/releases/download/v0.8.10/tun2proxy-x86_64-pc-windows-msvc.zip",
+      "sha256": "552e2057f1d7af6970fce0ffe83009ae691eae2bea80e6fca48bb45d07a6386e",
+      "size": 5060070,
       "format": "zip",
-      "releaseTag": "v0.8.9",
+      "releaseTag": "v0.8.10",
       "binaries": {
         "tun2proxy-bin.exe": {
           "path": "tun2proxy-bin.exe",
-          "sha256": "e6ca1cd63c6bc3b5e054f11867a34a20cbb76757b4b5d06d5005b31bfa304707"
+          "sha256": "179b25cb9ad311329c19ff1dca1799cd45a9e518edfd9b513a197ff2be6558c9"
         },
         "udpgw-server.exe": {
           "path": "udpgw-server.exe",
-          "sha256": "1af365b8c9360f355376d5878036293b0bc36318b186cc6c811a0ca4b003c833"
+          "sha256": "c87d3b79247cde08b502a5879a9b97f4dadeed5b9b8b73736a9f0fe0ec503037"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/tun2proxy/tun2proxy/releases/download/v0.8.9/tun2proxy-aarch64-pc-windows-msvc.zip",
-      "sha256": "62278cffd2aebb1ee250dc9f8837f276f9796db29310ed162b271d9de59933a5",
-      "size": 4532825,
+      "url": "https://github.com/tun2proxy/tun2proxy/releases/download/v0.8.10/tun2proxy-aarch64-pc-windows-msvc.zip",
+      "sha256": "bac7972aebcf79d12b9b83f215510867c9adff86301bb04f129be27dc5e3238e",
+      "size": 4632333,
       "format": "zip",
-      "releaseTag": "v0.8.9",
+      "releaseTag": "v0.8.10",
       "binaries": {
         "tun2proxy-bin.exe": {
           "path": "tun2proxy-bin.exe",
-          "sha256": "f955dedba7d5eee37810dc15e6e72d0ec045685dcbb5fd981d5e2880cf5e13bf"
+          "sha256": "c5821afa087b4965d46f48568714dafced69670092621698f96ae5ad93b29c3f"
         },
         "udpgw-server.exe": {
           "path": "udpgw-server.exe",
-          "sha256": "5c50471c4e4c3675ba0aa8bf74557d5717d0604e9743f6d6c5464890c1ada683"
+          "sha256": "3dd6af0c4011147c4d25523f2e557add1935c92602651866f58e3d38c532f2b2"
         }
       }
     }
