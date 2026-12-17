@@ -1,32 +1,45 @@
 {
   "schema": 1,
   "name": "rust-lzo1x",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "repository": "antimatter-studios/rust-lzo1x",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/antimatter-studios/rust-lzo1x/releases/download/v0.4.0/rust-lzo1x-0.4.0-linux-x86_64.tar.gz",
-      "sha256": "a3523a535d9b9bd57176c2ea0a43cf389cea493abac2e6c1684d2894a103cdeb",
-      "size": 602701,
+      "url": "https://github.com/antimatter-studios/rust-lzo1x/releases/download/v0.5.0/rust-lzo1x-0.5.0-linux-x86_64.tar.gz",
+      "sha256": "7b34c17d65d13d648946141dc6f05899794f9787568e1aab2b3f5cf09bde43b8",
+      "size": 620586,
       "format": "tar.gz",
-      "releaseTag": "v0.4.0",
+      "releaseTag": "v0.5.0",
       "binaries": {
         "rust-lzo1x": {
           "path": "bin/rust-lzo1x",
-          "sha256": "875f34ff3b5e5e49dfde5feae56a695c2b07802ca19423a1a8fc1c19186ceb57"
+          "sha256": "6ce636c24cb4ca3ddb690455fb72a414e22fa502a6547ac8230f94d5ba31977b"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/antimatter-studios/rust-lzo1x/releases/download/v0.5.0/rust-lzo1x-0.5.0-linux-arm64.tar.gz",
+      "sha256": "7d5e598ce1b8789f27900293de30444a48ccde477daa067b7a1d9cbcc826aa26",
+      "size": 581531,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "rust-lzo1x": {
+          "path": "bin/rust-lzo1x",
+          "sha256": "a09c44c061f30820a2c3817bc73832a95987bc009c18c60bb2840b2572027a24"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/antimatter-studios/rust-lzo1x/releases/download/v0.4.0/rust-lzo1x-0.4.0-darwin-arm64.tar.gz",
-      "sha256": "a05d16800a474534165e8136dfe4e86887647b15a6287c4cd68b3db2507c02da",
-      "size": 540059,
+      "url": "https://github.com/antimatter-studios/rust-lzo1x/releases/download/v0.5.0/rust-lzo1x-0.5.0-darwin-arm64.tar.gz",
+      "sha256": "42001ab743be95173c5da5f559fbdc9c8b4ea9367eb1e581a1e1a3c89d4f715c",
+      "size": 555523,
       "format": "tar.gz",
-      "releaseTag": "v0.4.0",
+      "releaseTag": "v0.5.0",
       "binaries": {
         "rust-lzo1x": {
           "path": "bin/rust-lzo1x",
-          "sha256": "a5847fff753bdef7d023e7aea88e122ae02d721a808659a5fbc091f26d505363"
+          "sha256": "3ac69e3299479ef7c3a1ac94da27f08dadd77ea977a61c39511d5642bbddbf7c"
         }
       }
     }
