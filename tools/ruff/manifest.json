@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "ruff",
-  "version": "0.17.7",
+  "version": "0.17.8",
   "repository": "astral-sh/ruff",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "f1be1196d663ca7cb4809fdb9fa1739987e6b4bde5a34b3b699d489199cdc212",
-      "size": 10486462,
+      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "fdd7fac9ac7658db5c045c6683438e08e3f524f9bad68ed7e898b96e3915b96e",
+      "size": 10459518,
       "format": "tar.gz",
-      "releaseTag": "0.17.7",
+      "releaseTag": "0.17.8",
       "binaries": {
         "ruff": {
           "path": "ruff-x86_64-unknown-linux-musl/ruff",
-          "sha256": "044abdc4ad7ba7006f3a628605dd955bebe5c720256c65fa074628f4fa652f74"
+          "sha256": "688999d40ef0c32544a73aee045aefa8e83014908c00bafbc9e0dd2ca161f5d2"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "884bfa9e9b31a667ae92354a9ed8726db026202dd7e4acc8796c705c288793e9",
-      "size": 9681017,
+      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "4c2f3c40d424e66fb888fad9b4fdae1f08459f45ddd09bb5b517cbdeac41e2aa",
+      "size": 9661261,
       "format": "tar.gz",
-      "releaseTag": "0.17.7",
+      "releaseTag": "0.17.8",
       "binaries": {
         "ruff": {
           "path": "ruff-aarch64-unknown-linux-musl/ruff",
-          "sha256": "5c4a93bf253c0a6375c8f07f23fe102b2ff9174f9d162177ccf6b68d94185895"
+          "sha256": "2e7658822b34ce218b3c0f8127734a422b1ae401ddda8853b11174a952753e20"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-x86_64-apple-darwin.tar.gz",
-      "sha256": "bc02f80afc48d0ff3d07c1eab066901f5119283eda815a315ac0c6cfbfb604a3",
-      "size": 10225026,
+      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-apple-darwin.tar.gz",
+      "sha256": "5e195932481573e33ff329a081bf115d0f6aa551d81375810e6a23dcdedf6fb4",
+      "size": 10179737,
       "format": "tar.gz",
-      "releaseTag": "0.17.7",
+      "releaseTag": "0.17.8",
       "binaries": {
         "ruff": {
           "path": "ruff-x86_64-apple-darwin/ruff",
-          "sha256": "b0082aee30c18bb6e0e2c3006d800f176d8ba1ee35cb8da546fb03860e5eb066"
+          "sha256": "c66c1ade6186d07c5ea397c52f31c9f076ae5c19de4ab309207a7d9261aa6111"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-aarch64-apple-darwin.tar.gz",
-      "sha256": "85eeaf4bebec0a151e030f923096612a2a4eb6b55c676a8842f407ad2fac5ccf",
-      "size": 9521269,
+      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-apple-darwin.tar.gz",
+      "sha256": "4a03725c823daa642e533db3a50b8d76b11149626ec39b0bcc1ad4b356704f5b",
+      "size": 9501900,
       "format": "tar.gz",
-      "releaseTag": "0.17.7",
+      "releaseTag": "0.17.8",
       "binaries": {
         "ruff": {
           "path": "ruff-aarch64-apple-darwin/ruff",
-          "sha256": "46895cb6588da152c51a569480dcb7d8aefbfef5aed42b16b999eb14391c5615"
+          "sha256": "9c6dfc86821b93b43a4f98f0280b250127d2b490350a6d628139acdbb9c8ff35"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-x86_64-pc-windows-msvc.zip",
-      "sha256": "e19951c2aaa3df1a94259d2f56e02e3e7eeffa4d275c094b559d1adf9dd0d7a1",
-      "size": 10442091,
+      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-pc-windows-msvc.zip",
+      "sha256": "ed862f3aa59beac013c20006dc283b2b8db9ffe2eae04d2fbe36e2ada9c2bed0",
+      "size": 10436119,
       "format": "zip",
-      "releaseTag": "0.17.7",
+      "releaseTag": "0.17.8",
       "binaries": {
         "ruff.exe": {
           "path": "ruff.exe",
-          "sha256": "10a72f4f2d9aea997866bbfa6e1f64301a408caccd1e1b8692b6cecd14995660"
+          "sha256": "0391f88796936e274b9bd441e96ee71339d7cf55f7528c310d432ea3a6d1d59e"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-aarch64-pc-windows-msvc.zip",
-      "sha256": "291b2b6f17d5e539e105bf617e9aa19a232b4df2eed7e0d9365a67a02bf3864f",
-      "size": 9935204,
+      "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-pc-windows-msvc.zip",
+      "sha256": "fddc23e264ebc264a3cb9bd756de5790aebf207537a21c29b135e8895dedf6b3",
+      "size": 9918919,
       "format": "zip",
-      "releaseTag": "0.17.7",
+      "releaseTag": "0.17.8",
       "binaries": {
         "ruff.exe": {
           "path": "ruff.exe",
-          "sha256": "a9442e095e88652657f723da239f90e88286ef19a69edc2678481f363952985f"
+          "sha256": "82ac7223483cb750b0ed83a1ae51f4ccfef61511ab16927716360f9601cf66d4"
         }
       }
     }
