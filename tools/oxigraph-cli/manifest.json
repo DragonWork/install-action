@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "name": "oxigraph-cli",
+  "version": "0.5.14",
+  "repository": "oxigraph/oxigraph",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_linux_gnu",
+      "sha256": "0798be325c7dde0faa58392435653736b67bf4c7b897d39267feb20e4d740ae2",
+      "size": 22364696,
+      "format": "binary",
+      "releaseTag": "v0.5.14",
+      "binaries": {
+        "oxigraph": {
+          "path": "oxigraph_v0.5.14_x86_64_linux_gnu",
+          "sha256": "0798be325c7dde0faa58392435653736b67bf4c7b897d39267feb20e4d740ae2"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_aarch64_linux_gnu",
+      "sha256": "6c5c5b2472a74b658d91360624503f7f0b4cee477c37f74af0d173d1f0745c55",
+      "size": 20147712,
+      "format": "binary",
+      "releaseTag": "v0.5.14",
+      "binaries": {
+        "oxigraph": {
+          "path": "oxigraph_v0.5.14_aarch64_linux_gnu",
+          "sha256": "6c5c5b2472a74b658d91360624503f7f0b4cee477c37f74af0d173d1f0745c55"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_windows_msvc.exe",
+      "sha256": "c77e500efeda2382aae657f5893f6ab095afe5d6087a299ee31512ca0094d488",
+      "size": 13924352,
+      "format": "binary",
+      "releaseTag": "v0.5.14",
+      "binaries": {
+        "oxigraph.exe": {
+          "path": "oxigraph_v0.5.14_x86_64_windows_msvc.exe",
+          "sha256": "c77e500efeda2382aae657f5893f6ab095afe5d6087a299ee31512ca0094d488"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_aarch64_windows_msvc.exe",
+      "sha256": "c07693853c9bd456bcc7c3b683aabe676721fb0f287a4170d587eb1c4b53d41f",
+      "size": 12999680,
+      "format": "binary",
+      "releaseTag": "v0.5.14",
+      "binaries": {
+        "oxigraph.exe": {
+          "path": "oxigraph_v0.5.14_aarch64_windows_msvc.exe",
+          "sha256": "c07693853c9bd456bcc7c3b683aabe676721fb0f287a4170d587eb1c4b53d41f"
+        }
+      }
+    }
+  }
+}
