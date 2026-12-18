@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "wasmtime-cli",
-  "version": "50.0.0",
+  "version": "51.0.2",
   "repository": "bytecodealliance/wasmtime",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.0/wasmtime-v50.0.0-x86_64-linux.tar.xz",
-      "releaseTag": "v50.0.0",
-      "sha256": "77c19ee0437991f9ac7837b9c269d9c7076744f85dad263fea5214cc2723c7ff",
-      "size": 11650168,
+      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.2/wasmtime-v51.0.2-x86_64-musl.tar.xz",
+      "sha256": "1a2423c28145ec64c803c1f19dd2cf895d9c1b080262e0e074699a56659ecd64",
+      "size": 11536236,
       "format": "tar.xz",
+      "releaseTag": "v51.0.2",
       "binaries": {
         "wasmtime": {
-          "path": "wasmtime-v50.0.0-x86_64-linux/wasmtime",
-          "sha256": "f95e5beba6d176b447c2939607bae968ea47f87b156ddf559762f1bb3c00e9b7"
+          "path": "wasmtime-v51.0.2-x86_64-musl/wasmtime",
+          "sha256": "3588ea3f33c1fd34a9a61db5f9271cd67f4dfd57c48330a3a56ed3c24e419a55"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.0/wasmtime-v50.0.0-aarch64-linux.tar.xz",
-      "releaseTag": "v50.0.0",
-      "sha256": "10f9ad1f8539d2e04e041cc622de6a270109ab1e43a6be1f69843c2082166832",
-      "size": 10804540,
+      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.2/wasmtime-v51.0.2-aarch64-musl.tar.xz",
+      "sha256": "09fa3ee32d506bd010ff117f3e5946bd007c1f6f8d16055165924f5c6c364677",
+      "size": 10379804,
       "format": "tar.xz",
+      "releaseTag": "v51.0.2",
       "binaries": {
         "wasmtime": {
-          "path": "wasmtime-v50.0.0-aarch64-linux/wasmtime",
-          "sha256": "0a579c1208566a2ba16ae421f3f757ceb035f8902e8f92f858eee7717bb00a9e"
+          "path": "wasmtime-v51.0.2-aarch64-musl/wasmtime",
+          "sha256": "aab21763558246069568db3e2d6c9f9d963b36a9b2d4c79a7179914d3c8ce3cc"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.0/wasmtime-v50.0.0-x86_64-macos.tar.xz",
-      "releaseTag": "v50.0.0",
-      "sha256": "ad14d9fb6a51d1633318426d6df21734127faddc81fe18a3afd70c5964eabeb5",
-      "size": 10718540,
+      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.2/wasmtime-v51.0.2-x86_64-macos.tar.xz",
+      "sha256": "510bc1f89269edaeac11f2d030cc90fe72775f8a854eb0b80ac3f82823390d5e",
+      "size": 10158648,
       "format": "tar.xz",
+      "releaseTag": "v51.0.2",
       "binaries": {
         "wasmtime": {
-          "path": "wasmtime-v50.0.0-x86_64-macos/wasmtime",
-          "sha256": "68f16056836c6948dd0978261a702bef19d57da0ee2eeb14b0d70e8f1ece3b8c"
+          "path": "wasmtime-v51.0.2-x86_64-macos/wasmtime",
+          "sha256": "0882f1858a8e0048013baff6690a6f2fc5f85317f09f36e6915867a284f97bb7"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.0/wasmtime-v50.0.0-aarch64-macos.tar.xz",
-      "releaseTag": "v50.0.0",
-      "sha256": "323dc098dc0455d60f396c404627e967b7033ffcfa29abfffb243126cf82c9d6",
-      "size": 9452176,
+      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.2/wasmtime-v51.0.2-aarch64-macos.tar.xz",
+      "sha256": "69412c86047507c7d450f50e225f2ef5225b1b6488243e028d82e20a7445e601",
+      "size": 8958152,
       "format": "tar.xz",
+      "releaseTag": "v51.0.2",
       "binaries": {
         "wasmtime": {
-          "path": "wasmtime-v50.0.0-aarch64-macos/wasmtime",
-          "sha256": "d5bd3748633fcfb39a11c90c7225f981103d82c1141a6f10382e27fbf404571f"
+          "path": "wasmtime-v51.0.2-aarch64-macos/wasmtime",
+          "sha256": "514d365cb6a6a0c461e31a1f6e7eb95fac0e0411f456dfb6bf9e46837d3ecada"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.0/wasmtime-v50.0.0-x86_64-windows.zip",
-      "releaseTag": "v50.0.0",
-      "sha256": "cea9ccc700aaccb2b5507e96ac990ba60104bd7ab39284fb2e67cb64d58efcc4",
-      "size": 13129154,
+      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.2/wasmtime-v51.0.2-x86_64-mingw.zip",
+      "sha256": "a0c6a5d2068c702d40e72f6373cfebae949d80c3e00ef2c61268fc5097cd7ba4",
+      "size": 20833913,
       "format": "zip",
+      "releaseTag": "v51.0.2",
       "binaries": {
         "wasmtime.exe": {
-          "path": "wasmtime-v50.0.0-x86_64-windows/wasmtime.exe",
-          "sha256": "351594645924ea67ed5c1e04ae2d9d87cd1b90efcc475ba914b421069526a1f1"
+          "path": "wasmtime-v51.0.2-x86_64-mingw/wasmtime.exe",
+          "sha256": "f96e5748faee1c5784f5778064dbd77e7b4591c579f127a24228f8b7b395f4c1"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.0/wasmtime-v50.0.0-aarch64-windows.zip",
-      "releaseTag": "v50.0.0",
-      "sha256": "938d84a71a7f36ca9151a906584386444e031169558aa2860ce0a9020f8fef23",
-      "size": 12020837,
+      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.2/wasmtime-v51.0.2-aarch64-windows.zip",
+      "sha256": "f64ac635056b4fdad01b18780ac88801729acfa1d2b4d4f6634d48bd7d4efea8",
+      "size": 11579330,
       "format": "zip",
+      "releaseTag": "v51.0.2",
       "binaries": {
         "wasmtime.exe": {
-          "path": "wasmtime-v50.0.0-aarch64-windows/wasmtime.exe",
-          "sha256": "7cd866aa7daf64caaf63cdc61ed49d6d64182eb5c575d526132d86b60d535ae0"
+          "path": "wasmtime-v51.0.2-aarch64-windows/wasmtime.exe",
+          "sha256": "af58cfb1e90834e4abaf88c697ed63dea8484e18016b35d4b64c6579023b1101"
         }
       }
     }
