@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "lla",
-  "version": "0.9.2",
+  "version": "0.9.3",
   "repository": "chaqchase/lla",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/lla_0.9.2_amd64.deb",
-      "sha256": "61a45cb4a2727ad627e09fcbcc8060baa3a53feaf7c7549d6da313c1940fc05f",
-      "size": 10972144,
+      "url": "https://github.com/chaqchase/lla/releases/download/v0.9.3/lla_0.9.3_amd64.deb",
+      "sha256": "b9dbfe9a8f84e46cd35784e0e5dee23c42fbd14157690d6485fc5ffb8ae08a9c",
+      "size": 10973294,
       "format": "deb",
-      "releaseTag": "v0.9.2",
+      "releaseTag": "v0.9.3",
       "binaries": {
         "lla": {
           "path": "./usr/bin/lla",
-          "sha256": "3c373e90b5c75d2bc7c068b9273bd5efce84f6b59208ce4ab425ff197ce09bf4"
+          "sha256": "f69537a8aaab6e5b2f3fe142c1cfbd489d5699b40ba6c66606fe02575b9fa178"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/lla_0.9.2_arm64.deb",
-      "sha256": "292ba2ebbd135cd30ffaaa093024f0bb51e5eac243d209b610317cbdfa26abe7",
-      "size": 9750932,
+      "url": "https://github.com/chaqchase/lla/releases/download/v0.9.3/lla_0.9.3_arm64.deb",
+      "sha256": "ddb4d03ae5ac3ff513b2809bb95a32b6ba902de5507483ddae7c449a86fe3be7",
+      "size": 9753126,
       "format": "deb",
-      "releaseTag": "v0.9.2",
+      "releaseTag": "v0.9.3",
       "binaries": {
         "lla": {
           "path": "./usr/bin/lla",
-          "sha256": "5caf3968272aded0df7ce99d73776bb7e35894c5ad22c80b25a361b04de40d0f"
+          "sha256": "99fb0282abfe0ec4f157e5568594d46837a3e1c09c2f946bdce139ffc6c8fb19"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/lla-macos-amd64",
-      "sha256": "db8de82d9507224b766d851b2658db2110d31b0b5c05fb19458768996229caeb",
-      "size": 24602728,
+      "url": "https://github.com/chaqchase/lla/releases/download/v0.9.3/lla-macos-amd64",
+      "sha256": "3ad1ee279c2e94e414acd02cb9a0d65e4c99a5caa02f9d96f449bc3db849e8cb",
+      "size": 24606832,
       "format": "binary",
-      "releaseTag": "v0.9.2",
+      "releaseTag": "v0.9.3",
       "binaries": {
         "lla": {
           "path": "lla-macos-amd64",
-          "sha256": "db8de82d9507224b766d851b2658db2110d31b0b5c05fb19458768996229caeb"
+          "sha256": "3ad1ee279c2e94e414acd02cb9a0d65e4c99a5caa02f9d96f449bc3db849e8cb"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/lla-macos-arm64",
-      "sha256": "cd3694280312d131c28a67258d7eacbe73f1c9d4d863759fd005ab9c21fdfee9",
+      "url": "https://github.com/chaqchase/lla/releases/download/v0.9.3/lla-macos-arm64",
+      "sha256": "d3a8642598eee9d29f20bf5ac0650cfaa7fa2b8fd94db5b0d65eac3a856fcbc7",
       "size": 20538368,
       "format": "binary",
-      "releaseTag": "v0.9.2",
+      "releaseTag": "v0.9.3",
       "binaries": {
         "lla": {
           "path": "lla-macos-arm64",
-          "sha256": "cd3694280312d131c28a67258d7eacbe73f1c9d4d863759fd005ab9c21fdfee9"
+          "sha256": "d3a8642598eee9d29f20bf5ac0650cfaa7fa2b8fd94db5b0d65eac3a856fcbc7"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/lla-windows-amd64.exe",
-      "sha256": "ce23511a05a524ca58eb5ee7a35cb47435b8564bae8518f10ff8093ae18fa5d6",
-      "size": 30007296,
+      "url": "https://github.com/chaqchase/lla/releases/download/v0.9.3/lla-windows-amd64.exe",
+      "sha256": "5944a1187cd83e799f1e971a3b04b04454560b97499697b71f85d14f43efd419",
+      "size": 30016000,
       "format": "binary",
-      "releaseTag": "v0.9.2",
+      "releaseTag": "v0.9.3",
       "binaries": {
         "lla.exe": {
           "path": "lla-windows-amd64.exe",
-          "sha256": "ce23511a05a524ca58eb5ee7a35cb47435b8564bae8518f10ff8093ae18fa5d6"
+          "sha256": "5944a1187cd83e799f1e971a3b04b04454560b97499697b71f85d14f43efd419"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/chaqchase/lla/releases/download/v0.9.2/lla-windows-arm64.exe",
-      "sha256": "111627df543c4883b8583a7367248edc3238636c13f285a11545b1ba66cedde8",
-      "size": 23401984,
+      "url": "https://github.com/chaqchase/lla/releases/download/v0.9.3/lla-windows-arm64.exe",
+      "sha256": "9bb09878456bbd62effa386b51cdd28d4d7a1cb28c57933c6e528f36ad40033c",
+      "size": 23406592,
       "format": "binary",
-      "releaseTag": "v0.9.2",
+      "releaseTag": "v0.9.3",
       "binaries": {
         "lla.exe": {
           "path": "lla-windows-arm64.exe",
-          "sha256": "111627df543c4883b8583a7367248edc3238636c13f285a11545b1ba66cedde8"
+          "sha256": "9bb09878456bbd62effa386b51cdd28d4d7a1cb28c57933c6e528f36ad40033c"
         }
       }
     }
