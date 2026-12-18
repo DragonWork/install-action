@@ -1,108 +1,108 @@
 {
   "schema": 1,
   "name": "anytls",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "repository": "ssrlive/anytls-rs",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.4/anytls-x86_64-unknown-linux-musl.zip",
-      "sha256": "ddb18cac5f344dbcce8b4efcf16b35db895c03a90bd45ba5a01fa8fc65736241",
-      "size": 8644263,
+      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.5/anytls-x86_64-unknown-linux-musl.zip",
+      "sha256": "3da3b87dd2e1916d912156ab44a379e38b11fab2083f859704f4d73373da45e3",
+      "size": 8643324,
       "format": "zip",
-      "releaseTag": "v0.5.4",
+      "releaseTag": "v0.5.5",
       "binaries": {
         "anytls-client": {
           "path": "anytls-client",
-          "sha256": "b50633d3f86c1fb737000461a9784d323754dc97157d11397985a57710d8cd12"
+          "sha256": "ca6167c8837b59560c581b321a6aebb084ff053064903da2fab7cbd6b8fe742a"
         },
         "anytls-server": {
           "path": "anytls-server",
-          "sha256": "c140adcf5296acbd1b6179b41f06b4f2fd3ec122d05a1bd4121b05bfe065014b"
+          "sha256": "508263a719aa70f9b2e23cb25122af7c25d4d85c15e4ea6f86b80a531810c994"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.4/anytls-aarch64-unknown-linux-gnu.zip",
-      "sha256": "495b1b69738094f5b40b2662c2b15c67dafe082bfeec6db9c5c85a00704624e8",
-      "size": 7988045,
+      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.5/anytls-aarch64-unknown-linux-gnu.zip",
+      "sha256": "3c506616130f3cc7a3d66f28c6d0119a82aca0789b755229aa8005e3402f250a",
+      "size": 7969805,
       "format": "zip",
-      "releaseTag": "v0.5.4",
+      "releaseTag": "v0.5.5",
       "binaries": {
         "anytls-client": {
           "path": "anytls-client",
-          "sha256": "3bb5b8a96a05faf53de40ee6dc4d2412a90730bed07f584300bd910c0b62a84a"
+          "sha256": "97fa6e4b8b515447c072ff7716ed37e47c549576dda8cc59488a630a29016d7f"
         },
         "anytls-server": {
           "path": "anytls-server",
-          "sha256": "cda4e8c5503d7642275a205960978d107676cbf247c197b2e73301cfb28489a3"
+          "sha256": "0f933c629a14280097ea951dd06af5298555bb14fdc1f8a2f9c5bc452e047d7a"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.4/anytls-x86_64-apple-darwin.zip",
-      "sha256": "350c4926cf9115f1ce121793793e6ac12a8e72191fbf1ea38c276617df532811",
-      "size": 7959428,
+      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.5/anytls-x86_64-apple-darwin.zip",
+      "sha256": "a94d77cf35dc063d1ce93b3b0d9179e1c8506622dfac7823cb15ab7c18e73c6b",
+      "size": 7900650,
       "format": "zip",
-      "releaseTag": "v0.5.4",
+      "releaseTag": "v0.5.5",
       "binaries": {
         "anytls-client": {
           "path": "anytls-client",
-          "sha256": "f58fff4fb4348e1cf0172e057bf2957c03fd2344fb39cdd86ac6b6133ec1fea2"
+          "sha256": "fd0d9d702c3799dce7da77808e5f5820e70ec09f5cf9eed221470469d035845a"
         },
         "anytls-server": {
           "path": "anytls-server",
-          "sha256": "292e75183dd0fbfa4330faef0279bdb9e53a857fef6d69e43cca86238c4e4cd4"
+          "sha256": "124611e80225dfaf6f559bee8c0e7acb6611bd62ce08e2d6a15158438d708a97"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.4/anytls-aarch64-apple-darwin.zip",
-      "sha256": "26cd6ce7b1a1484723f51014f3d79263e445b7dc949452c2be5b2328258f7bad",
-      "size": 7506728,
+      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.5/anytls-aarch64-apple-darwin.zip",
+      "sha256": "da0c3043b531e5ea231c42f636b1c55b0103ff57252fe74fccd4b02a7355b807",
+      "size": 7437022,
       "format": "zip",
-      "releaseTag": "v0.5.4",
+      "releaseTag": "v0.5.5",
       "binaries": {
         "anytls-client": {
           "path": "anytls-client",
-          "sha256": "685b3d651fcabaaa83348226ca3f66d5ba84d45855522cb15b68be0284a195ca"
+          "sha256": "294752867feefb59df5af97e6b729e767791efaf68dec3e7b32a65d71c36b233"
         },
         "anytls-server": {
           "path": "anytls-server",
-          "sha256": "a7efe8ea730427c5129aeecd8ae41fa2a5acd5f19bf6856a3ec1c5b1dedc90cc"
+          "sha256": "9f310a054690c84422fac7f91e297e4499c156c1af4a5fe106190e0ec465169e"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.4/anytls-x86_64-pc-windows-msvc.zip",
-      "sha256": "435d87411b048081f831d40db50234132670e6eb4b12c60044d02defb52e8b93",
-      "size": 6463766,
+      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.5/anytls-x86_64-pc-windows-msvc.zip",
+      "sha256": "bd986671e8d6004d01954ed6481d60ead3b7c61ac602e88da182fefa30980d59",
+      "size": 6512214,
       "format": "zip",
-      "releaseTag": "v0.5.4",
+      "releaseTag": "v0.5.5",
       "binaries": {
         "anytls-client.exe": {
           "path": "anytls-client.exe",
-          "sha256": "91f67c157d4b7bc2909fd6ff2f4b15341a498c8c85e497a434a1a4f8b2394f78"
+          "sha256": "3228d23916e927d248cb6ce57a26e8c9491d6c0cdb08f923a81bdc55185b7f2a"
         },
         "anytls-server.exe": {
           "path": "anytls-server.exe",
-          "sha256": "6fa8e8d1508649570748f36f1ae190cfa2f7acd94aacf36064c8d6a665325e04"
+          "sha256": "5799a86ecdce87d438b4403953612afc844f8688e980b9667b687fc8b38d83d9"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.4/anytls-aarch64-pc-windows-msvc.zip",
-      "sha256": "b20cfc19ec2016c603fe5c35f7d969ca342cee29ac1527bdfc42a9e99f518e75",
-      "size": 6238958,
+      "url": "https://github.com/ssrlive/anytls-rs/releases/download/v0.5.5/anytls-aarch64-pc-windows-msvc.zip",
+      "sha256": "d6520bc637db752e88f7f3012ea0be021ed7ea1a4b345d6f5ae4aa6da5dc390b",
+      "size": 6151245,
       "format": "zip",
-      "releaseTag": "v0.5.4",
+      "releaseTag": "v0.5.5",
       "binaries": {
         "anytls-client.exe": {
           "path": "anytls-client.exe",
-          "sha256": "dd5c9fe5dce5b92d363cc15b7ea25cef76ac09be16be6304b4de9aa0c098f366"
+          "sha256": "76db07fa6d48cb102a5aa1217327ff4b5733b2e66a13633860197bd013aac952"
         },
         "anytls-server.exe": {
           "path": "anytls-server.exe",
-          "sha256": "1fe36fe3cec1d34f95aeae980ef03a46dbd889c83970751621fde8cceba97187"
+          "sha256": "97bffa8b45dc7cc55cc96a8911f34f0d9a65698fb50327acd7009ed18b98ef02"
         }
       }
     }
