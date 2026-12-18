@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "tpm2sh",
+  "version": "1.5.1",
+  "repository": "puavo-org/tpm2-library",
+  "artifacts": {
+    "win32-x64": {
+      "url": "https://github.com/puavo-org/tpm2-library/releases/download/1.5.1/tpm2sh-win32-x64.zip",
+      "sha256": "1f45505eede258713f2fd1c47f5eb8041a1efd05fdf7e1442eae6575ea9d100a",
+      "size": 4242533,
+      "format": "zip",
+      "releaseTag": "1.5.1",
+      "binaries": {
+        "tpm2sh.exe": {
+          "path": "tpm2sh/tpm2sh.exe",
+          "sha256": "4febf2ac0074e5f676ca82cec26b6d2027049a6a14dbbb4727375d4d66e92f6c"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/puavo-org/tpm2-library/releases/download/1.5.1/tpm2sh-win32-arm64.zip",
+      "sha256": "5d524a882c5ce6815c66aac7801a48a122d93159a22b43b582b27cd2111f47f8",
+      "size": 3227517,
+      "format": "zip",
+      "releaseTag": "1.5.1",
+      "binaries": {
+        "tpm2sh.exe": {
+          "path": "tpm2sh/tpm2sh.exe",
+          "sha256": "d8d3c719d48a888651cd99bb7e4b8453501c6cae10fb01bf4fb1843176931751"
+        }
+      }
+    }
+  }
+}
