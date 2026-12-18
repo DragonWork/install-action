@@ -1,45 +1,45 @@
 {
   "schema": 1,
   "name": "bffextract",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "repository": "ponchofiesta/bffextract-rs",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/ponchofiesta/bffextract-rs/releases/download/v0.9.0/bffextract-v0.9.0-linux.tar.gz",
-      "sha256": "cfc91af896cc97e1edf6bd47e5710211a19be249f2cd7a26dba94706f5e7dc3a",
-      "size": 627777,
+      "url": "https://github.com/ponchofiesta/bffextract-rs/releases/download/v0.10.0/bffextract-v0.10.0-linux.tar.gz",
+      "sha256": "35315725ec90f423464c8014e191cc079f1c5b98fdd486649806b847e583e139",
+      "size": 621644,
       "format": "tar.gz",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "bffextract": {
           "path": "target/x86_64-unknown-linux-musl/release/bffextract",
-          "sha256": "b75b172be3a5d0cef5fab543687ab1d5d924c239f0810b32bdc1f7692c963461"
+          "sha256": "251f05c7368ffe899366782c56de6e97c346126e3c6517890e6efd982e789259"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/ponchofiesta/bffextract-rs/releases/download/v0.9.0/bffextract-v0.9.0-macos.tar.gz",
-      "sha256": "8fec493595dbbd271b7d54afdaa877bac3da53d2d62d763f3f1ea16176a3db25",
-      "size": 524953,
+      "url": "https://github.com/ponchofiesta/bffextract-rs/releases/download/v0.10.0/bffextract-v0.10.0-macos.tar.gz",
+      "sha256": "d92007daf3331c208886da22342e7e6c3b94c757cb89b9c96062741d4e736ea8",
+      "size": 522408,
       "format": "tar.gz",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "bffextract": {
           "path": "target/release/bffextract",
-          "sha256": "f6b55dab1dc971372722ef09a8e682dc36323bcfb92153e2b937a2d431106b18"
+          "sha256": "65fd1df098f06b5b1c02985d02fb85c88dea123f2fb47a6727288d474f67ec97"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/ponchofiesta/bffextract-rs/releases/download/v0.9.0/bffextract-v0.9.0-windows.zip",
-      "sha256": "174825912ed7c72f14280a17b23844314f806f86fb9364a3087423b979d5db95",
-      "size": 412593,
+      "url": "https://github.com/ponchofiesta/bffextract-rs/releases/download/v0.10.0/bffextract-v0.10.0-windows.zip",
+      "sha256": "a017ad3b04c8e62409d9bdd616ade4ef50364be30e240d5e8d4f39a9f285034c",
+      "size": 423266,
       "format": "zip",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "bffextract.exe": {
           "path": "bffextract.exe",
-          "sha256": "fbc15db50b082f929ab05d65b485f137c1972f0fae730188dfa113831b9d6217"
+          "sha256": "a245c9a019806aff9eb60da7bf4e596722eca3d627b7d099e35532bf5bed1ffa"
         }
       }
     }
