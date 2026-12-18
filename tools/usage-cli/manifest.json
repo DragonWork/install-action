@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "usage-cli",
-  "version": "7.6.0",
+  "version": "7.6.1",
   "repository": "jdx/usage",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/jdx/usage/releases/download/v7.6.0/usage-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "7354c5aa21fef7f3f2d29c8de5e8ad9b646aa54aad53a6fbee6f51939d5883ca",
-      "size": 4217603,
+      "url": "https://github.com/jdx/usage/releases/download/v7.6.1/usage-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "815761db2bfb98551f3ab9615d91524efa3f2d7b3404717a1f2d82e5f1c0c8f5",
+      "size": 4252126,
       "format": "tar.gz",
-      "releaseTag": "v7.6.0",
+      "releaseTag": "v7.6.1",
       "binaries": {
         "usage": {
           "path": "usage",
-          "sha256": "0a41a39f2498d4c4263a783a753d4131ba612ae18b338307744ce8ab9fe9e808"
+          "sha256": "99f6452ea81e2168b0039191ec48e67946180b3e76a1b9ffe5f9a31f0739e9d1"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/jdx/usage/releases/download/v7.6.0/usage-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "f394689a194b95fc6b8132c0224eb932c415dba33492f33a5b2f8a0f05edfdb4",
-      "size": 3876941,
+      "url": "https://github.com/jdx/usage/releases/download/v7.6.1/usage-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "e55955fb820ea2a0b4b41b0364251b1e61ef1363388da82485e77cede9c8d5b9",
+      "size": 3911751,
       "format": "tar.gz",
-      "releaseTag": "v7.6.0",
+      "releaseTag": "v7.6.1",
       "binaries": {
         "usage": {
           "path": "usage",
-          "sha256": "5e96428c0850f98930d5704df2e97e518c539ff4a4bf0b6616e4309f03340636"
+          "sha256": "4a508068fc696e1ba90d1e276a72a8acff2aa5978dfbdbc5e4fbe3741f163181"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/jdx/usage/releases/download/v7.6.0/usage-universal-apple-darwin.tar.gz",
-      "sha256": "d6175430b426aa5c238dc330b97d3fcab6e5ea666d45387482b1fd8d297bb958",
-      "size": 7746636,
+      "url": "https://github.com/jdx/usage/releases/download/v7.6.1/usage-universal-apple-darwin.tar.gz",
+      "sha256": "40e56f0eaccb34d369d45dd576e0c3eccfd1a1f9aae0272403610c530df879a2",
+      "size": 7810940,
       "format": "tar.gz",
-      "releaseTag": "v7.6.0",
+      "releaseTag": "v7.6.1",
       "binaries": {
         "usage": {
           "path": "usage",
-          "sha256": "8100b59e7f5b96cc971a2a40fdf0e0cba622f906f150f34ff22f8017f11eef19"
+          "sha256": "3c7068842bad419afa09106b6095477042df7104990e9f8535b16dffdb4caf68"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/jdx/usage/releases/download/v7.6.0/usage-universal-apple-darwin.tar.gz",
-      "sha256": "d6175430b426aa5c238dc330b97d3fcab6e5ea666d45387482b1fd8d297bb958",
-      "size": 7746636,
+      "url": "https://github.com/jdx/usage/releases/download/v7.6.1/usage-universal-apple-darwin.tar.gz",
+      "sha256": "40e56f0eaccb34d369d45dd576e0c3eccfd1a1f9aae0272403610c530df879a2",
+      "size": 7810940,
       "format": "tar.gz",
-      "releaseTag": "v7.6.0",
+      "releaseTag": "v7.6.1",
       "binaries": {
         "usage": {
           "path": "usage",
-          "sha256": "8100b59e7f5b96cc971a2a40fdf0e0cba622f906f150f34ff22f8017f11eef19"
+          "sha256": "3c7068842bad419afa09106b6095477042df7104990e9f8535b16dffdb4caf68"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/jdx/usage/releases/download/v7.6.0/usage-x86_64-pc-windows-msvc.zip",
-      "sha256": "b7c8b703de8679729c705016e802796dbb813d34f032cf1778057cefd7c50f03",
-      "size": 3958953,
+      "url": "https://github.com/jdx/usage/releases/download/v7.6.1/usage-x86_64-pc-windows-msvc.zip",
+      "sha256": "385c960cb8bdad7d4db4716ffbefb99129e70d376fa54f3ca998794c1d455937",
+      "size": 3991250,
       "format": "zip",
-      "releaseTag": "v7.6.0",
+      "releaseTag": "v7.6.1",
       "binaries": {
         "usage.exe": {
           "path": "usage.exe",
-          "sha256": "4f99cd2e4663f891f3420c23e326c4d684f7f21e7371b420324abe138d7aed1f"
+          "sha256": "a0c336138be3fcac129e61600f5b79d6b43b2ed51857eda2889d56f7de066fe1"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/jdx/usage/releases/download/v7.6.0/usage-aarch64-pc-windows-msvc.zip",
-      "sha256": "a1dafc18d33bd3099ba4447966151d43d87ed4e2f4ad852128e1550f24772976",
-      "size": 3592872,
+      "url": "https://github.com/jdx/usage/releases/download/v7.6.1/usage-aarch64-pc-windows-msvc.zip",
+      "sha256": "3764eff68ee4e72053da5077afc13c9474b4840d1fa5864461b6115bd9c6b1e2",
+      "size": 3624585,
       "format": "zip",
-      "releaseTag": "v7.6.0",
+      "releaseTag": "v7.6.1",
       "binaries": {
         "usage.exe": {
           "path": "usage.exe",
-          "sha256": "d7ad7f46bf61d404a65153530f5877e732a0797472fc856ea3aac45515e163cf"
+          "sha256": "eb6e4ca7d07ee92db4ddd3a6c0932bd6446377d9254def04a254194aa883783d"
         }
       }
     }
