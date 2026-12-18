@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "fta",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "repository": "sgb-io/fta",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/sgb-io/fta/releases/download/v3.1.0/fta-x86_64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v3.1.0",
-      "sha256": "f13907e50fd130259ab9b4056fbcff2047c5da26bd10e0667e7100eff158f0d8",
-      "size": 2326215,
+      "url": "https://github.com/sgb-io/fta/releases/download/v3.2.0/fta-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "75f5df3afde87e08945402476e240ea4f93de60bfd88e423580e1ab4889f5217",
+      "size": 2222786,
       "format": "tar.gz",
+      "releaseTag": "v3.2.0",
       "binaries": {
         "fta": {
           "path": "fta",
-          "sha256": "b0da02cda9fc1f954fc0b1d0ecf1b747f3013f04ccc596fd08019e21bb513750"
+          "sha256": "0bfdb6e374e6637993c2bfb9f13900e7f5f919dd9f0efea8c0a4a2d7b094aacc"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/sgb-io/fta/releases/download/v3.1.0/fta-aarch64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v3.1.0",
-      "sha256": "51066c824eec1977249647352f30d4f5df6fd8429e7cd4afcc0a07b93deb0ccd",
-      "size": 2158589,
+      "url": "https://github.com/sgb-io/fta/releases/download/v3.2.0/fta-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "efa984f4bc3b85b9f29e5c125ec023096ec2e2a00a4baa6176ebb8df5498b10c",
+      "size": 2042913,
       "format": "tar.gz",
+      "releaseTag": "v3.2.0",
       "binaries": {
         "fta": {
           "path": "fta",
-          "sha256": "3150e25f9e7733abb9f03e9f4bc7bbeb55cae73ae877c9ecb4b560873718a3ad"
+          "sha256": "f8107013026bbdb94e18db3b2b873b0f90447b7a85fce6e146934b71427edd5c"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/sgb-io/fta/releases/download/v3.1.0/fta-x86_64-apple-darwin.tar.gz",
-      "releaseTag": "v3.1.0",
-      "sha256": "a8f48deec15433c738de6b13fa9aac4d3c33d757330c1084d5d43fda95a9244c",
-      "size": 2127665,
+      "url": "https://github.com/sgb-io/fta/releases/download/v3.2.0/fta-x86_64-apple-darwin.tar.gz",
+      "sha256": "751836defa3bef07af9faf40f8173176081376dee4d38ff7c8a59162efbc59a7",
+      "size": 2023770,
       "format": "tar.gz",
+      "releaseTag": "v3.2.0",
       "binaries": {
         "fta": {
           "path": "fta",
-          "sha256": "a3ca4f00913272c3139423650731e6a5eb331d17e0f3f20521e3e344c85134ae"
+          "sha256": "0533b8a95954e21f0636975ae7ac3185330f16361aca45b8236f4572ab1d1136"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/sgb-io/fta/releases/download/v3.1.0/fta-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v3.1.0",
-      "sha256": "e8402b971b26a66dbb5d36d294b79071144b1282f5eefaf5a3934eaea316b2a8",
-      "size": 2011284,
+      "url": "https://github.com/sgb-io/fta/releases/download/v3.2.0/fta-aarch64-apple-darwin.tar.gz",
+      "sha256": "83cf8449978e58da107e853fdea898d6ebb246b4df8d02c068dc53c312f9f3ce",
+      "size": 1907225,
       "format": "tar.gz",
+      "releaseTag": "v3.2.0",
       "binaries": {
         "fta": {
           "path": "fta",
-          "sha256": "48990299d3c1ef77cc4199c30078895671e234b2522dfe289b46709601753a90"
+          "sha256": "7779bb42699993adfbf2e57d5b0817a52f1d78c4b42d504d20e642f35cb0ee29"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/sgb-io/fta/releases/download/v3.1.0/fta-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v3.1.0",
-      "sha256": "d27cb83f491a65ecf1fa2398122cea31d40d277d56595ba4c759c6f383f1e351",
-      "size": 2056738,
+      "url": "https://github.com/sgb-io/fta/releases/download/v3.2.0/fta-x86_64-pc-windows-msvc.zip",
+      "sha256": "0044aa4b26aaa49ec9a04f894b262e008332e2b43ca70fc2e377eb2d0d75aa66",
+      "size": 1938215,
       "format": "zip",
+      "releaseTag": "v3.2.0",
       "binaries": {
         "fta.exe": {
           "path": "fta.exe",
-          "sha256": "fd0e6f40df69ba7606e370000a6e8b381eb4ac6e05f8f1d8715bc08481e4c051"
+          "sha256": "f0ccb53bdd4e4f3e66e9ccb703834e6eb94b92752dfd1696ca68afce3a8aef7a"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/sgb-io/fta/releases/download/v3.1.0/fta-aarch64-pc-windows-msvc.zip",
-      "releaseTag": "v3.1.0",
-      "sha256": "8ea1ac07fdd5e01fac7a8f5753a09bd46726ffebcc232f01cdb379138cc800a6",
-      "size": 1920300,
+      "url": "https://github.com/sgb-io/fta/releases/download/v3.2.0/fta-aarch64-pc-windows-msvc.zip",
+      "sha256": "6817b38b516838905753f7dfbf827103ca3af4ef6cdcc09521cf7b345bc34481",
+      "size": 1805373,
       "format": "zip",
+      "releaseTag": "v3.2.0",
       "binaries": {
         "fta.exe": {
           "path": "fta.exe",
-          "sha256": "e4291c5c902a1f08c124d58b7af811c10b39d2cd4c935d36c11005043e74c5b1"
+          "sha256": "999ba27daedf0ccd8bc89d533181053be2669374c0e338fb71d42fb496c02370"
         }
       }
     }
