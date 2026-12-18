@@ -1,69 +1,90 @@
 {
   "schema": 1,
   "name": "sbp2json",
-  "version": "6.5.1",
+  "version": "7.0.0",
   "repository": "swift-nav/libsbp",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/swift-nav/libsbp/releases/download/v6.5.1/sbp_tools-v6.5.1-x86_64-unknown-linux-musl.zip",
-      "releaseTag": "v6.5.1",
-      "sha256": "51c45f4576d08d673c01169202735f0968f2b9017d98c32dca31f955a5b4d954",
-      "size": 3849203,
+      "url": "https://github.com/swift-nav/libsbp/releases/download/v7.0.0/sbp_tools-v7.0.0-x86_64-unknown-linux-musl.zip",
+      "sha256": "bf22c4aaf10643e29d54bccb8f42bec74f6918fa983d653bc0e998ae7e3cee8b",
+      "size": 3802283,
       "format": "zip",
+      "releaseTag": "v7.0.0",
       "binaries": {
         "json2json": {
           "path": "json2json",
-          "sha256": "f457c903b4338f1b53b3c9e4cdd782ce64a63c815dcf745dd5a0b3a2716e887e"
+          "sha256": "2b5cd20026f62323a70e00cf4cb132d426a03d26b6eef4e59f5cfbdc7f355577"
         },
         "json2sbp": {
           "path": "json2sbp",
-          "sha256": "1ad965e36dd7cd26fdda1403400d03be536dd92179449afc2c0bece289d6424c"
+          "sha256": "b1aefeb2b094be0826368b6261f8716f67f6c4ba857006f1b019ae1e36098f59"
         },
         "sbp2json": {
           "path": "sbp2json",
-          "sha256": "af9b25b3c75e6e060cd5aadbe1f13168a82b88580c5e60481ad8edf86e66e1e9"
+          "sha256": "a62291753035bccbc3877353aec493e00964971936f992f5c93fb3977c77d4dd"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/swift-nav/libsbp/releases/download/v7.0.0/sbp_tools-v7.0.0-aarch64-unknown-linux-musl.zip",
+      "sha256": "d465e4a2b6b0970de03709b7bebb4414c7b532be1d76f97165b9fea43f413f87",
+      "size": 3464286,
+      "format": "zip",
+      "releaseTag": "v7.0.0",
+      "binaries": {
+        "json2json": {
+          "path": "json2json",
+          "sha256": "2a34294a0e6f412364db6e1cf77c7d50d227a6be97df1018a85e585210a1ea56"
+        },
+        "json2sbp": {
+          "path": "json2sbp",
+          "sha256": "7bd15504aa773f84d990ade1e9a799bb5c011184b4f267f73b108b955fb0b537"
+        },
+        "sbp2json": {
+          "path": "sbp2json",
+          "sha256": "94638e800583e191c0e9dc6ef5a04646dc4f50dfb5d64250f7b0fa9cb6c0d31b"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/swift-nav/libsbp/releases/download/v6.5.1/sbp_tools-v6.5.1-aarch64-apple-darwin.zip",
-      "releaseTag": "v6.5.1",
-      "sha256": "1d7d1cffaf789fb3665d60c3a76287b641dbeb52c1b1420805279a0e5dcee325",
-      "size": 3276118,
+      "url": "https://github.com/swift-nav/libsbp/releases/download/v7.0.0/sbp_tools-v7.0.0-aarch64-apple-darwin.zip",
+      "sha256": "adc4f7349a58fb37e5c4bcb7a116727f6730018d603c11bbd6beebf8870a72a7",
+      "size": 3242522,
       "format": "zip",
+      "releaseTag": "v7.0.0",
       "binaries": {
         "json2json": {
           "path": "json2json",
-          "sha256": "bfd7539fcd4c8b61f3aefdfbb982325a9d2d08e8b85fb471e8749da586e65e74"
+          "sha256": "30bf9db24b021f621db7b13f89bb08336fa247b37b1d224f7c58109171009ec7"
         },
         "json2sbp": {
           "path": "json2sbp",
-          "sha256": "0405cc6dbd05699a7c0b8b0dfc7604e332cd6a7fe548806194df2b95c02a8e78"
+          "sha256": "280504f3fe943c15a2ca0d98b7a63f9972507b9c1c9ed92bbead8f4579e30f2f"
         },
         "sbp2json": {
           "path": "sbp2json",
-          "sha256": "32116b0fef93d0797db74c573f73a9801f01c8f90d81be488cc339224f3e7db2"
+          "sha256": "18c73c989a1b2be5f6da850b4f702f74374459f9b9ff1b7bdfc8d2c325c958ac"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/swift-nav/libsbp/releases/download/v6.5.1/sbp_tools-v6.5.1-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v6.5.1",
-      "sha256": "46e665a3044d8576c6bccc21f32ebcbf86e249dfa0b551198bc7495195d11bfc",
-      "size": 3433574,
+      "url": "https://github.com/swift-nav/libsbp/releases/download/v7.0.0/sbp_tools-v7.0.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "18801220b7954611497389637190dadb3f62cc6c2707de7dfaf1950f319ed171",
+      "size": 3429312,
       "format": "zip",
+      "releaseTag": "v7.0.0",
       "binaries": {
         "json2json.exe": {
           "path": "json2json.exe",
-          "sha256": "a9879a959ff5a6247d0e355041765f9a705c8365adb2e2409478f2dde632bd02"
+          "sha256": "4467b9aa56c22dafc227afdc73d9b49186234641d4e54ee1c13b8e354623ff12"
         },
         "json2sbp.exe": {
           "path": "json2sbp.exe",
-          "sha256": "62d2c709bd5bcb3bf0d67b3856d1ac505d943b3347425711bc7ef998c6cbc75f"
+          "sha256": "bf98a8d00975246999e2349595d71e5bd55cf5140ce5ba45ea8d3fc2628ab558"
         },
         "sbp2json.exe": {
           "path": "sbp2json.exe",
-          "sha256": "186cbe4f31270191755a2c9a9f3bfbeed12be123c92e14a2e64e3bba4218d97f"
+          "sha256": "c9678877e2bd48345753e166da26179b7f520191959f417c294131203e02e85f"
         }
       }
     }
