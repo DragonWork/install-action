@@ -1,19 +1,32 @@
 {
   "schema": 1,
   "name": "aprender-db",
-  "version": "0.80.0",
+  "version": "0.82.0",
   "repository": "paiml/aprender",
   "artifacts": {
-    "linux-arm64": {
-      "url": "https://github.com/paiml/aprender/releases/download/v0.80.0/aprender-db-v0.80.0-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "42342deaf49adc6c1e7b3375eeffee623f1484e0c2aab925c1739cee5750b9c3",
-      "size": 5308341,
+    "linux-x64": {
+      "url": "https://github.com/paiml/aprender/releases/download/v0.82.0/aprender-db-v0.82.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "61f391bcf34ab901f995127e8afc86c0b01c047c2f12031da6b5f79792a62389",
+      "size": 5696113,
       "format": "tar.gz",
-      "releaseTag": "v0.80.0",
+      "releaseTag": "v0.82.0",
       "binaries": {
         "aprender-db": {
-          "path": "aprender-db-v0.80.0-aarch64-unknown-linux-gnu/aprender-db",
-          "sha256": "7febcd5b728bd61bcd95cd7c01e76282582e43bfbecf090e161039dd50112efc"
+          "path": "aprender-db-v0.82.0-x86_64-unknown-linux-gnu/aprender-db",
+          "sha256": "051d0105f876525116529ec6bc520649892ec18a25f1ad1fb9d894ff9fc0a181"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/paiml/aprender/releases/download/v0.82.0/aprender-db-v0.82.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "48158d1148cc7058c38b4c8fbba1888207a299b38663b56455ed969acc406dff",
+      "size": 5326899,
+      "format": "tar.gz",
+      "releaseTag": "v0.82.0",
+      "binaries": {
+        "aprender-db": {
+          "path": "aprender-db-v0.82.0-aarch64-unknown-linux-gnu/aprender-db",
+          "sha256": "5fca297958045a5f4ac065637171641958bc7e32febaae2157c73c3d0c4e8de4"
         }
       }
     }
