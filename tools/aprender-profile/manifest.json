@@ -1,19 +1,32 @@
 {
   "schema": 1,
   "name": "aprender-profile",
-  "version": "0.80.0",
+  "version": "0.82.0",
   "repository": "paiml/aprender",
   "artifacts": {
-    "linux-arm64": {
-      "url": "https://github.com/paiml/aprender/releases/download/v0.80.0/aprender-profile-v0.80.0-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "449afcf733d70c746e5e320d86be0d3e991149287c9c7c94c0ba3d18e8e14b4f",
-      "size": 2479948,
+    "linux-x64": {
+      "url": "https://github.com/paiml/aprender/releases/download/v0.82.0/aprender-profile-v0.82.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "9efdad66c1c48982a8e399fac5e4fd2307d63f7a93a502831de0507ef66eb5d3",
+      "size": 2648724,
       "format": "tar.gz",
-      "releaseTag": "v0.80.0",
+      "releaseTag": "v0.82.0",
       "binaries": {
         "aprender-profile": {
-          "path": "aprender-profile-v0.80.0-aarch64-unknown-linux-gnu/aprender-profile",
-          "sha256": "22bf51510b12b7ce58d53e2a8972f4e1aaf8f7ece996fb00a2a55fa1204aac46"
+          "path": "aprender-profile-v0.82.0-x86_64-unknown-linux-gnu/aprender-profile",
+          "sha256": "7b169c106902213d40951ca83ddb5df6229c5abff727e5a93d91b0633963e2fe"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/paiml/aprender/releases/download/v0.82.0/aprender-profile-v0.82.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "ae5d54b2f6fda623c6e1805b929ea61c45f022a1f9af369fbab9e8fdb447a37e",
+      "size": 2481744,
+      "format": "tar.gz",
+      "releaseTag": "v0.82.0",
+      "binaries": {
+        "aprender-profile": {
+          "path": "aprender-profile-v0.82.0-aarch64-unknown-linux-gnu/aprender-profile",
+          "sha256": "da8366b09603d4b8ef8569f7147d3fa197921fdc15ca3333bd70cdac2c812e85"
         }
       }
     }
