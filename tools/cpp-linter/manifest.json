@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "name": "cpp-linter",
+  "version": "2.0.0",
+  "repository": "cpp-linter/cpp-linter-rs",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/cpp-linter/cpp-linter-rs/releases/download/cpp-linter/v2.0.0/cpp-linter-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "04e704da11959d85761d0ca1fa787170483d11ae100a1b1b0945ee596b1f0e6d",
+      "size": 4926608,
+      "format": "tar.gz",
+      "releaseTag": "cpp-linter/v2.0.0",
+      "binaries": {
+        "cpp-linter": {
+          "path": "cpp-linter",
+          "sha256": "673d868f9b350aac26f969125e311cd7506c938640e115bbf2968f4398f9dc1c"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/cpp-linter/cpp-linter-rs/releases/download/cpp-linter/v2.0.0/cpp-linter-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "56ea7568a2d7c44b650050fa35f30b209b57003e3d16272b2553f9a2c0f20d65",
+      "size": 4473061,
+      "format": "tar.gz",
+      "releaseTag": "cpp-linter/v2.0.0",
+      "binaries": {
+        "cpp-linter": {
+          "path": "cpp-linter",
+          "sha256": "431a989fe111dc034bd3cc8acc41307ca53c7b4c601e372feff6ea890681fe6c"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/cpp-linter/cpp-linter-rs/releases/download/cpp-linter/v2.0.0/cpp-linter-x86_64-apple-darwin.tar.gz",
+      "sha256": "0626b817dc6fa0560586b5c75faf1d51b523dbfe278c1f5a61b351ca771c7f77",
+      "size": 4682889,
+      "format": "tar.gz",
+      "releaseTag": "cpp-linter/v2.0.0",
+      "binaries": {
+        "cpp-linter": {
+          "path": "cpp-linter",
+          "sha256": "c9f22fac2ae1d05b02e5b691b442aaa7d273930b59c0038ab6c69ea7c90bff43"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/cpp-linter/cpp-linter-rs/releases/download/cpp-linter/v2.0.0/cpp-linter-aarch64-apple-darwin.tar.gz",
+      "sha256": "efd45eb6cbd72f26b709fe41caf1ef5345544491b52239b66468535b56d4ac16",
+      "size": 4313684,
+      "format": "tar.gz",
+      "releaseTag": "cpp-linter/v2.0.0",
+      "binaries": {
+        "cpp-linter": {
+          "path": "cpp-linter",
+          "sha256": "e5ca09c9360126b3e51b8382c2fc32c5b7c8aff6fe5abd8228f3e0acd999747d"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/cpp-linter/cpp-linter-rs/releases/download/cpp-linter/v2.0.0/cpp-linter-x86_64-pc-windows-msvc.zip",
+      "sha256": "878cb4c154be073d1a797c784b15ae41e3d8bd89ca93362ae5854687bcd1429c",
+      "size": 4666046,
+      "format": "zip",
+      "releaseTag": "cpp-linter/v2.0.0",
+      "binaries": {
+        "cpp-linter.exe": {
+          "path": "cpp-linter.exe",
+          "sha256": "079c6ed38bb768e48d5ef595acb1b723b2f07d14a1ebe603069f39536fe28444"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/cpp-linter/cpp-linter-rs/releases/download/cpp-linter/v2.0.0/cpp-linter-aarch64-pc-windows-msvc.zip",
+      "sha256": "e632f18a29c10e76b9b3565dd840067e93ea40595647bd033d11500da0de563d",
+      "size": 4430168,
+      "format": "zip",
+      "releaseTag": "cpp-linter/v2.0.0",
+      "binaries": {
+        "cpp-linter.exe": {
+          "path": "cpp-linter.exe",
+          "sha256": "0099e1e90cdd141c9ef78ac3d1f76776b62486d703312c834c59aa4f0a018ffb"
+        }
+      }
+    }
+  }
+}
