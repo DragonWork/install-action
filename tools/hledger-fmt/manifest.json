@@ -1,58 +1,71 @@
 {
   "schema": 1,
   "name": "hledger-fmt",
-  "version": "0.3.9",
+  "version": "0.3.10",
   "repository": "mondeja/hledger-fmt",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/mondeja/hledger-fmt/releases/download/v0.3.9/hledger-fmt-x86_64-unknown-linux-gnu.tar.gz",
-      "releaseTag": "v0.3.9",
-      "sha256": "1aa2723fa264e74c3ef34aa615c40bf56e9da9f0fb6f9cd68c57a9290ef07078",
-      "size": 138986,
+      "url": "https://github.com/mondeja/hledger-fmt/releases/download/v0.3.10/hledger-fmt-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "0683f47f24a94a8c8c08bc8f65fc0641a9966cbd665bc262f8165ea0925f61e9",
+      "size": 409671,
       "format": "tar.gz",
+      "releaseTag": "v0.3.10",
       "binaries": {
         "hledger-fmt": {
           "path": "hledger-fmt",
-          "sha256": "04702566411dda8b81b878e572ba40ef81005c901598ca2f33ae8c3d11c329a9"
+          "sha256": "3afbd9c91304cac97c37a32dfa5cc9015b9f51a54a291b383f733cdd320c5a44"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/mondeja/hledger-fmt/releases/download/v0.3.10/hledger-fmt-arm64-unknown-linux-gnu.tar.gz",
+      "sha256": "8bb92293513b97ab202457dcdfc7077569893d957d057a61a7d7a378360d63c6",
+      "size": 373469,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.10",
+      "binaries": {
+        "hledger-fmt": {
+          "path": "hledger-fmt",
+          "sha256": "957d2e20437eb65177c26639996bcea4518c5a005472a1f5efd837f8d13c2b3e"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/mondeja/hledger-fmt/releases/download/v0.3.9/hledger-fmt-x86_64-apple-darwin.tar.gz",
-      "releaseTag": "v0.3.9",
-      "sha256": "306bae3c72c738de8a92f7b75369bfbb5514d68852d07de9bbde64b5c125878a",
-      "size": 156956,
+      "url": "https://github.com/mondeja/hledger-fmt/releases/download/v0.3.10/hledger-fmt-x86_64-apple-darwin.tar.gz",
+      "sha256": "87123197c1c8cf2a40af99c961ab7b876c3559df86720247067ef5f3b41ccade",
+      "size": 402871,
       "format": "tar.gz",
+      "releaseTag": "v0.3.10",
       "binaries": {
         "hledger-fmt": {
           "path": "hledger-fmt",
-          "sha256": "f32cf1e5ecd014032d141d6b88587be3fc8ccbcd3ccf9caf187bb5ae44c576dc"
+          "sha256": "1bb2ed1055538cbebd2f304f5d27fabce5ae43a91dc8a35d10dc2de15dc6fbd9"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/mondeja/hledger-fmt/releases/download/v0.3.9/hledger-fmt-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v0.3.9",
-      "sha256": "b46502de9e430affd74afd56c97532e1f54bb8351a00159556936d64b15635b9",
-      "size": 145294,
+      "url": "https://github.com/mondeja/hledger-fmt/releases/download/v0.3.10/hledger-fmt-aarch64-apple-darwin.tar.gz",
+      "sha256": "f221eae72739a766d73e001661dcb85280ac53296c3ce3f1f137789c6b879992",
+      "size": 346911,
       "format": "tar.gz",
+      "releaseTag": "v0.3.10",
       "binaries": {
         "hledger-fmt": {
           "path": "hledger-fmt",
-          "sha256": "b1f7323931813b1e0c78a71017ee85b331c86d05a846a6c6130dbb93ce3702d4"
+          "sha256": "a03e9274d1bfc52e8fe93d21a7e6eb576529bd07a9a98ab7f8abda8c12b6dc04"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/mondeja/hledger-fmt/releases/download/v0.3.9/hledger-fmt-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v0.3.9",
-      "sha256": "3ea00cbf176ab7d0e2ec332eb2114ed36d254a1823cf2cb993fc56eb4e0b95c9",
-      "size": 151686,
+      "url": "https://github.com/mondeja/hledger-fmt/releases/download/v0.3.10/hledger-fmt-x86_64-pc-windows-msvc.zip",
+      "sha256": "e73407f329f81c731173ea0cfbc283a17848d9a4683d0b607fd93854f9ea6544",
+      "size": 442956,
       "format": "zip",
+      "releaseTag": "v0.3.10",
       "binaries": {
         "hledger-fmt.exe": {
           "path": "hledger-fmt.exe",
-          "sha256": "9b88ad33696d601ec98de4f68471006b5631d912da43b2b08380af7bf45a359c"
+          "sha256": "9b5c0cb1997bef698c4c24acb817ccc1ebf0d7a8817c50bd55e11a751642ac39"
         }
       }
     }
