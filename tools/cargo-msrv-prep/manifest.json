@@ -1,108 +1,108 @@
 {
   "schema": 1,
   "name": "cargo-msrv-prep",
-  "version": "2.1.2",
+  "version": "3.0.0",
   "repository": "clechasseur/msrv-prep",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/clechasseur/msrv-prep/releases/download/v2.1.2/cargo-msrv-prep-x86_64-unknown-linux-musl-v2.1.2.tar.gz",
-      "releaseTag": "v2.1.2",
-      "sha256": "bc8d9b6a7bb875a4be9e7a9afc3ca714178c2c7686619aae68e6fd16afeaa679",
-      "size": 1663197,
+      "url": "https://github.com/clechasseur/msrv-prep/releases/download/v3.0.0/cargo-msrv-prep-x86_64-unknown-linux-musl-v3.0.0.tar.gz",
+      "sha256": "78779f91a5ffebc8999ad81f07c6f715c669fc4f14fb0b5fc2064c440b79361b",
+      "size": 1650639,
       "format": "tar.gz",
+      "releaseTag": "v3.0.0",
       "binaries": {
         "cargo-msrv-prep": {
-          "path": "cargo-msrv-prep-x86_64-unknown-linux-musl-v2.1.2/cargo-msrv-prep",
-          "sha256": "6e738bbfb753886823ee4c911f625ba25a7b64e6a1f078d46e88a40fe2b5b7bd"
+          "path": "cargo-msrv-prep-x86_64-unknown-linux-musl-v3.0.0/cargo-msrv-prep",
+          "sha256": "4c325e8ea752ad5a8ea8b9742e59da8469eb51ad787bb1e45ce7eeb0f78d3a64"
         },
         "cargo-msrv-unprep": {
-          "path": "cargo-msrv-prep-x86_64-unknown-linux-musl-v2.1.2/cargo-msrv-unprep",
-          "sha256": "3a4b9c698d264578d2dd545991e9135ff9c781d8bd6c965cb3f16af238538576"
+          "path": "cargo-msrv-prep-x86_64-unknown-linux-musl-v3.0.0/cargo-msrv-unprep",
+          "sha256": "d0a6840208f78882e1afed5da612d5776f1650c8dae58aa090079e2504d8ddec"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/clechasseur/msrv-prep/releases/download/v2.1.2/cargo-msrv-prep-aarch64-unknown-linux-musl-v2.1.2.tar.gz",
-      "releaseTag": "v2.1.2",
-      "sha256": "3937f360ee3695e3d4d6897917b4f6517018bea2334a5aef34a053a83e14ed6e",
-      "size": 1592032,
+      "url": "https://github.com/clechasseur/msrv-prep/releases/download/v3.0.0/cargo-msrv-prep-aarch64-unknown-linux-musl-v3.0.0.tar.gz",
+      "sha256": "dbca7bfb4fffe3010b4a5bab437604d14c8f4444256dcf21eb500fe5efc28980",
+      "size": 1595096,
       "format": "tar.gz",
+      "releaseTag": "v3.0.0",
       "binaries": {
         "cargo-msrv-prep": {
-          "path": "cargo-msrv-prep-aarch64-unknown-linux-musl-v2.1.2/cargo-msrv-prep",
-          "sha256": "00514edfd2476cfedea290d3202aeae29b9bd573868a7631ee68afcf06c6d048"
+          "path": "cargo-msrv-prep-aarch64-unknown-linux-musl-v3.0.0/cargo-msrv-prep",
+          "sha256": "39f053575b4b5c33c2ecefde0fe7a2b7e47b491893e3bd38b923d80c9aa428f9"
         },
         "cargo-msrv-unprep": {
-          "path": "cargo-msrv-prep-aarch64-unknown-linux-musl-v2.1.2/cargo-msrv-unprep",
-          "sha256": "0fd6f62f611ec153079463225f053d3b051210cbe0a07ca6e26beec8e2ef6c6b"
+          "path": "cargo-msrv-prep-aarch64-unknown-linux-musl-v3.0.0/cargo-msrv-unprep",
+          "sha256": "7849b06502da027342deac45118c853424fdbfad744e72d7d9558eb0b3cc38c3"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/clechasseur/msrv-prep/releases/download/v2.1.2/cargo-msrv-prep-x86_64-apple-darwin-v2.1.2.tar.gz",
-      "releaseTag": "v2.1.2",
-      "sha256": "2a1cd7917dbb001dc6b06fbfff01c4f2d3e4b959404587f80eea35b814702772",
-      "size": 1472989,
+      "url": "https://github.com/clechasseur/msrv-prep/releases/download/v3.0.0/cargo-msrv-prep-x86_64-apple-darwin-v3.0.0.tar.gz",
+      "sha256": "939bfe985f276eb3594cd6d85b8407d6edce53828e4b44c5d8d376c3d4f26e7e",
+      "size": 1448827,
       "format": "tar.gz",
+      "releaseTag": "v3.0.0",
       "binaries": {
         "cargo-msrv-prep": {
-          "path": "cargo-msrv-prep-x86_64-apple-darwin-v2.1.2/cargo-msrv-prep",
-          "sha256": "e82dbb9bdc7cb05768def5678b21da79d401b39580c9cab5ea3bffa95ff3738f"
+          "path": "cargo-msrv-prep-x86_64-apple-darwin-v3.0.0/cargo-msrv-prep",
+          "sha256": "318904151c71a17c2c44ab9d268198a4cee077bc85f66f62dc70e0069687c235"
         },
         "cargo-msrv-unprep": {
-          "path": "cargo-msrv-prep-x86_64-apple-darwin-v2.1.2/cargo-msrv-unprep",
-          "sha256": "cee20b98bfc2c2402fc84db234819502642139e1c6c6ba9e8e81ec103a80a051"
+          "path": "cargo-msrv-prep-x86_64-apple-darwin-v3.0.0/cargo-msrv-unprep",
+          "sha256": "b0f0b19aa27b0016624d00708cf9de79f029cd0f605e30e0156a469275cc96b5"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/clechasseur/msrv-prep/releases/download/v2.1.2/cargo-msrv-prep-aarch64-apple-darwin-v2.1.2.tar.gz",
-      "releaseTag": "v2.1.2",
-      "sha256": "2a56d40f171f9f48d5d0edc6ded65f3f3655afaeb22a8294bf38011095cd8cae",
-      "size": 1411205,
+      "url": "https://github.com/clechasseur/msrv-prep/releases/download/v3.0.0/cargo-msrv-prep-aarch64-apple-darwin-v3.0.0.tar.gz",
+      "sha256": "95925f2fcf5ad6d8621c9a8ce7d5981ac455124d8b95fd30d96db4e18edcdd5d",
+      "size": 1393038,
       "format": "tar.gz",
+      "releaseTag": "v3.0.0",
       "binaries": {
         "cargo-msrv-prep": {
-          "path": "cargo-msrv-prep-aarch64-apple-darwin-v2.1.2/cargo-msrv-prep",
-          "sha256": "d5202b17dff1657cb8c21327564d5fce81d1642347ee8daebc082c21788986c2"
+          "path": "cargo-msrv-prep-aarch64-apple-darwin-v3.0.0/cargo-msrv-prep",
+          "sha256": "8a9268e9283c75ebb9db6ff8737420101baf12d4e61d1ba84bff4cb3559610bc"
         },
         "cargo-msrv-unprep": {
-          "path": "cargo-msrv-prep-aarch64-apple-darwin-v2.1.2/cargo-msrv-unprep",
-          "sha256": "6083d7c2efd87cc7bf314e74f917e040d8fcc725812a5e5963093dc0f24eed35"
+          "path": "cargo-msrv-prep-aarch64-apple-darwin-v3.0.0/cargo-msrv-unprep",
+          "sha256": "345117bd27dac05ee91761ab4340af30d1cea701c86009ec515ccba7c7804358"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/clechasseur/msrv-prep/releases/download/v2.1.2/cargo-msrv-prep-x86_64-pc-windows-msvc-v2.1.2.zip",
-      "releaseTag": "v2.1.2",
-      "sha256": "8949d55e58eece8b8ee3b925e13815c14779e8a7474eb09f62ee2cff96678e0a",
-      "size": 1138400,
+      "url": "https://github.com/clechasseur/msrv-prep/releases/download/v3.0.0/cargo-msrv-prep-x86_64-pc-windows-msvc-v3.0.0.zip",
+      "sha256": "c9b0bf7482c7f177e03f71259d6ecb0f65478dd9b461c36f0fd1cbe4749ea695",
+      "size": 1169039,
       "format": "zip",
+      "releaseTag": "v3.0.0",
       "binaries": {
         "cargo-msrv-prep.exe": {
-          "path": "cargo-msrv-prep-x86_64-pc-windows-msvc-v2.1.2/cargo-msrv-prep.exe",
-          "sha256": "43afda9fdbd8d31da5f7e0464828774ef07658b832cbc950091dc10a501eba93"
+          "path": "cargo-msrv-prep-x86_64-pc-windows-msvc-v3.0.0/cargo-msrv-prep.exe",
+          "sha256": "ef4d71b5f68e4d41dcd2309ca52b2d9cd04a465e3b5eaf0dd5041ded2a500845"
         },
         "cargo-msrv-unprep.exe": {
-          "path": "cargo-msrv-prep-x86_64-pc-windows-msvc-v2.1.2/cargo-msrv-unprep.exe",
-          "sha256": "220e8de58bb4a50a440791ecf125b0f24194963e059bf59ec26bb6a8f584f95f"
+          "path": "cargo-msrv-prep-x86_64-pc-windows-msvc-v3.0.0/cargo-msrv-unprep.exe",
+          "sha256": "2ef09902d8e214d222c5d4b6781e356437c2268bb53c44a3fbb98fd0b0daddbf"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/clechasseur/msrv-prep/releases/download/v2.1.2/cargo-msrv-prep-aarch64-pc-windows-msvc-v2.1.2.zip",
-      "releaseTag": "v2.1.2",
-      "sha256": "3247e8b97cc8285df8c57512fa43f2e2dbcfb2add1ca249ed9f593af620516a5",
-      "size": 1071676,
+      "url": "https://github.com/clechasseur/msrv-prep/releases/download/v3.0.0/cargo-msrv-prep-aarch64-pc-windows-msvc-v3.0.0.zip",
+      "sha256": "86351cb5a1ea2fd95d4e8d7443f618d9ba07ccd72f698ed61fc7135616abe5a6",
+      "size": 1108263,
       "format": "zip",
+      "releaseTag": "v3.0.0",
       "binaries": {
         "cargo-msrv-prep.exe": {
-          "path": "cargo-msrv-prep-aarch64-pc-windows-msvc-v2.1.2/cargo-msrv-prep.exe",
-          "sha256": "b1e922312c3d137ecff671d7c70738193209f4487ad3583dda5e2a77d0a35515"
+          "path": "cargo-msrv-prep-aarch64-pc-windows-msvc-v3.0.0/cargo-msrv-prep.exe",
+          "sha256": "93732fc7536b80d3bb7ee12d850c29845a405359dd764deef9670c1ffe472a83"
         },
         "cargo-msrv-unprep.exe": {
-          "path": "cargo-msrv-prep-aarch64-pc-windows-msvc-v2.1.2/cargo-msrv-unprep.exe",
-          "sha256": "2fca70a2b00135fb703fe77f8d3a57ac88de1fb3714f358a7c71c98404c07a75"
+          "path": "cargo-msrv-prep-aarch64-pc-windows-msvc-v3.0.0/cargo-msrv-unprep.exe",
+          "sha256": "e02db21687815192dc797f76417b3b2b6829f83821e71dceab2ca16331cffad6"
         }
       }
     }
