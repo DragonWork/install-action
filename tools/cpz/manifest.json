@@ -1,32 +1,84 @@
 {
   "schema": 1,
   "name": "cpz",
-  "version": "3.2.1",
+  "version": "3.3.0",
   "repository": "SUPERCILEX/fuc",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/x86_64-pc-windows-msvc-cpz.exe",
-      "releaseTag": "3.2.1",
-      "sha256": "68494198f85d9991d50d1a61f300589985e4e4c1e030a2790995ea8136ec59e8",
-      "size": 459264,
+    "linux-x64": {
+      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/x86_64-unknown-linux-musl-cpz",
+      "sha256": "dd893a83063f6445f3f0e1cbafb1dea3091ab391a1a3a4d17d1efdc311adeaaa",
+      "size": 543128,
       "format": "binary",
+      "releaseTag": "3.3.0",
+      "binaries": {
+        "cpz": {
+          "path": "x86_64-unknown-linux-musl-cpz",
+          "sha256": "dd893a83063f6445f3f0e1cbafb1dea3091ab391a1a3a4d17d1efdc311adeaaa"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/aarch64-unknown-linux-gnu-cpz",
+      "sha256": "9fdf05a1d1983f64906f2cdd430a26d979fdcd67772c2604ca248a642456a923",
+      "size": 685048,
+      "format": "binary",
+      "releaseTag": "3.3.0",
+      "binaries": {
+        "cpz": {
+          "path": "aarch64-unknown-linux-gnu-cpz",
+          "sha256": "9fdf05a1d1983f64906f2cdd430a26d979fdcd67772c2604ca248a642456a923"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/x86_64-apple-darwin-cpz",
+      "sha256": "ace81db07511b59d4e7747d91b4d4460b873105402aae76d07408d74b5abe256",
+      "size": 440144,
+      "format": "binary",
+      "releaseTag": "3.3.0",
+      "binaries": {
+        "cpz": {
+          "path": "x86_64-apple-darwin-cpz",
+          "sha256": "ace81db07511b59d4e7747d91b4d4460b873105402aae76d07408d74b5abe256"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/aarch64-apple-darwin-cpz",
+      "sha256": "a205a302a8cbdc76003bbcd84f865a92c0b7d1486d0897b25dea42bedf7340db",
+      "size": 385536,
+      "format": "binary",
+      "releaseTag": "3.3.0",
+      "binaries": {
+        "cpz": {
+          "path": "aarch64-apple-darwin-cpz",
+          "sha256": "a205a302a8cbdc76003bbcd84f865a92c0b7d1486d0897b25dea42bedf7340db"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/x86_64-pc-windows-msvc-cpz.exe",
+      "sha256": "48dbcd4b4e9162a5bdcb3fb7f60ae16164fddad032fc4ec9cbfcc5fcbac69738",
+      "size": 464384,
+      "format": "binary",
+      "releaseTag": "3.3.0",
       "binaries": {
         "cpz.exe": {
           "path": "x86_64-pc-windows-msvc-cpz.exe",
-          "sha256": "68494198f85d9991d50d1a61f300589985e4e4c1e030a2790995ea8136ec59e8"
+          "sha256": "48dbcd4b4e9162a5bdcb3fb7f60ae16164fddad032fc4ec9cbfcc5fcbac69738"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/aarch64-pc-windows-msvc-cpz.exe",
-      "releaseTag": "3.2.1",
-      "sha256": "7f0e662bdc5674bd16757be4bc5105ea059812f7591ae0aad4863f66a15ee88c",
-      "size": 394752,
+      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/aarch64-pc-windows-msvc-cpz.exe",
+      "sha256": "a3443456cc2cbf8d4cf04525b3eba36ae3280802f1787d34fef33fdbb6307eba",
+      "size": 395264,
       "format": "binary",
+      "releaseTag": "3.3.0",
       "binaries": {
         "cpz.exe": {
           "path": "aarch64-pc-windows-msvc-cpz.exe",
-          "sha256": "7f0e662bdc5674bd16757be4bc5105ea059812f7591ae0aad4863f66a15ee88c"
+          "sha256": "a3443456cc2cbf8d4cf04525b3eba36ae3280802f1787d34fef33fdbb6307eba"
         }
       }
     }
