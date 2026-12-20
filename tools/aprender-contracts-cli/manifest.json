@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "name": "aprender-contracts-cli",
+  "version": "0.82.0",
+  "repository": "paiml/aprender",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/paiml/aprender/releases/download/v0.82.0/pv-v0.82.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "a8103699d38f0940fba9f6c073bd71b736235ab074ef8f51a446fc6d42cbbd97",
+      "size": 7724264,
+      "format": "tar.gz",
+      "releaseTag": "v0.82.0",
+      "binaries": {
+        "pv": {
+          "path": "pv-v0.82.0-x86_64-unknown-linux-musl/pv",
+          "sha256": "e7966af4808424cac87eb40624adc44ea1d10e7288c8a6d195b9da18cd6e9da2"
+        },
+        "pv-readme": {
+          "path": "pv-v0.82.0-x86_64-unknown-linux-musl/pv-readme",
+          "sha256": "b695b759ce72c034ac756913401da2ef9855ec7850cbb1bee4964b20c110876d"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/paiml/aprender/releases/download/v0.82.0/pv-v0.82.0-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "cab387c6b81542c802184064b9c138a31f183ea607920f84d3053a113b8812a6",
+      "size": 6853211,
+      "format": "tar.gz",
+      "releaseTag": "v0.82.0",
+      "binaries": {
+        "pv": {
+          "path": "pv-v0.82.0-aarch64-unknown-linux-musl/pv",
+          "sha256": "795b93722727070427a7cc42df7fab1a1803b244b8825db563f7e5aae4d2fe0f"
+        },
+        "pv-readme": {
+          "path": "pv-v0.82.0-aarch64-unknown-linux-musl/pv-readme",
+          "sha256": "29be9db592715ad155e4ba6f3cbac792c678a1c3a3ab3df3f67c635001821429"
+        }
+      }
+    }
+  }
+}
