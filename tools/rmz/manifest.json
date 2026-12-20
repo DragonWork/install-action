@@ -1,87 +1,86 @@
 {
   "schema": 1,
   "name": "rmz",
-  "version": "3.2.1",
+  "version": "3.3.0",
   "repository": "SUPERCILEX/fuc",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/x86_64-unknown-linux-musl-rmz",
-      "sha256": "a1ae41c04e4e748bec0eac840adbf6c4196b8162f4b00b50c6d971b47b0c5131",
-      "size": 502136,
+      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/x86_64-unknown-linux-musl-rmz",
+      "sha256": "a36a021b53df5a775a5bbab048f8d31d164f317be0ce86551328d46374c9fe58",
+      "size": 506232,
       "format": "binary",
-      "releaseTag": "3.2.1",
+      "releaseTag": "3.3.0",
       "binaries": {
         "rmz": {
           "path": "x86_64-unknown-linux-musl-rmz",
-          "sha256": "a1ae41c04e4e748bec0eac840adbf6c4196b8162f4b00b50c6d971b47b0c5131"
+          "sha256": "a36a021b53df5a775a5bbab048f8d31d164f317be0ce86551328d46374c9fe58"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/aarch64-unknown-linux-gnu-rmz",
-      "sha256": "62059f80a71715d6c4197c0729f157a9c1bbe537a5bdfa830397c47b3ae1ed74",
-      "size": 652256,
+      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/aarch64-unknown-linux-gnu-rmz",
+      "sha256": "70425301eafc02aca3fcdfe51ca50d5b64df5aa28393186993d738e972b21f1f",
+      "size": 656336,
       "format": "binary",
-      "releaseTag": "3.2.1",
+      "releaseTag": "3.3.0",
       "binaries": {
         "rmz": {
           "path": "aarch64-unknown-linux-gnu-rmz",
-          "sha256": "62059f80a71715d6c4197c0729f157a9c1bbe537a5bdfa830397c47b3ae1ed74"
+          "sha256": "70425301eafc02aca3fcdfe51ca50d5b64df5aa28393186993d738e972b21f1f"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/x86_64-apple-darwin-rmz",
-      "sha256": "e623855cd14835cf29a30aeac3b0f4450c0bd37b6ba0b8ef811c78a4a8e0d784",
-      "size": 406616,
+      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/x86_64-apple-darwin-rmz",
+      "sha256": "6da200e8c38f25ee1f53b3d7e6d51c00f2133e40d0e448ea77ddb8bd8b9fe63b",
+      "size": 406568,
       "format": "binary",
-      "releaseTag": "3.2.1",
+      "releaseTag": "3.3.0",
       "binaries": {
         "rmz": {
           "path": "x86_64-apple-darwin-rmz",
-          "sha256": "e623855cd14835cf29a30aeac3b0f4450c0bd37b6ba0b8ef811c78a4a8e0d784"
+          "sha256": "6da200e8c38f25ee1f53b3d7e6d51c00f2133e40d0e448ea77ddb8bd8b9fe63b"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/aarch64-apple-darwin-rmz",
-      "sha256": "da01fabf7169daab1b115175fe816731a76f281291bd084a859e4266eec3970c",
-      "size": 368368,
+      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/aarch64-apple-darwin-rmz",
+      "sha256": "39e439f52feeb339a6d15ba7fd33b91b6f104b006454f0dc6c9bdd22b353312a",
+      "size": 368320,
       "format": "binary",
-      "releaseTag": "3.2.1",
+      "releaseTag": "3.3.0",
       "binaries": {
         "rmz": {
           "path": "aarch64-apple-darwin-rmz",
-          "sha256": "da01fabf7169daab1b115175fe816731a76f281291bd084a859e4266eec3970c"
+          "sha256": "39e439f52feeb339a6d15ba7fd33b91b6f104b006454f0dc6c9bdd22b353312a"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/x86_64-pc-windows-msvc-rmz.exe",
-      "sha256": "1469ff8e3a94ba7b927dcc1a8d85ec3cd6049f803c54abd60e3d2ecfa35bd862",
-      "size": 430080,
+      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/x86_64-pc-windows-msvc-rmz.exe",
+      "sha256": "d06186e0790226e66e97f1576d2a13205c17b0124f3032733f2f56bc8b2d340a",
+      "size": 434688,
       "format": "binary",
-      "releaseTag": "3.2.1",
+      "releaseTag": "3.3.0",
       "binaries": {
         "rmz.exe": {
           "path": "x86_64-pc-windows-msvc-rmz.exe",
-          "sha256": "1469ff8e3a94ba7b927dcc1a8d85ec3cd6049f803c54abd60e3d2ecfa35bd862"
+          "sha256": "d06186e0790226e66e97f1576d2a13205c17b0124f3032733f2f56bc8b2d340a"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/aarch64-pc-windows-msvc-rmz.exe",
-      "sha256": "d69b82888b72d276c6ba5b6c168cbe6cdd5f7a8ccfdced6ef70c64973a43271a",
+      "url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/aarch64-pc-windows-msvc-rmz.exe",
+      "sha256": "13098136457eeef3ae1fdbb54c5375c8fd06a393c416d45b2d515bb059c32b8a",
       "size": 369152,
       "format": "binary",
-      "releaseTag": "3.2.1",
+      "releaseTag": "3.3.0",
       "binaries": {
         "rmz.exe": {
           "path": "aarch64-pc-windows-msvc-rmz.exe",
-          "sha256": "d69b82888b72d276c6ba5b6c168cbe6cdd5f7a8ccfdced6ef70c64973a43271a"
+          "sha256": "13098136457eeef3ae1fdbb54c5375c8fd06a393c416d45b2d515bb059c32b8a"
         }
       }
     }
-  },
-  "revision": 1
+  }
 }
