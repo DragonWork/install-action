@@ -1,32 +1,84 @@
 {
   "schema": 1,
   "name": "tagref",
-  "version": "1.14.0",
+  "version": "1.14.1",
   "repository": "stepchowfun/tagref",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/stepchowfun/tagref/releases/download/v1.14.0/tagref-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "v1.14.0",
-      "sha256": "df2c395fe092a1c8806bb20fbc6dba16e6e737502e14d340152d2a1aed69994d",
-      "size": 3079680,
+    "linux-x64": {
+      "url": "https://github.com/stepchowfun/tagref/releases/download/v1.14.1/tagref-x86_64-unknown-linux-musl",
+      "sha256": "710a59b9bfa2236faae1ae9e8bd935f16a7c347f5b1605af3381d37d4f79b419",
+      "size": 4386344,
       "format": "binary",
+      "releaseTag": "v1.14.1",
+      "binaries": {
+        "tagref": {
+          "path": "tagref-x86_64-unknown-linux-musl",
+          "sha256": "710a59b9bfa2236faae1ae9e8bd935f16a7c347f5b1605af3381d37d4f79b419"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/stepchowfun/tagref/releases/download/v1.14.1/tagref-aarch64-unknown-linux-musl",
+      "sha256": "0bb82b4e70af56b9d68b434f668f53538d676a72b4522aab7e249362ef40c6b9",
+      "size": 4036408,
+      "format": "binary",
+      "releaseTag": "v1.14.1",
+      "binaries": {
+        "tagref": {
+          "path": "tagref-aarch64-unknown-linux-musl",
+          "sha256": "0bb82b4e70af56b9d68b434f668f53538d676a72b4522aab7e249362ef40c6b9"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/stepchowfun/tagref/releases/download/v1.14.1/tagref-x86_64-apple-darwin",
+      "sha256": "79e319eed800041aa51b5b08efd984e7946e44fb1a40435367a7d03ab6a1887a",
+      "size": 3679584,
+      "format": "binary",
+      "releaseTag": "v1.14.1",
+      "binaries": {
+        "tagref": {
+          "path": "tagref-x86_64-apple-darwin",
+          "sha256": "79e319eed800041aa51b5b08efd984e7946e44fb1a40435367a7d03ab6a1887a"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/stepchowfun/tagref/releases/download/v1.14.1/tagref-aarch64-apple-darwin",
+      "sha256": "5fe494540ddce3c06666f17d97acc15180d2cd1da2f241304abb9ff8d66e2885",
+      "size": 3540976,
+      "format": "binary",
+      "releaseTag": "v1.14.1",
+      "binaries": {
+        "tagref": {
+          "path": "tagref-aarch64-apple-darwin",
+          "sha256": "5fe494540ddce3c06666f17d97acc15180d2cd1da2f241304abb9ff8d66e2885"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/stepchowfun/tagref/releases/download/v1.14.1/tagref-x86_64-pc-windows-msvc.exe",
+      "sha256": "7595ce2c1ee2968ede15d6d2411affcf45fc8fa746b2433732aeb0e9e5bb6ec9",
+      "size": 3103744,
+      "format": "binary",
+      "releaseTag": "v1.14.1",
       "binaries": {
         "tagref.exe": {
           "path": "tagref-x86_64-pc-windows-msvc.exe",
-          "sha256": "df2c395fe092a1c8806bb20fbc6dba16e6e737502e14d340152d2a1aed69994d"
+          "sha256": "7595ce2c1ee2968ede15d6d2411affcf45fc8fa746b2433732aeb0e9e5bb6ec9"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/stepchowfun/tagref/releases/download/v1.14.0/tagref-aarch64-pc-windows-msvc.exe",
-      "releaseTag": "v1.14.0",
-      "sha256": "4b2b34b36d53ca10b20e5149535e92e7bb50ac44cdcad8ced270f1d548bf22e5",
-      "size": 2659840,
+      "url": "https://github.com/stepchowfun/tagref/releases/download/v1.14.1/tagref-aarch64-pc-windows-msvc.exe",
+      "sha256": "ac9a32e2c6e41bf0898d596f1fd98d59e11112440141f58f703ff1e7a6bc7ee9",
+      "size": 2684416,
       "format": "binary",
+      "releaseTag": "v1.14.1",
       "binaries": {
         "tagref.exe": {
           "path": "tagref-aarch64-pc-windows-msvc.exe",
-          "sha256": "4b2b34b36d53ca10b20e5149535e92e7bb50ac44cdcad8ced270f1d548bf22e5"
+          "sha256": "ac9a32e2c6e41bf0898d596f1fd98d59e11112440141f58f703ff1e7a6bc7ee9"
         }
       }
     }
