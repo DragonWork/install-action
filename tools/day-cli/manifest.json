@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "day-cli",
-  "version": "0.8.6",
+  "version": "0.8.7",
   "repository": "daybrite/day",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/daybrite/day/releases/download/v0.8.6/day-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "2f62863784e46678ec84f9d40826de49a91e60b1e1f1f28692c4493023b0a05b",
-      "size": 7990456,
+      "url": "https://github.com/daybrite/day/releases/download/v0.8.7/day-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "1fd85347d04e57d347e9f88f18e638f75c8932a1a01a1a1b9af75f2227eaad40",
+      "size": 7990041,
       "format": "tar.gz",
-      "releaseTag": "v0.8.6",
+      "releaseTag": "v0.8.7",
       "binaries": {
         "day": {
           "path": "day",
-          "sha256": "4ff4ba7f85689db43803b476bfea1db0ba6283488caff95bd7609568c46c875b"
+          "sha256": "aef241711deb6acf69b5dfe438eca263f83bd946677164664b30e35643cbe396"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/daybrite/day/releases/download/v0.8.6/day-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "b60ab315e49259c71d78846d96fb3cd48e339b7acecee25b93f7d0572e2f2f6e",
-      "size": 7339096,
+      "url": "https://github.com/daybrite/day/releases/download/v0.8.7/day-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "af7ec7e73930e3411d59b2d3b7165febc34d51f1a8321e2da2eb1dea666833f7",
+      "size": 7335141,
       "format": "tar.gz",
-      "releaseTag": "v0.8.6",
+      "releaseTag": "v0.8.7",
       "binaries": {
         "day": {
           "path": "day",
-          "sha256": "7ea91a28e81372afafa1dbaac6d4139b14fc3f3202dce006a32c611a0e3a1da9"
+          "sha256": "a3de2bbea33cea33dff9e68df9c1c158133e7cb0f73cef0802014088147a782d"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/daybrite/day/releases/download/v0.8.6/day-x86_64-apple-darwin.tar.gz",
-      "sha256": "185d33cecc9b1360b1797da035e72f8a52a9c056001f67631a90dee1e1aa721e",
-      "size": 7978037,
+      "url": "https://github.com/daybrite/day/releases/download/v0.8.7/day-x86_64-apple-darwin.tar.gz",
+      "sha256": "96caba29af0a43d38e3050b304d9ad9846bdc015da361b055baa3f5b3bcfea28",
+      "size": 7977919,
       "format": "tar.gz",
-      "releaseTag": "v0.8.6",
+      "releaseTag": "v0.8.7",
       "binaries": {
         "day": {
           "path": "day",
-          "sha256": "240b6b698a4b26892bba959a80d6f2ca02b949557f1a697dea258fdf58381173"
+          "sha256": "41b9dbca698df12bbebc9137b8c86aa97366969e1546417aeaad5e023cf007d8"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/daybrite/day/releases/download/v0.8.6/day-aarch64-apple-darwin.tar.gz",
-      "sha256": "e91b901c238ae9279fd6c8ff86f40303c981a3caed454471af7c04042bc33707",
-      "size": 7242098,
+      "url": "https://github.com/daybrite/day/releases/download/v0.8.7/day-aarch64-apple-darwin.tar.gz",
+      "sha256": "aae2b2b73754f787c6750664da7f2b512e39b3a458bb8fd50c9f4c998824de3a",
+      "size": 7242705,
       "format": "tar.gz",
-      "releaseTag": "v0.8.6",
+      "releaseTag": "v0.8.7",
       "binaries": {
         "day": {
           "path": "day",
-          "sha256": "9b6a6b779c8a5759732e64ffb1c99a6d65938844347a86420bc989d746cb5efe"
+          "sha256": "041c7d200911dff095e301567d31762482210a56b9e67897d6b6e70a470b28ed"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/daybrite/day/releases/download/v0.8.6/day-x86_64-pc-windows-msvc.zip",
-      "sha256": "79173be4bf79af0f74c0c104a179ac31175463c5c1921429f84e8a54bb875ebd",
-      "size": 7905001,
+      "url": "https://github.com/daybrite/day/releases/download/v0.8.7/day-x86_64-pc-windows-msvc.zip",
+      "sha256": "007be40b12b5d13b47095028851b15636a4607a0767553cb60c6b72738f7e15f",
+      "size": 7904006,
       "format": "zip",
-      "releaseTag": "v0.8.6",
+      "releaseTag": "v0.8.7",
       "binaries": {
         "day.exe": {
           "path": "day.exe",
-          "sha256": "4a1f980be87a381a1dbc49e5f693cf085cf4765634b4b14c6cf33d70aa0906ec"
+          "sha256": "6204f3ad60f30d658f6442a1a7c2a2950705cbc54d170e50deb9187b78eb6366"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/daybrite/day/releases/download/v0.8.6/day-aarch64-pc-windows-msvc.zip",
-      "sha256": "009d6dd61b7da3ea5ddd0686fe61328f20128a9534cbb5801012ff1580bdfc85",
-      "size": 7214714,
+      "url": "https://github.com/daybrite/day/releases/download/v0.8.7/day-aarch64-pc-windows-msvc.zip",
+      "sha256": "cd7ceed8951673011e56eb3a0e4494bde20aae74c951dad14a5e585b3e72ac9b",
+      "size": 7218530,
       "format": "zip",
-      "releaseTag": "v0.8.6",
+      "releaseTag": "v0.8.7",
       "binaries": {
         "day.exe": {
           "path": "day.exe",
-          "sha256": "cc31d2103ab7d02b0886754c0060509163df83691aa5d1bc4c5ae35913b1e3fe"
+          "sha256": "5683dd6e738bab1429cce442db02d3411e58c5cd46ff75892395970d7dd02fa8"
         }
       }
     }
