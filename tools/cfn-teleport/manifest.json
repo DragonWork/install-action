@@ -1,45 +1,45 @@
 {
   "schema": 1,
   "name": "cfn-teleport",
-  "version": "0.52.12",
+  "version": "0.52.13",
   "repository": "udondan/cfn-teleport",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/udondan/cfn-teleport/releases/download/v0.52.12/cfn-teleport-x86_64-unknown-linux-musl-v0.52.12.tar.gz",
-      "sha256": "c41af778efe3310d273aa211f6761e24519476e09f57a34631d8e812ff185146",
-      "size": 7096944,
+      "url": "https://github.com/udondan/cfn-teleport/releases/download/v0.52.13/cfn-teleport-x86_64-unknown-linux-musl-v0.52.13.tar.gz",
+      "sha256": "5f716443e45ee647f594259242c5e91a64d3be2684ba7792f683b4c53a39b338",
+      "size": 7388939,
       "format": "tar.gz",
-      "releaseTag": "v0.52.12",
+      "releaseTag": "v0.52.13",
       "binaries": {
         "cfn-teleport": {
           "path": "cfn-teleport",
-          "sha256": "a1ad8b97260ac898798c1a27822e9acdb1017c056319705b9572fc80748d10c1"
+          "sha256": "1c0a4fbabef22f9fc814dcccf7454229f8d475e17407d286f24509d1b36a7f94"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/udondan/cfn-teleport/releases/download/v0.52.12/cfn-teleport-aarch64-unknown-linux-musl-v0.52.12.tar.gz",
-      "sha256": "1a9cd90c480a77c0880b5805620b5022c2890341860da430d8c85dd87bc0152e",
-      "size": 6878846,
+      "url": "https://github.com/udondan/cfn-teleport/releases/download/v0.52.13/cfn-teleport-aarch64-unknown-linux-musl-v0.52.13.tar.gz",
+      "sha256": "a917090871ff69de56fc7a60fb5306c953042fe4e1d6e41dba5609e24aaf24f7",
+      "size": 7163923,
       "format": "tar.gz",
-      "releaseTag": "v0.52.12",
+      "releaseTag": "v0.52.13",
       "binaries": {
         "cfn-teleport": {
           "path": "cfn-teleport",
-          "sha256": "df5535c738f5aa82e4f3bb5a0465bd1df79fa2e6d77f445c39c40fb225ddb080"
+          "sha256": "e1d9c6ad49d65910c474e403e0576373c9829a1475614fe98a0a05ae6c8ea793"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/udondan/cfn-teleport/releases/download/v0.52.12/cfn-teleport-x86_64-pc-windows-msvc-v0.52.12.exe",
-      "sha256": "6314900b093b6c34a44ce4d255dbf42474c769e300e5c2e1d6317ded5ea269a4",
-      "size": 13412864,
+      "url": "https://github.com/udondan/cfn-teleport/releases/download/v0.52.13/cfn-teleport-x86_64-pc-windows-msvc-v0.52.13.exe",
+      "sha256": "9c031091b86055abb7116a625c1dd57be8e9a2cdd435e51c2bacd988fdd80a65",
+      "size": 13845504,
       "format": "binary",
-      "releaseTag": "v0.52.12",
+      "releaseTag": "v0.52.13",
       "binaries": {
         "cfn-teleport.exe": {
-          "path": "cfn-teleport-x86_64-pc-windows-msvc-v0.52.12.exe",
-          "sha256": "6314900b093b6c34a44ce4d255dbf42474c769e300e5c2e1d6317ded5ea269a4"
+          "path": "cfn-teleport-x86_64-pc-windows-msvc-v0.52.13.exe",
+          "sha256": "9c031091b86055abb7116a625c1dd57be8e9a2cdd435e51c2bacd988fdd80a65"
         }
       }
     }
