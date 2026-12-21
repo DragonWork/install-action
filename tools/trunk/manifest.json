@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "trunk",
-  "version": "0.22.2",
+  "version": "0.22.3",
   "repository": "trunk-rs/trunk",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "4a90216d93c553f3d8b7401fce0dee588e0fb1eb1c6a379ebac81fabe820f25b",
-      "size": 11941472,
+      "url": "https://github.com/trunk-rs/trunk/releases/download/v0.22.3/trunk-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "8c2ace46d7aac385096fee7e6905047a6b449b7917031f2b91e9a1caf437b827",
+      "size": 12292833,
       "format": "tar.gz",
-      "releaseTag": "v0.22.2",
+      "releaseTag": "v0.22.3",
       "binaries": {
         "trunk": {
           "path": "trunk",
-          "sha256": "e9f7806ff4f7c5f51323d982ac0b3110fc760bbabe77b9fb5b506d09b28e48c2"
+          "sha256": "8ecbf95ef58c54d77a223cb789a9d61ec273bca502bf45714215fbf370a46033"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "3485963cc854763d098a9702b5c98834fa7bfed7240a457ef00a5612b403c9e1",
-      "size": 11287677,
+      "url": "https://github.com/trunk-rs/trunk/releases/download/v0.22.3/trunk-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "019e6cf750622bdf6c3e56da1d0913ac63cf0a303a532aa46ad9d61c1b9252a0",
+      "size": 11572412,
       "format": "tar.gz",
-      "releaseTag": "v0.22.2",
+      "releaseTag": "v0.22.3",
       "binaries": {
         "trunk": {
           "path": "trunk",
-          "sha256": "a9ec51615afadfe61f8e9fbe68ff52359bc9595c9a4e970194d6ad69534e53d0"
+          "sha256": "03fbbefcc0d67fdffd0cdec7e4a6c4252bfb12ba47cd0ae6abc744419b694b3d"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-x86_64-apple-darwin.tar.gz",
-      "sha256": "2d8fadad6f9ef3fd363474f6eaeb0bb3b92a3e17f4e4c06fa1b786184189fa2e",
-      "size": 9206909,
+      "url": "https://github.com/trunk-rs/trunk/releases/download/v0.22.3/trunk-x86_64-apple-darwin.tar.gz",
+      "sha256": "0865976d89c349a3ee7bb87f4f4310dd86f7f86c106f513ba30718b5346e2576",
+      "size": 9405584,
       "format": "tar.gz",
-      "releaseTag": "v0.22.2",
+      "releaseTag": "v0.22.3",
       "binaries": {
         "trunk": {
           "path": "trunk",
-          "sha256": "45041ee7cecc1040e1fb981ce79c9672e8d3654c1576e3bd12314ecf72c9679e"
+          "sha256": "0ab7a0134fd489fd906f8362c10f3105a3d31c738e80eae4e20669ba7c75ca81"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-aarch64-apple-darwin.tar.gz",
-      "sha256": "84238ecc7def5ece23c257a392789ead196121adf4e1e7c25302a3d9c475275a",
-      "size": 8272810,
+      "url": "https://github.com/trunk-rs/trunk/releases/download/v0.22.3/trunk-aarch64-apple-darwin.tar.gz",
+      "sha256": "776623d7dc86ee370eac8314d5ff1a09a63386cedd19005f768be20df34330b6",
+      "size": 8423986,
       "format": "tar.gz",
-      "releaseTag": "v0.22.2",
+      "releaseTag": "v0.22.3",
       "binaries": {
         "trunk": {
           "path": "trunk",
-          "sha256": "f4c86850f8eb58d6aa1ce85446edfa7a86dcb6fc4043c4863d626556f2b82b82"
+          "sha256": "b2779a2c2f362ead8775f728575c2986299dd5eb745ecc7edc9c0c31122cba55"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-x86_64-pc-windows-msvc.zip",
-      "sha256": "d8bb35a396c6bc3df97ce108b945cb4b2f15f71b8be0972efd48b5e02664bcef",
-      "size": 8862880,
+      "url": "https://github.com/trunk-rs/trunk/releases/download/v0.22.3/trunk-x86_64-pc-windows-msvc.zip",
+      "sha256": "6ad38793f25fc47ca1c7c9722a944b0708a9faaa2207b1e51dc37d31476545ac",
+      "size": 9036508,
       "format": "zip",
-      "releaseTag": "v0.22.2",
+      "releaseTag": "v0.22.3",
       "binaries": {
         "trunk.exe": {
           "path": "trunk.exe",
-          "sha256": "ccbe78db3f08942ce5ed7cb9e3c4f816af1fff85effa10e9d7c637a4bb94140b"
+          "sha256": "dac255493303e97ea2360f81d485581e0b0d990103eecebe71d50426d54c615f"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-aarch64-pc-windows-msvc.zip",
-      "sha256": "ad172cb4dc22a7fb72b63e298a337fe9aacfa4cc06e7509a292b4b63ecee2fb2",
-      "size": 8256941,
+      "url": "https://github.com/trunk-rs/trunk/releases/download/v0.22.3/trunk-aarch64-pc-windows-msvc.zip",
+      "sha256": "a4d699eaac8c9308efbba94d053d717b6b0cf2aecaa125b6a36ebd0fed40342b",
+      "size": 8396047,
       "format": "zip",
-      "releaseTag": "v0.22.2",
+      "releaseTag": "v0.22.3",
       "binaries": {
         "trunk.exe": {
           "path": "trunk.exe",
-          "sha256": "e0705419f5dabbc41752ba162c9a53a4aee7b01bcd91c120147b73480554d8a0"
+          "sha256": "a79c3979b81c0f32a7becae6c4bf5a25c23ea77e4b5afce8de136cb635488cad"
         }
       }
     }
