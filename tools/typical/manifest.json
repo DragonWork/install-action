@@ -1,32 +1,84 @@
 {
   "schema": 1,
   "name": "typical",
-  "version": "0.16.0",
+  "version": "0.16.1",
   "repository": "stepchowfun/typical",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/stepchowfun/typical/releases/download/v0.16.0/typical-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "v0.16.0",
-      "sha256": "505c003c64381a38649e96631d4080f9ecfa5062ec3eceabc41aab109faef11b",
-      "size": 1593856,
+    "linux-x64": {
+      "url": "https://github.com/stepchowfun/typical/releases/download/v0.16.1/typical-x86_64-unknown-linux-musl",
+      "sha256": "0aa0527dd98f0dfdf808c7bdcecc0a65b05153d45ed6f94e12d39e2092e47443",
+      "size": 2067384,
       "format": "binary",
+      "releaseTag": "v0.16.1",
+      "binaries": {
+        "typical": {
+          "path": "typical-x86_64-unknown-linux-musl",
+          "sha256": "0aa0527dd98f0dfdf808c7bdcecc0a65b05153d45ed6f94e12d39e2092e47443"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/stepchowfun/typical/releases/download/v0.16.1/typical-aarch64-unknown-linux-musl",
+      "sha256": "62375ff75d36411ef66750d44c6fe0cffac7046bffcde0657c1879b5b7a38cd0",
+      "size": 1965464,
+      "format": "binary",
+      "releaseTag": "v0.16.1",
+      "binaries": {
+        "typical": {
+          "path": "typical-aarch64-unknown-linux-musl",
+          "sha256": "62375ff75d36411ef66750d44c6fe0cffac7046bffcde0657c1879b5b7a38cd0"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/stepchowfun/typical/releases/download/v0.16.1/typical-x86_64-apple-darwin",
+      "sha256": "5c1863adab58bf264084a4602f8b96871953e8f4ee2e4540c68538f1fd7405e1",
+      "size": 1808760,
+      "format": "binary",
+      "releaseTag": "v0.16.1",
+      "binaries": {
+        "typical": {
+          "path": "typical-x86_64-apple-darwin",
+          "sha256": "5c1863adab58bf264084a4602f8b96871953e8f4ee2e4540c68538f1fd7405e1"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/stepchowfun/typical/releases/download/v0.16.1/typical-aarch64-apple-darwin",
+      "sha256": "b0a487d5ff377d2f4e57f3730c037e6db0a86a90a21ac580c2ec13416a58742d",
+      "size": 1740480,
+      "format": "binary",
+      "releaseTag": "v0.16.1",
+      "binaries": {
+        "typical": {
+          "path": "typical-aarch64-apple-darwin",
+          "sha256": "b0a487d5ff377d2f4e57f3730c037e6db0a86a90a21ac580c2ec13416a58742d"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/stepchowfun/typical/releases/download/v0.16.1/typical-x86_64-pc-windows-msvc.exe",
+      "sha256": "054f46279af4ec71412746933b1b82cdfdf76f312eabd36f51a193b344afdfa8",
+      "size": 1598464,
+      "format": "binary",
+      "releaseTag": "v0.16.1",
       "binaries": {
         "typical.exe": {
           "path": "typical-x86_64-pc-windows-msvc.exe",
-          "sha256": "505c003c64381a38649e96631d4080f9ecfa5062ec3eceabc41aab109faef11b"
+          "sha256": "054f46279af4ec71412746933b1b82cdfdf76f312eabd36f51a193b344afdfa8"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/stepchowfun/typical/releases/download/v0.16.0/typical-aarch64-pc-windows-msvc.exe",
-      "releaseTag": "v0.16.0",
-      "sha256": "19e52336a9982b92a2ad794e0bbdcea2394530949c913b5736c966917820b9a1",
-      "size": 1373184,
+      "url": "https://github.com/stepchowfun/typical/releases/download/v0.16.1/typical-aarch64-pc-windows-msvc.exe",
+      "sha256": "042ac41ce0153312bdbf0dfa7ec2b7660408a3e29fd48f19d0d1b52af03e729b",
+      "size": 1384448,
       "format": "binary",
+      "releaseTag": "v0.16.1",
       "binaries": {
         "typical.exe": {
           "path": "typical-aarch64-pc-windows-msvc.exe",
-          "sha256": "19e52336a9982b92a2ad794e0bbdcea2394530949c913b5736c966917820b9a1"
+          "sha256": "042ac41ce0153312bdbf0dfa7ec2b7660408a3e29fd48f19d0d1b52af03e729b"
         }
       }
     }
