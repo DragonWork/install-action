@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "tidy",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "repository": "lukeed/tidy",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/lukeed/tidy/releases/download/v2.2.1/tidy-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "88dc0c236a5b414b51b667d5953b8299aa2ac7fbb6e8f5eb5b15b259a1129ad9",
-      "size": 4364304,
+      "url": "https://github.com/lukeed/tidy/releases/download/v2.2.2/tidy-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "bc64bac5b1c9cbad58a8e4697689678125f90f07345af95355a3d06ec98c377f",
+      "size": 5225573,
       "format": "tar.gz",
-      "releaseTag": "v2.2.1",
+      "releaseTag": "v2.2.2",
       "binaries": {
         "tidy": {
           "path": "tidy",
-          "sha256": "305a75773835890a06f4d459a42d26cd7925c923dc86e2706eefe8af1c79bea1"
+          "sha256": "4a2d4ba52a08a5859df3b34e10d8b6a6cf8f5be0eddd7e1952c6ce5ccd00bb13"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/lukeed/tidy/releases/download/v2.2.1/tidy-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "e0f0750bcc452b31392ef15538fe1b77c3d873f2afdfe900a2681c62e6332c00",
-      "size": 4133267,
+      "url": "https://github.com/lukeed/tidy/releases/download/v2.2.2/tidy-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "5bcb644dce9b84c8384aa542be1dc2cf5cda9f7974db5a2443b93d168ca415a1",
+      "size": 4143815,
       "format": "tar.gz",
-      "releaseTag": "v2.2.1",
+      "releaseTag": "v2.2.2",
       "binaries": {
         "tidy": {
           "path": "tidy",
-          "sha256": "1ae9239ade72e2121aa8e27113990fd01ba19feb0f738c714735567d9d5fc3a7"
+          "sha256": "c2f4d1f369dd467441155f47a1a6200c4354f767e92361af2d59596fff573cd3"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/lukeed/tidy/releases/download/v2.2.1/tidy-x86_64-apple-darwin.tar.gz",
-      "sha256": "425730c99c660f60049cc06a07be89a01a0570712278a1b89cc94232cb4309a3",
-      "size": 4240803,
+      "url": "https://github.com/lukeed/tidy/releases/download/v2.2.2/tidy-x86_64-apple-darwin.tar.gz",
+      "sha256": "51d2dad4c624c6d237b79588b692ea2507fa6d36f796ef667df5e71e4e9883c4",
+      "size": 4248924,
       "format": "tar.gz",
-      "releaseTag": "v2.2.1",
+      "releaseTag": "v2.2.2",
       "binaries": {
         "tidy": {
           "path": "tidy",
-          "sha256": "4eab2d5c69c13034d59c02b7cc9f7d8ab435dc1668eb0a5b4c17f49ffac0fa41"
+          "sha256": "10d7a54515b94ab1eeaa53c4636d6ca27b4019490dc6f1db948e4df612555f89"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/lukeed/tidy/releases/download/v2.2.1/tidy-aarch64-apple-darwin.tar.gz",
-      "sha256": "534729c2fa78c514416a29932b39cff34f1aaf6d5f09d301870c0d22f7d0535c",
-      "size": 3993872,
+      "url": "https://github.com/lukeed/tidy/releases/download/v2.2.2/tidy-aarch64-apple-darwin.tar.gz",
+      "sha256": "2a74d68fa2e1a994c8b3f28662fd89e969564cf258459e9e23878e8bbe0c7781",
+      "size": 4827031,
       "format": "tar.gz",
-      "releaseTag": "v2.2.1",
+      "releaseTag": "v2.2.2",
       "binaries": {
         "tidy": {
           "path": "tidy",
-          "sha256": "155ffbdeb08d344001ff6bda1a20ecf22745a9ed19071f2398cf0bc0217c28e3"
+          "sha256": "96abb74efd3b4baf9c366dca1e493095ecd2f8fefbf46e50f4108e355267781e"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/lukeed/tidy/releases/download/v2.2.1/tidy-x86_64-pc-windows-msvc.zip",
-      "sha256": "d032346862e3b79419270151d808376f9bbe2052529323cbbc218769ee24aaaa",
-      "size": 4228869,
+      "url": "https://github.com/lukeed/tidy/releases/download/v2.2.2/tidy-x86_64-pc-windows-msvc.zip",
+      "sha256": "ac2d4fe99f6562cc09a2ba615016a9dc74da0cf2636654884b291ce623a6cba7",
+      "size": 4239936,
       "format": "zip",
-      "releaseTag": "v2.2.1",
+      "releaseTag": "v2.2.2",
       "binaries": {
         "tidy.exe": {
           "path": "tidy.exe",
-          "sha256": "048b826533d7fa62b7fe6d545269aee67d2ad75e8313bbb4c6584cc50de5bd63"
+          "sha256": "63ea8c1d139cc4845e6393d13e440c0e764dc1b765845129add04a0448e336d7"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/lukeed/tidy/releases/download/v2.2.1/tidy-aarch64-pc-windows-msvc.zip",
-      "sha256": "25c19a5158171b123bb51a2f7435ca3c8a8cc62b09896e02aeec5c15558a0f3c",
-      "size": 4007895,
+      "url": "https://github.com/lukeed/tidy/releases/download/v2.2.2/tidy-aarch64-pc-windows-msvc.zip",
+      "sha256": "fbce286ea83676162bf5b5094b6e08a02f1080921833b4d7397814cfbca7cf55",
+      "size": 4018165,
       "format": "zip",
-      "releaseTag": "v2.2.1",
+      "releaseTag": "v2.2.2",
       "binaries": {
         "tidy.exe": {
           "path": "tidy.exe",
-          "sha256": "20bccec30d911cf4b9829223e9af511b990d064c29db49ee6795dddf1aec0045"
+          "sha256": "73e3abd2b16b8ae03af65e2013a6c3f82e104a849afebef2f6d85f135971cef7"
         }
       }
     }
