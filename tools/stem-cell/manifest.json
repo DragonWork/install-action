@@ -1,32 +1,84 @@
 {
   "schema": 1,
   "name": "stem-cell",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "repository": "stepchowfun/stem-cell",
   "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/stepchowfun/stem-cell/releases/download/v0.1.1/stem-cell-x86_64-unknown-linux-musl",
+      "sha256": "c3273a1677e7b62c6cbcdb6021721538237de6cb6a0c0162ccf37436cda64f35",
+      "size": 1111640,
+      "format": "binary",
+      "releaseTag": "v0.1.1",
+      "binaries": {
+        "stem-cell": {
+          "path": "stem-cell-x86_64-unknown-linux-musl",
+          "sha256": "c3273a1677e7b62c6cbcdb6021721538237de6cb6a0c0162ccf37436cda64f35"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/stepchowfun/stem-cell/releases/download/v0.1.1/stem-cell-aarch64-unknown-linux-musl",
+      "sha256": "dddaca5a6dd9da68adbd1c141025e3c107bb8a7189ce3b54f28fef97b5f3f869",
+      "size": 1110728,
+      "format": "binary",
+      "releaseTag": "v0.1.1",
+      "binaries": {
+        "stem-cell": {
+          "path": "stem-cell-aarch64-unknown-linux-musl",
+          "sha256": "dddaca5a6dd9da68adbd1c141025e3c107bb8a7189ce3b54f28fef97b5f3f869"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/stepchowfun/stem-cell/releases/download/v0.1.1/stem-cell-x86_64-apple-darwin",
+      "sha256": "39663efb959a3a334c1a80103b81480c0367d6759e68b3e46aeed0e2ae007ed7",
+      "size": 938576,
+      "format": "binary",
+      "releaseTag": "v0.1.1",
+      "binaries": {
+        "stem-cell": {
+          "path": "stem-cell-x86_64-apple-darwin",
+          "sha256": "39663efb959a3a334c1a80103b81480c0367d6759e68b3e46aeed0e2ae007ed7"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/stepchowfun/stem-cell/releases/download/v0.1.1/stem-cell-aarch64-apple-darwin",
+      "sha256": "ddc96721e6db4ab7b92637e3b808b1bf2999ac8f9808ef49d97f3af1ac4c1e47",
+      "size": 925360,
+      "format": "binary",
+      "releaseTag": "v0.1.1",
+      "binaries": {
+        "stem-cell": {
+          "path": "stem-cell-aarch64-apple-darwin",
+          "sha256": "ddc96721e6db4ab7b92637e3b808b1bf2999ac8f9808ef49d97f3af1ac4c1e47"
+        }
+      }
+    },
     "win32-x64": {
-      "url": "https://github.com/stepchowfun/stem-cell/releases/download/v0.1.0/stem-cell-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "v0.1.0",
-      "sha256": "cf74a6eae433dc6f2ebba101a93b5b99a8d8cca38fb3f31ce18e595c08c82fc4",
+      "url": "https://github.com/stepchowfun/stem-cell/releases/download/v0.1.1/stem-cell-x86_64-pc-windows-msvc.exe",
+      "sha256": "69ed7d8ee65b73e66f08e26625af3c5365c4974cca3937dc3ba8995e1d156a60",
       "size": 717824,
       "format": "binary",
+      "releaseTag": "v0.1.1",
       "binaries": {
         "stem-cell.exe": {
           "path": "stem-cell-x86_64-pc-windows-msvc.exe",
-          "sha256": "cf74a6eae433dc6f2ebba101a93b5b99a8d8cca38fb3f31ce18e595c08c82fc4"
+          "sha256": "69ed7d8ee65b73e66f08e26625af3c5365c4974cca3937dc3ba8995e1d156a60"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/stepchowfun/stem-cell/releases/download/v0.1.0/stem-cell-aarch64-pc-windows-msvc.exe",
-      "releaseTag": "v0.1.0",
-      "sha256": "431f1eb39542ac8ae3e5bd37839f21059cddd3fe14b0c8ee950831f33fb52a39",
-      "size": 629760,
+      "url": "https://github.com/stepchowfun/stem-cell/releases/download/v0.1.1/stem-cell-aarch64-pc-windows-msvc.exe",
+      "sha256": "9a907b65a5f8678de0938a8bc5c950cb54b5de7a9b12dcce799c3a0c51d27250",
+      "size": 641024,
       "format": "binary",
+      "releaseTag": "v0.1.1",
       "binaries": {
         "stem-cell.exe": {
           "path": "stem-cell-aarch64-pc-windows-msvc.exe",
-          "sha256": "431f1eb39542ac8ae3e5bd37839f21059cddd3fe14b0c8ee950831f33fb52a39"
+          "sha256": "9a907b65a5f8678de0938a8bc5c950cb54b5de7a9b12dcce799c3a0c51d27250"
         }
       }
     }
