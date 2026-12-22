@@ -1,45 +1,84 @@
 {
   "schema": 1,
   "name": "cargo-diet",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "repository": "the-lean-crate/cargo-diet",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/the-lean-crate/cargo-diet/releases/download/v1.4.2/cargo-diet-v1.4.2-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "ada1fd02101dbfc9544864a19248a2af8082232ec7f373794168edda816b388d",
-      "size": 1145336,
+      "url": "https://github.com/the-lean-crate/cargo-diet/releases/download/cargo-diet-v1.5.0/cargo-diet-v1.5.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "a540b8a7b2c01c358580cee63ed3c74106f91ed8ef0a74d61d874b39e12b3b9a",
+      "size": 1251863,
       "format": "tar.gz",
-      "releaseTag": "v1.4.2",
+      "releaseTag": "cargo-diet-v1.5.0",
       "binaries": {
         "cargo-diet": {
-          "path": "cargo-diet-v1.4.2-x86_64-unknown-linux-musl/cargo-diet",
-          "sha256": "7072fe69685c794b7ecbc6fd2652036710757addc16555789061c86aa5519dfe"
+          "path": "cargo-diet-v1.5.0-x86_64-unknown-linux-musl/cargo-diet",
+          "sha256": "aec4a5139e7e086be420b4bf9154302cb0d9f3fea8b10b9c6ad529d2f1503d2d"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/the-lean-crate/cargo-diet/releases/download/cargo-diet-v1.5.0/cargo-diet-v1.5.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "2a1cb3e670c00ad8bd9faba20cdb9bc60187b5f1788b1883f0e7cc46c6735226",
+      "size": 1155324,
+      "format": "tar.gz",
+      "releaseTag": "cargo-diet-v1.5.0",
+      "binaries": {
+        "cargo-diet": {
+          "path": "cargo-diet-v1.5.0-aarch64-unknown-linux-gnu/cargo-diet",
+          "sha256": "e17b2b7a1dc40aa2d7feb289232ca2de0674bbdcd51c86e8845872d6348d35ab"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/the-lean-crate/cargo-diet/releases/download/v1.4.2/cargo-diet-v1.4.2-x86_64-apple-darwin.tar.gz",
-      "sha256": "b066c849cc4ce472237d7b23d8e439c31fa587c8177d690ec3ec2e9cc847445e",
-      "size": 1014973,
+      "url": "https://github.com/the-lean-crate/cargo-diet/releases/download/cargo-diet-v1.5.0/cargo-diet-v1.5.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "0f09d22291e5ded9f34808183c29da2a238608028cf03b30c2d42ff76d281e7c",
+      "size": 1164697,
       "format": "tar.gz",
-      "releaseTag": "v1.4.2",
+      "releaseTag": "cargo-diet-v1.5.0",
       "binaries": {
         "cargo-diet": {
-          "path": "cargo-diet-v1.4.2-x86_64-apple-darwin/cargo-diet",
-          "sha256": "16458e97fe12c82c371f481686b7b3e8a52479fb3510e299b1caa93df375f265"
+          "path": "cargo-diet-v1.5.0-x86_64-apple-darwin/cargo-diet",
+          "sha256": "61da24aed3102b03c5d64ba1e7b76bbb2726e61d9480113419b1ba0f3e801f56"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/the-lean-crate/cargo-diet/releases/download/cargo-diet-v1.5.0/cargo-diet-v1.5.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "c99af77462cfb1b1d2973fcc1dca4b5fe069a1953d149bd635afafaddc4190a9",
+      "size": 1064991,
+      "format": "tar.gz",
+      "releaseTag": "cargo-diet-v1.5.0",
+      "binaries": {
+        "cargo-diet": {
+          "path": "cargo-diet-v1.5.0-aarch64-apple-darwin/cargo-diet",
+          "sha256": "7a56ad76c87057597f7901d520440d046c36ea84261979dee451111e69e7d5b5"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/the-lean-crate/cargo-diet/releases/download/v1.4.2/cargo-diet-v1.4.2-x86_64-pc-windows-msvc.zip",
-      "sha256": "fcdaeee907950d3dd7091d89c9ea1b9c02307a048146e95f5387d1eec979bf26",
-      "size": 911489,
+      "url": "https://github.com/the-lean-crate/cargo-diet/releases/download/cargo-diet-v1.5.0/cargo-diet-v1.5.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "31dc19ab79e84fc1ee5f24559cb5e8459e8c8efbe558fc42bce0cec3292865fa",
+      "size": 1053905,
       "format": "zip",
-      "releaseTag": "v1.4.2",
+      "releaseTag": "cargo-diet-v1.5.0",
       "binaries": {
         "cargo-diet.exe": {
-          "path": "cargo-diet-v1.4.2-x86_64-pc-windows-msvc/cargo-diet.exe",
-          "sha256": "215199edb31ef64231c8fca38437ef7364963ae92b2140b016593f84df297f37"
+          "path": "cargo-diet.exe",
+          "sha256": "550bd7fe49364274404a6201bca26917a8d35f0b132a3831c7302209756816d0"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/the-lean-crate/cargo-diet/releases/download/cargo-diet-v1.5.0/cargo-diet-v1.5.0-aarch64-pc-windows-msvc.zip",
+      "sha256": "b1fab046667abbb52357f31046e5457a24cb4693e2b31482c299f1aaa4aef5ed",
+      "size": 975243,
+      "format": "zip",
+      "releaseTag": "cargo-diet-v1.5.0",
+      "binaries": {
+        "cargo-diet.exe": {
+          "path": "cargo-diet.exe",
+          "sha256": "0f8cf6b36b2e23504b5deff6559d31d2fd94ac659001d60fd9a08048cac4b1a1"
         }
       }
     }
