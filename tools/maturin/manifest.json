@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "maturin",
-  "version": "1.16.0",
+  "version": "1.17.0",
   "repository": "PyO3/maturin",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/PyO3/maturin/releases/download/v1.16.0/maturin-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "804add817bf3b8a3760324ace2e2c39c345f7a99b3ace1296aeed1abc3a1d8c4",
-      "size": 10440643,
+      "url": "https://github.com/PyO3/maturin/releases/download/v1.17.0/maturin-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "d9337184da93e2c0e5fbcf6a21ec4e8f54050365609e3883597271fabe52ee88",
+      "size": 11182679,
       "format": "tar.gz",
-      "releaseTag": "v1.16.0",
+      "releaseTag": "v1.17.0",
       "binaries": {
         "maturin": {
           "path": "maturin",
-          "sha256": "6819ebfead6131aa9654a23dce1c0a34861d48691fa7fb0a542435e460a1dffc"
+          "sha256": "0ff47a4b9568ab4c0c4ece6167aa3a3aecf4861ae43ca661ecf538b4eaf60a96"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/PyO3/maturin/releases/download/v1.16.0/maturin-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "7b7321340805f90d65f138ba8831c789b706086153f1cfb97d915c5ac6ad6c4d",
-      "size": 9863420,
+      "url": "https://github.com/PyO3/maturin/releases/download/v1.17.0/maturin-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "05937e050e55c4ec34c397fee556819da5ffc47e13b2503cef6ccca57f1c0dd9",
+      "size": 10468206,
       "format": "tar.gz",
-      "releaseTag": "v1.16.0",
+      "releaseTag": "v1.17.0",
       "binaries": {
         "maturin": {
           "path": "maturin",
-          "sha256": "ac34e9599a28f134712dd70e53078624e9d786efde1b8fcfd1bbbe7f48f30baf"
+          "sha256": "1a84d326c42a2f226ad136703fd7537513aa62dcc4039b0bd31cfba6d814754d"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/PyO3/maturin/releases/download/v1.16.0/maturin-x86_64-apple-darwin.tar.gz",
-      "sha256": "ef7dd01584717c0ebf49b9a2aedf49a6586d17543adb2e8f08577af7d987a525",
-      "size": 9969248,
+      "url": "https://github.com/PyO3/maturin/releases/download/v1.17.0/maturin-x86_64-apple-darwin.tar.gz",
+      "sha256": "17eb5c9e4c4bc5ea677ff5ac99ff0f054225cec6e927b404ec1550d04efba43e",
+      "size": 10723159,
       "format": "tar.gz",
-      "releaseTag": "v1.16.0",
+      "releaseTag": "v1.17.0",
       "binaries": {
         "maturin": {
           "path": "maturin",
-          "sha256": "57a595c491896d9b3983b9e06537c9b05ea6292c7f78757e59a1f0b831c7be1f"
+          "sha256": "6aa11c1f28548bf438ce5e98a1b6b1172ec541d8ced02da370638abcb11f3efb"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/PyO3/maturin/releases/download/v1.16.0/maturin-aarch64-apple-darwin.tar.gz",
-      "sha256": "1abe6c9d188b674103a4c3d9bbaa6817cc45c4b7e2ecd5908643624ff5cbf657",
-      "size": 9194641,
+      "url": "https://github.com/PyO3/maturin/releases/download/v1.17.0/maturin-aarch64-apple-darwin.tar.gz",
+      "sha256": "ea063dc09343cac432e343693459190342cd2e4bd8c4ddb404fa8cf3225295d9",
+      "size": 9922050,
       "format": "tar.gz",
-      "releaseTag": "v1.16.0",
+      "releaseTag": "v1.17.0",
       "binaries": {
         "maturin": {
           "path": "maturin",
-          "sha256": "566ad250375e6d4a6c0141a8392f93dd55c1f0f1585a54b97b8ae90ad141c01b"
+          "sha256": "1a965f101f0f554c536ccb053636d1e02c49baa2d81e0ff5afc686a3247ec5ac"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/PyO3/maturin/releases/download/v1.16.0/maturin-x86_64-pc-windows-msvc.zip",
-      "sha256": "ca9fa03d2b37bbfc2851a62a787f1b6948b33ebd9cc6856376244a340377961b",
-      "size": 9794754,
+      "url": "https://github.com/PyO3/maturin/releases/download/v1.17.0/maturin-x86_64-pc-windows-msvc.zip",
+      "sha256": "a64caafd9e0426b406ac341cc00fc0d65b90dca2953eec7e613d912ee0bcdce9",
+      "size": 10243760,
       "format": "zip",
-      "releaseTag": "v1.16.0",
+      "releaseTag": "v1.17.0",
       "binaries": {
         "maturin.exe": {
           "path": "maturin.exe",
-          "sha256": "e65704fc01faa6f77c9a9121464e2672f13eb286b0f6abb0715c8b2ac53ddad7"
+          "sha256": "9bf33ce0b172021840f5c44cf73f8b5946dd42ac74f1a5e74d6d99c4e7bc14d7"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/PyO3/maturin/releases/download/v1.16.0/maturin-aarch64-pc-windows-msvc.zip",
-      "sha256": "7c1c68ee355abfef3dd59bd9a970c3b2e1781169d6ce16571d9186233535e012",
-      "size": 9112405,
+      "url": "https://github.com/PyO3/maturin/releases/download/v1.17.0/maturin-aarch64-pc-windows-msvc.zip",
+      "sha256": "c4b5c7d91a1aa598eed4b3fe17aa68610c4f56c27a6dc9428283466ec81e9299",
+      "size": 8421555,
       "format": "zip",
-      "releaseTag": "v1.16.0",
+      "releaseTag": "v1.17.0",
       "binaries": {
         "maturin.exe": {
           "path": "maturin.exe",
-          "sha256": "6aa91e6fd508092f3d141a78178a0550b24ed55a20e36690a80cca2d24e22520"
+          "sha256": "e886446ae79770b59be3ef0860a8a968dbb66fc355f330fc97a6ee56eac83ba5"
         }
       }
     }
