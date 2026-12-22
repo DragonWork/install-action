@@ -1,32 +1,45 @@
 {
   "schema": 1,
   "name": "nucleation",
-  "version": "0.20.0",
+  "version": "0.22.0",
   "repository": "Schem-at/Nucleation",
   "artifacts": {
-    "darwin-x64": {
-      "url": "https://github.com/Schem-at/Nucleation/releases/download/v0.20.0/nucleation-v0.20.0-macos-x86_64.zip",
-      "sha256": "c10295f5c80995dbd7e583625cfea644f16a6516d1934041cb68fa265e9da313",
-      "size": 130900340,
+    "linux-arm64": {
+      "url": "https://github.com/Schem-at/Nucleation/releases/download/v0.22.0/nucleation-v0.22.0-linux-aarch64.zip",
+      "sha256": "56150b53e9eb4984210894b92d1b1a3e53bbff77900ed70eb6e430cd959fd7d0",
+      "size": 134063309,
       "format": "zip",
-      "releaseTag": "v0.20.0",
+      "releaseTag": "v0.22.0",
       "binaries": {
         "segment_world": {
           "path": "segment_world",
-          "sha256": "c5f357b82627ad36221751acaa7233e96c49254e092386f4257c42149d188a6a"
+          "sha256": "41a90efde44999c8570225ed89957a6975e8a0bec0b59925d3c42dc3527a7868"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/Schem-at/Nucleation/releases/download/v0.22.0/nucleation-v0.22.0-macos-x86_64.zip",
+      "sha256": "4960baa02ef7408126f809063c339c82d1472b475ef3d55e8a83233501d7f52f",
+      "size": 131202244,
+      "format": "zip",
+      "releaseTag": "v0.22.0",
+      "binaries": {
+        "segment_world": {
+          "path": "segment_world",
+          "sha256": "5348d9ef860ed42cfe897dd389d387491e5a2e100d007447c1ff9694d29715af"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/Schem-at/Nucleation/releases/download/v0.20.0/nucleation-v0.20.0-macos-aarch64.zip",
-      "sha256": "9f919d01e1c85cf07e43dbe6f8bd8b362cd8ffb89f70bff1d6a864984dbd16a7",
-      "size": 129488078,
+      "url": "https://github.com/Schem-at/Nucleation/releases/download/v0.22.0/nucleation-v0.22.0-macos-aarch64.zip",
+      "sha256": "feaeef0a5a64189b06529e2fc78a87d35aa96498214df7a54ff3bd90496a1075",
+      "size": 129230913,
       "format": "zip",
-      "releaseTag": "v0.20.0",
+      "releaseTag": "v0.22.0",
       "binaries": {
         "segment_world": {
           "path": "segment_world",
-          "sha256": "df0f8ac383920c6afe30bd722e464daba567057d7e8871fd65cdc4a64b079bb8"
+          "sha256": "45d2068446fe2b0dd78cfd4b21b2ddfe27b2bf96d0e8ec4abc4f5f0da1bf106e"
         }
       }
     }
