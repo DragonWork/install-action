@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "deno",
-  "version": "2.9.9",
+  "version": "2.9.10",
   "repository": "denoland/deno",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip",
-      "sha256": "96d071a7efe3104f3aab665ea4cfd7be8268a9b0e1ecdb4648b0108da91dd909",
-      "size": 43134427,
+      "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-unknown-linux-gnu.zip",
+      "sha256": "8ce63c0f2940d01c56d01c24669876398f2308ace98791f0648e882e09cb2b63",
+      "size": 43006120,
       "format": "zip",
-      "releaseTag": "v2.9.9",
+      "releaseTag": "v2.9.10",
       "binaries": {
         "deno": {
           "path": "deno",
-          "sha256": "db2a5857522380eb5181819a52be76d0d2dec03145873e0da95a322bf9ebd730"
+          "sha256": "33a65bff89cc744cdd766078f37b5076e0b1f3b1b3b0c18d1ef1c0025c0638c2"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.zip",
-      "sha256": "038787cef2029b4c8260abfea17bbfd7b7af2d62e023d4d629d0006848c36df1",
-      "size": 40977444,
+      "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-unknown-linux-gnu.zip",
+      "sha256": "1bd35139f9c0834e9b79d251584109cbe645954262f6378de313dae527d98e2c",
+      "size": 40843093,
       "format": "zip",
-      "releaseTag": "v2.9.9",
+      "releaseTag": "v2.9.10",
       "binaries": {
         "deno": {
           "path": "deno",
-          "sha256": "f09244447cc8b457198f4979fd1533b7ad6d65816ac5260aecbe8d1d508e12a5"
+          "sha256": "a72e11920836981a83b020911a006e95c6c61c68bbb5314f48a48c3312b9fba5"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip",
-      "sha256": "a9b39ef1fb1839eb3a5c37573f3967ce43be4ea0cc0592cacec7a924b2f9e6cb",
-      "size": 44261942,
+      "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-apple-darwin.zip",
+      "sha256": "23cf3f22b41bed39eb3b417f75420125241a6813f82d2e13c582b3d7da54f26c",
+      "size": 44117220,
       "format": "zip",
-      "releaseTag": "v2.9.9",
+      "releaseTag": "v2.9.10",
       "binaries": {
         "deno": {
           "path": "deno",
-          "sha256": "020cfa102189d8da4f8d4f0b74490edec1d8211033a55af2eba144740b51a9f1"
+          "sha256": "3ad871be538d91ea5fcba987fe85baaff15e2ebbe02726d392e1395a7fae2949"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip",
-      "sha256": "09a92f9c78ae8f6215631156dd5585f038aa81f9e20d185d6f8a7dcfe925e17f",
-      "size": 39730351,
+      "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-apple-darwin.zip",
+      "sha256": "ca251cc3a3e5372d6e3e45fe897f618b85b810996d23397d5c07c2581e7d0b85",
+      "size": 39611127,
       "format": "zip",
-      "releaseTag": "v2.9.9",
+      "releaseTag": "v2.9.10",
       "binaries": {
         "deno": {
           "path": "deno",
-          "sha256": "ae2721a7c8ab143131475fe3c28f36ac8b8a0fc0570821cb441e39e2f9e7f98d"
+          "sha256": "90b73e204e819c4acdc3ee8be3cbff1730c42a64789dbd0914b6f92523d81c4d"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip",
-      "sha256": "efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade",
-      "size": 44360302,
+      "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-pc-windows-msvc.zip",
+      "sha256": "a450f28de01bcad49005eb4a1963883e871c19a0a1f642292882e5d079f3482d",
+      "size": 44231544,
       "format": "zip",
-      "releaseTag": "v2.9.9",
+      "releaseTag": "v2.9.10",
       "binaries": {
         "deno.exe": {
           "path": "deno.exe",
-          "sha256": "0c4af03c7512cd49fb3133539a75d4df13359ea4dc60fbf0029c8303ec061b88"
+          "sha256": "428008ea031e5de664a50d321e1f628bde45d6d40d333e861868b1af412340b2"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-pc-windows-msvc.zip",
-      "sha256": "ff26a561821d20dde72a982a69d5db2dfc70cec75abdfdf620666f4f076d9d41",
-      "size": 42111634,
+      "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-pc-windows-msvc.zip",
+      "sha256": "e596785f62cff5b634258f31b09bb13dc4ed5d545e8a6daad387d48821ca009f",
+      "size": 41973695,
       "format": "zip",
-      "releaseTag": "v2.9.9",
+      "releaseTag": "v2.9.10",
       "binaries": {
         "deno.exe": {
           "path": "deno.exe",
-          "sha256": "ff5e97189c926087cdda0a9cbed79093083f453c63cbf1d372f11643f22375b8"
+          "sha256": "377266a4225d335da3593aff6297df767cd2e8f8d731b0eb6a6c264d9329daae"
         }
       }
     }
