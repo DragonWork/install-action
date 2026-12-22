@@ -1,71 +1,84 @@
 {
   "schema": 1,
   "name": "ruxguitar",
-  "version": "0.17.1",
+  "version": "0.18.0",
   "repository": "agourlay/ruxguitar",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/agourlay/ruxguitar/releases/download/v0.17.1/ruxguitar-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "0c9bafb8d5adabca0fb513575390006f21762970b12b69e414d4c0e7817f58d6",
-      "size": 12603093,
+      "url": "https://github.com/agourlay/ruxguitar/releases/download/v0.18.0/ruxguitar-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "01f57e8b8afbbaea8facb66e2b500a4f0ee93364e229f6c73d2e613c62cfab53",
+      "size": 12590582,
       "format": "tar.gz",
-      "releaseTag": "v0.17.1",
+      "releaseTag": "v0.18.0",
       "binaries": {
         "ruxguitar": {
           "path": "ruxguitar",
-          "sha256": "93926de1923ca6ad519f61bac28fcf847a65075d9ff76d5e9aa04cf698928fe9"
+          "sha256": "11cb4f05227050e27d88ac309aa38504d6e29207c14ece12bf4431174ac46a8b"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/agourlay/ruxguitar/releases/download/v0.18.0/ruxguitar-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "261a841a1b34365e06e130e78121d0b2fc7c07b68dd37b44db51ec2127e1dcd1",
+      "size": 12339177,
+      "format": "tar.gz",
+      "releaseTag": "v0.18.0",
+      "binaries": {
+        "ruxguitar": {
+          "path": "ruxguitar",
+          "sha256": "4b2c3a044d2e391ee1fb390e6bbffe7968c71586b1fcb8e293ee703bb5125ddb"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/agourlay/ruxguitar/releases/download/v0.17.1/ruxguitar-x86_64-apple-darwin.tar.gz",
-      "sha256": "d83d703b591555c4f0e33466a2862fa25d7c583b737ddfc6470eb4dd760d1c9d",
-      "size": 9989495,
+      "url": "https://github.com/agourlay/ruxguitar/releases/download/v0.18.0/ruxguitar-x86_64-apple-darwin.tar.gz",
+      "sha256": "e59617b196d65e567de3f75c470e8f4f4bd41bed1008f9448925d1eff5b5e2e1",
+      "size": 9978690,
       "format": "tar.gz",
-      "releaseTag": "v0.17.1",
+      "releaseTag": "v0.18.0",
       "binaries": {
         "ruxguitar": {
           "path": "ruxguitar",
-          "sha256": "d02580d41182b6158f9dbea085f19bb72cc15e7bb0709c054db970422b18881f"
+          "sha256": "a372dd790555edc189fd84200a85729ee3d98af71f28a3ad1622c36633623c04"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/agourlay/ruxguitar/releases/download/v0.17.1/ruxguitar-aarch64-apple-darwin.tar.gz",
-      "sha256": "045aeeeaed5857f3e629b1aaf77dcae23b3433e3624c98011cc7182fde8e093f",
-      "size": 9760782,
+      "url": "https://github.com/agourlay/ruxguitar/releases/download/v0.18.0/ruxguitar-aarch64-apple-darwin.tar.gz",
+      "sha256": "f036981980f4848282421a7e436c4f6c7de3f1931d98f2a0cb46790307eb73aa",
+      "size": 9738428,
       "format": "tar.gz",
-      "releaseTag": "v0.17.1",
+      "releaseTag": "v0.18.0",
       "binaries": {
         "ruxguitar": {
           "path": "ruxguitar",
-          "sha256": "af0b398b90d76f5f19d4b2e52c42f403f66c44cfbd259bd37d32950556fcf5f5"
+          "sha256": "37c46dc5d1bb532a54927dc46fa2305a37b4b3df26630245f76b7ed17efc5712"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/agourlay/ruxguitar/releases/download/v0.17.1/ruxguitar-x86_64-pc-windows-msvc.zip",
-      "sha256": "ecea9fb1baeb21610358d9fc372c87fd94b2c5c74569e6a4a4b52e756e52d4a2",
-      "size": 10418439,
+      "url": "https://github.com/agourlay/ruxguitar/releases/download/v0.18.0/ruxguitar-x86_64-pc-windows-msvc.zip",
+      "sha256": "2fb8a7e5bbe01fef1152862a3cec140161c9479c101b1839782db1d8d988c988",
+      "size": 10425704,
       "format": "zip",
-      "releaseTag": "v0.17.1",
+      "releaseTag": "v0.18.0",
       "binaries": {
         "ruxguitar.exe": {
           "path": "ruxguitar.exe",
-          "sha256": "cd09351bbb07564497f6315943e358eb8204b12d3a856a5636d709edff715316"
+          "sha256": "4748138ddb2981b7b51c9fa68f8b4f69c336251aa3f5e692c66f3c1c58b90344"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/agourlay/ruxguitar/releases/download/v0.17.1/ruxguitar-aarch64-pc-windows-msvc.zip",
-      "sha256": "ace31ece262a4e56e20a150416be660f3841bf09320a1a749e0db1b7043ec772",
-      "size": 10104017,
+      "url": "https://github.com/agourlay/ruxguitar/releases/download/v0.18.0/ruxguitar-aarch64-pc-windows-msvc.zip",
+      "sha256": "77dd35354c76b5a7fb156301bc9629c8b8efac9d2613dbef3f40d49516b323c7",
+      "size": 10101924,
       "format": "zip",
-      "releaseTag": "v0.17.1",
+      "releaseTag": "v0.18.0",
       "binaries": {
         "ruxguitar.exe": {
           "path": "ruxguitar.exe",
-          "sha256": "34bcf9590829e5624d27c6c21251968c7ab06de77c012cbf902a42b55d0ac8bf"
+          "sha256": "96b33e72711b2596c483a916b5ddf94b91d34edc289cba0a88818f02ff5cd535"
         }
       }
     }
