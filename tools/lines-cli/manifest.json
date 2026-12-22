@@ -1,71 +1,58 @@
 {
   "schema": 1,
   "name": "lines-cli",
-  "version": "0.3.17",
+  "version": "0.3.18",
   "repository": "ryanfowler/lines",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/ryanfowler/lines/releases/download/v0.3.17/lines-v0.3.17-x86_64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v0.3.17",
-      "sha256": "36d443482cbb2abe17b963dfb4b84a9110882415bf1c424dafc702a177aee8b2",
-      "size": 1225348,
+      "url": "https://github.com/ryanfowler/lines/releases/download/v0.3.18/lines-v0.3.18-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "56c9196becf4ae01c3eb9c2220134c1c1d621e8bdfc342a4febee33781429c28",
+      "size": 1153855,
       "format": "tar.gz",
+      "releaseTag": "v0.3.18",
       "binaries": {
         "lines": {
           "path": "lines",
-          "sha256": "3dd9410aede034e7bf963bdec9ef5f1d144a5f7207187dd60381aafce41c4c76"
+          "sha256": "7a8b7692351482ea417023276c5438b14560aaab1f643b7df090dd08ce44853e"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/ryanfowler/lines/releases/download/v0.3.17/lines-v0.3.17-aarch64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v0.3.17",
-      "sha256": "b378e50d42800e971ca9699b6c305e0a2813b089d2d584ba9b1e7812b2d06e99",
-      "size": 1085556,
+      "url": "https://github.com/ryanfowler/lines/releases/download/v0.3.18/lines-v0.3.18-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "5b0bc6dbadc35020c2d8e8c6a9a8cdf68ba1923340a35bb25c047cec6bca8a9b",
+      "size": 1025708,
       "format": "tar.gz",
+      "releaseTag": "v0.3.18",
       "binaries": {
         "lines": {
           "path": "lines",
-          "sha256": "64ab00930019113cbe2acca75fab00a8d64952b1e266fc9ed027cc9d96a2dea6"
+          "sha256": "06b32486c129ebc31980137314505ede8f00a7f3dc4d353f0ceccba9e4f39a40"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/ryanfowler/lines/releases/download/v0.3.17/lines-v0.3.17-x86_64-apple-darwin.tar.gz",
-      "releaseTag": "v0.3.17",
-      "sha256": "a7aee89292fadc485d4ef6ebe2b4e0e0a86cdee73b47a8ddd7092babcd285b5e",
-      "size": 1098491,
+      "url": "https://github.com/ryanfowler/lines/releases/download/v0.3.18/lines-v0.3.18-x86_64-apple-darwin.tar.gz",
+      "sha256": "5f77b38701a319938e95cf55485397ee0eecc039057eaf1bff2dfc1d13c274a0",
+      "size": 1026966,
       "format": "tar.gz",
+      "releaseTag": "v0.3.18",
       "binaries": {
         "lines": {
           "path": "lines",
-          "sha256": "c7a4732fec39567f9886fed9693c86cbe16891c88774b03dcf09e99d2ba4ea68"
-        }
-      }
-    },
-    "darwin-arm64": {
-      "url": "https://github.com/ryanfowler/lines/releases/download/v0.3.17/lines-v0.3.17-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v0.3.17",
-      "sha256": "cc390882e5a3f373f7199e40bfbcb9f1bfb2aa88e69cb944c03b6536491575bc",
-      "size": 1002747,
-      "format": "tar.gz",
-      "binaries": {
-        "lines": {
-          "path": "lines",
-          "sha256": "5a51a74862acf1da0135f0ca2f21913afce4e1a8bc54d805bd863ae5ef841044"
+          "sha256": "590ccaf2e3c609919f1b695c2504f06c29b881ffd8c9e3dc5e244b797ec2843b"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/ryanfowler/lines/releases/download/v0.3.17/lines-v0.3.17-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v0.3.17",
-      "sha256": "1340085baf8cf38d3a96c7f92a7d82f3dadea63259637a6558f7a677e3026cc0",
-      "size": 1031895,
+      "url": "https://github.com/ryanfowler/lines/releases/download/v0.3.18/lines-v0.3.18-x86_64-pc-windows-msvc.zip",
+      "sha256": "75530ebb28cce07d94e9876751f9e7c04b1d0365613f479f53b73107320aafb5",
+      "size": 968622,
       "format": "zip",
+      "releaseTag": "v0.3.18",
       "binaries": {
         "lines.exe": {
           "path": "lines.exe",
-          "sha256": "4239b218ac345bfc518fa927292b086ed14096028195f0312f6c302100970844"
+          "sha256": "9ca5e550ae0b7a14730f285b23138c29003bf6fb16dab99c68423554ca552920"
         }
       }
     }
