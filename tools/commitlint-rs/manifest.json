@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "commitlint-rs",
+  "version": "0.2.6",
+  "repository": "KeisukeYamashita/commitlint-rs",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/KeisukeYamashita/commitlint-rs/releases/download/v0.2.6/commitlint-v0.2.6-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "171b0682df8479083c70d03930b42c3840b7c254187556df1632084434f0aed6",
+      "size": 663314,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.6",
+      "binaries": {
+        "commitlint": {
+          "path": "commitlint",
+          "sha256": "b8e5aba4a707372b4765bf1cce6310d4b86dc7f82e9a33fb5fa8e0586316b468"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/KeisukeYamashita/commitlint-rs/releases/download/v0.2.6/commitlint-v0.2.6-x86_64-apple-darwin.tar.gz",
+      "sha256": "5de1518f3d5ef000a850cf4d8df60f1c55fbef82458dbf19aed3e872f6e63bb0",
+      "size": 623069,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.6",
+      "binaries": {
+        "commitlint": {
+          "path": "commitlint",
+          "sha256": "1fb77b773e6887ba05080e9602f45164ba8914f2fbb29081eea5b4268a089eaf"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/KeisukeYamashita/commitlint-rs/releases/download/v0.2.6/commitlint-v0.2.6-aarch64-apple-darwin.tar.gz",
+      "sha256": "29c9012937e915ebb363f3babc3bea8ff358d6988007451612dc521c9f9d66ae",
+      "size": 585762,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.6",
+      "binaries": {
+        "commitlint": {
+          "path": "commitlint",
+          "sha256": "844b7ed068c5671146e4c547c1336b44c08f16261a338d9f6ce4ad4efda71ebf"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/KeisukeYamashita/commitlint-rs/releases/download/v0.2.6/commitlint-v0.2.6-x86_64-pc-windows-msvc.tar.gz",
+      "sha256": "5a09f61f8c726b72f85043fb6b9079f3081c75230dcb330cfb54be3aef47afe7",
+      "size": 576735,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.6",
+      "binaries": {
+        "commitlint.exe": {
+          "path": "commitlint.exe",
+          "sha256": "dd67ca910bea3af1daa2a8e4c9f745dfa58bf3f6190bbfdd6ef2ec05046bf795"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/KeisukeYamashita/commitlint-rs/releases/download/v0.2.6/commitlint-v0.2.6-aarch64-pc-windows-msvc.tar.gz",
+      "sha256": "aad39076d627b6673e8312aafb07f4f14bb1db066477ae11ea8ea3dbbfee671c",
+      "size": 551022,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.6",
+      "binaries": {
+        "commitlint.exe": {
+          "path": "commitlint.exe",
+          "sha256": "5be3a180ce6622769cd1f20936b5d31c3a5ba3d8cd23928a0960757b5968df5b"
+        }
+      }
+    }
+  }
+}
