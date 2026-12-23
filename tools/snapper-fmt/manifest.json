@@ -1,111 +1,91 @@
 {
   "schema": 1,
   "name": "snapper-fmt",
-  "version": "0.13.5",
+  "version": "0.14.0",
   "repository": "TurtleTech-ehf/snapper",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/TurtleTech-ehf/snapper/releases/download/v0.13.5/snapper-fmt-x86_64-unknown-linux-musl.tar.xz",
-      "sha256": "ee91d32a6213b265efaa5d9d0fbc9bbca1eeeda0738b8636421c0b3b4b213b67",
-      "size": 6130108,
+      "url": "https://github.com/TurtleTech-ehf/snapper/releases/download/v0.14.0/snapper-fmt-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "31f58024f7bdc8a4a8645048aa140225a0310b610be6ee59ab2b4b980181093c",
+      "size": 7906848,
       "format": "tar.xz",
-      "releaseTag": "v0.13.5",
+      "releaseTag": "v0.14.0",
       "binaries": {
         "snapper": {
           "path": "snapper-fmt-x86_64-unknown-linux-musl/snapper",
-          "sha256": "6c2ec50727fb37da82d741d17ad647f2ffac0d878d070a2c9cb660f76f1a3ce4"
+          "sha256": "3b434719197794428d541cddd30ee80559ca3103679670f694871d97d541679b"
         },
         "snapper-fmt": {
           "path": "snapper-fmt-x86_64-unknown-linux-musl/snapper-fmt",
-          "sha256": "22d78a1b6610b3cdc9aecbb3d4564d2e9a8a620b9a53087e2c3742edc47d5688"
-        },
-        "snapper-gen-docs": {
-          "path": "snapper-fmt-x86_64-unknown-linux-musl/snapper-gen-docs",
-          "sha256": "ef29c2723575fcc3043ed7fe56b80c54da3149b9337f17609d9ebd219786ee46"
+          "sha256": "3b434719197794428d541cddd30ee80559ca3103679670f694871d97d541679b"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/TurtleTech-ehf/snapper/releases/download/v0.13.5/snapper-fmt-aarch64-unknown-linux-musl.tar.xz",
-      "sha256": "8aaf49ff9eef253803428e6a337d5c7bea52856706f61b895b7f89c62c200e7a",
-      "size": 5073272,
+      "url": "https://github.com/TurtleTech-ehf/snapper/releases/download/v0.14.0/snapper-fmt-aarch64-unknown-linux-musl.tar.xz",
+      "sha256": "bfd4cec3e741e3fb39c0328bfeb6ef4459451e26aa04e2f29ade90890617894d",
+      "size": 6515204,
       "format": "tar.xz",
-      "releaseTag": "v0.13.5",
+      "releaseTag": "v0.14.0",
       "binaries": {
         "snapper": {
           "path": "snapper-fmt-aarch64-unknown-linux-musl/snapper",
-          "sha256": "c699859f7a70c5fafd809daed25f0871560dd2548c54f1839c12a0051f6e57df"
+          "sha256": "f3cee0e0ffefd433655bf8f7b4293ddf8563b4036281e38fde5a102146146348"
         },
         "snapper-fmt": {
           "path": "snapper-fmt-aarch64-unknown-linux-musl/snapper-fmt",
-          "sha256": "c699859f7a70c5fafd809daed25f0871560dd2548c54f1839c12a0051f6e57df"
-        },
-        "snapper-gen-docs": {
-          "path": "snapper-fmt-aarch64-unknown-linux-musl/snapper-gen-docs",
-          "sha256": "8167468a9eee1fcb2cca08af7e58f48aeb1a40bb93445ffe22b90ffaa01fb155"
+          "sha256": "f3cee0e0ffefd433655bf8f7b4293ddf8563b4036281e38fde5a102146146348"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/TurtleTech-ehf/snapper/releases/download/v0.13.5/snapper-fmt-x86_64-apple-darwin.tar.xz",
-      "sha256": "75a4f336bc601e069d627f6310d685583d9d3083c2297a26db69ff0b0fdf1153",
-      "size": 5832532,
+      "url": "https://github.com/TurtleTech-ehf/snapper/releases/download/v0.14.0/snapper-fmt-x86_64-apple-darwin.tar.xz",
+      "sha256": "41db5ab49d3d44e0ebed8660bea04c8fb86e352936cdc7fe3ef2bb2611c27fc2",
+      "size": 7654508,
       "format": "tar.xz",
-      "releaseTag": "v0.13.5",
+      "releaseTag": "v0.14.0",
       "binaries": {
         "snapper": {
           "path": "snapper-fmt-x86_64-apple-darwin/snapper",
-          "sha256": "ca0b07f65fba1146592bb986f221f3b2edc7fc989363a75fc04478e4976ec52b"
+          "sha256": "0104abeb0d4cd9ae2ddaa176e1592ac9828776cc2e7fef4c240cf2c4831e8e03"
         },
         "snapper-fmt": {
           "path": "snapper-fmt-x86_64-apple-darwin/snapper-fmt",
-          "sha256": "40eb5e9bbabbb19e0bf0e1ebf957169cc38bc041b93825b79ef4c3d227de7e49"
-        },
-        "snapper-gen-docs": {
-          "path": "snapper-fmt-x86_64-apple-darwin/snapper-gen-docs",
-          "sha256": "66c29cf2c761ef724e2b5b3bd6963e83394acbecd19fd721d1a4ebc54e87ce53"
+          "sha256": "1b874117068ab2cbbc857a0220812da4eda98259c7e3d549430458ee9df3dffd"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/TurtleTech-ehf/snapper/releases/download/v0.13.5/snapper-fmt-aarch64-apple-darwin.tar.xz",
-      "sha256": "4519a8890ea307baa570334cd713888174e44d6c69da22ed3ff09ab48173384d",
-      "size": 5029480,
+      "url": "https://github.com/TurtleTech-ehf/snapper/releases/download/v0.14.0/snapper-fmt-aarch64-apple-darwin.tar.xz",
+      "sha256": "4bc17bfc5d15c5e2b2abd0307f3874281624160aa6cbd7498e062d777f821e5e",
+      "size": 6459256,
       "format": "tar.xz",
-      "releaseTag": "v0.13.5",
+      "releaseTag": "v0.14.0",
       "binaries": {
         "snapper": {
           "path": "snapper-fmt-aarch64-apple-darwin/snapper",
-          "sha256": "66b66466bbb007f8ac828f70420eebc1275d2e6f08a9cacc2920ecec3fe36a34"
+          "sha256": "ca9aa16b6e1265270994acf4734722b0f54b3e1f60e6cfedbe2f157e8da40104"
         },
         "snapper-fmt": {
           "path": "snapper-fmt-aarch64-apple-darwin/snapper-fmt",
-          "sha256": "83d7f4cb49391fadb030a4e23a7f5c66a44155df04cafa49eba8ab2f69cbe1ce"
-        },
-        "snapper-gen-docs": {
-          "path": "snapper-fmt-aarch64-apple-darwin/snapper-gen-docs",
-          "sha256": "4c99118a064334cdeebecb069c825edf135bfe20af66d1c61a7ce5264cbdb123"
+          "sha256": "bee2bbf1dbaae11b1bc3fb0a5bf81c3c7222e6ee70020879345dae116a8cc4eb"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/TurtleTech-ehf/snapper/releases/download/v0.13.5/snapper-fmt-x86_64-pc-windows-msvc.zip",
-      "sha256": "3d3cb960a2f8ce43fa3d5844a7eb5a31760b960643be053c92fb462bd98f7bef",
-      "size": 19002083,
+      "url": "https://github.com/TurtleTech-ehf/snapper/releases/download/v0.14.0/snapper-fmt-x86_64-pc-windows-msvc.zip",
+      "sha256": "8f591aa126bfd7dc260518f73ca4db2404166a5407090c83a8e42582848a72c9",
+      "size": 24635114,
       "format": "zip",
-      "releaseTag": "v0.13.5",
+      "releaseTag": "v0.14.0",
       "binaries": {
         "snapper.exe": {
           "path": "snapper.exe",
-          "sha256": "39d699b819dc88e86c0cdcbc28cf009395fa9de51e288282e054e5d5b44db89e"
+          "sha256": "62049f8314cdb2b86f9c5705550994508695d67439cc86792fca50fc2542258a"
         },
         "snapper-fmt.exe": {
           "path": "snapper-fmt.exe",
-          "sha256": "03a9bdc04156f07b12c890fe7e9454dfea6fcb70a5a014143c30038bc22ed4b6"
-        },
-        "snapper-gen-docs.exe": {
-          "path": "snapper-gen-docs.exe",
-          "sha256": "92829718fea88efa93620b8ca9f43a0d120a9f0db382b782a90649783821c669"
+          "sha256": "21f2e006ab7e36994a6bba607ff9f52b274fceee6b5ab76943b964837eb191c5"
         }
       }
     }
