@@ -1,19 +1,32 @@
 {
   "schema": 1,
   "name": "notatin",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "repository": "strozfriedberg/notatin",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/strozfriedberg/notatin/releases/download/v1.0.1/reg_dump.exe",
-      "sha256": "1f61418175007c510b4119e3936afe53fd6f3176904499610a9c08f10c7b5030",
-      "size": 1773344,
+    "linux-x64": {
+      "url": "https://github.com/strozfriedberg/notatin/releases/download/v1.0.2/reg_dump",
+      "sha256": "d5e41ea83299d4d9a35e30faff42d444152e51a6fec6e50295f9249d4f20f114",
+      "size": 1416840,
       "format": "binary",
-      "releaseTag": "v1.0.1",
+      "releaseTag": "v1.0.2",
+      "binaries": {
+        "reg_dump": {
+          "path": "reg_dump",
+          "sha256": "d5e41ea83299d4d9a35e30faff42d444152e51a6fec6e50295f9249d4f20f114"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/strozfriedberg/notatin/releases/download/v1.0.2/reg_dump.exe",
+      "sha256": "3cc901ffb2796e5be38d6c8419dd92161aab871f22d77ded0ce23be1d4168f49",
+      "size": 1398144,
+      "format": "binary",
+      "releaseTag": "v1.0.2",
       "binaries": {
         "reg_dump.exe": {
           "path": "reg_dump.exe",
-          "sha256": "1f61418175007c510b4119e3936afe53fd6f3176904499610a9c08f10c7b5030"
+          "sha256": "3cc901ffb2796e5be38d6c8419dd92161aab871f22d77ded0ce23be1d4168f49"
         }
       }
     }
