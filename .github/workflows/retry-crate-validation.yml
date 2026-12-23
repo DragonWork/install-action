@@ -11,12 +11,13 @@ jobs:
   retry:
     if: >-
       github.event.workflow_run.conclusion == 'failure' &&
-      github.event.workflow_run.run_attempt == 1 &&
       github.event.workflow_run.head_repository.full_name == github.repository &&
       ((github.event.workflow_run.path == '.github/workflows/update-crates.yml' &&
+        (github.event.workflow_run.run_attempt == 1 || github.event.workflow_run.run_attempt == 2) &&
         github.event.workflow_run.head_branch == 'main' &&
         (github.event.workflow_run.event == 'schedule' || github.event.workflow_run.event == 'workflow_dispatch')) ||
        (github.event.workflow_run.path == '.github/workflows/ci.yml' &&
+        github.event.workflow_run.run_attempt == 1 &&
         github.event.workflow_run.event == 'pull_request' &&
         github.event.workflow_run.pull_requests[0].base.ref == 'main'))
     runs-on: ubuntu-26.04
@@ -30,17 +31,26 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
           SOURCE_EVENT: ${{ github.event.workflow_run.event }}
+          SOURCE_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
           RUN_ID: ${{ github.event.workflow_run.id }}
         shell: bash
         run: |
           repo="repos/$GITHUB_REPOSITORY"
           run="$repo/actions/runs/$RUN_ID"
-          candidate=$(gh api --paginate --slurp "$run/attempts/1/jobs?per_page=100" |
-            jq -r --arg event "$SOURCE_EVENT" '
+          # macOS ARM runners can remain unavailable across two consecutive attempts.
+          mac_job=""
+          if [[ "$SOURCE_EVENT" == pull_request ]]; then
+            mac_job="test (macos-15)"
+          elif [[ "$SOURCE_ATTEMPT" == 2 ]]; then
+            mac_job="validate (macos-15)"
+          fi
+
+          candidate=$(gh api --paginate --slurp "$run/attempts/$SOURCE_ATTEMPT/jobs?per_page=100" |
+            jq -r --arg mac_job "$mac_job" '
               [.[].jobs[] | select(.conclusion != "success" and .conclusion != "skipped")]
               | select(length == 1) | .[0]
-              | select(if $event == "pull_request" then
-                  .name == "test (macos-15)" and .labels == ["macos-15"] and
+              | select(if $mac_job != "" then
+                  .name == $mac_job and .labels == ["macos-15"] and
                   .conclusion == "cancelled" and .runner_id == 0 and .runner_name == "" and .steps == []
                 else
                   (.name | startswith("validate (")) and
@@ -55,9 +65,9 @@ jobs:
 
           read -r job check <<< "$candidate"
           unassigned=$(gh api --paginate --slurp "$repo/check-runs/$check/annotations" |
-            jq --arg event "$SOURCE_EVENT" '
+            jq --arg mac_job "$mac_job" '
               [.[][] | select(.annotation_level == "failure") | .message]
-              | if $event == "pull_request" then
+              | if $mac_job != "" then
                   . == ["The job was not acquired by Runner of type hosted even after multiple attempts"]
                 else any(.[]; contains("not acquired by Runner of type hosted")) end')
           if [[ "$unassigned" != true ]]; then
@@ -72,9 +82,11 @@ jobs:
             [[ "$latest" == "$RUN_ID" ]] || exit 0
           fi
 
-          # A maintainer may already have retried the run since this event was delivered.
-          eligible=$(gh api "$run" --jq '.run_attempt == 1 and .status == "completed" and .conclusion == "failure"')
+          # Ignore stale events and never extend a maintainer's manual retry.
+          eligible=$(gh api "$run" | jq --argjson attempt "$SOURCE_ATTEMPT" '
+            .run_attempt == $attempt and .status == "completed" and .conclusion == "failure" and
+            ($attempt == 1 or .triggering_actor.login == "github-actions[bot]")')
           if [[ "$eligible" == true ]]; then
-            echo "Requesting one retry of job $job and its dependents in run $RUN_ID."
+            echo "Retrying job $job and its dependents after attempt $SOURCE_ATTEMPT of run $RUN_ID."
             gh api --method POST "$repo/actions/jobs/$job/rerun"
           fi
