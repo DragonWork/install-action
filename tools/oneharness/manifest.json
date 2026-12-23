@@ -1,71 +1,32 @@
 {
   "schema": 1,
   "name": "oneharness",
-  "version": "0.40.9",
+  "version": "0.40.12",
   "repository": "nickderobertis/oneharness",
   "artifacts": {
-    "linux-x64": {
-      "url": "https://github.com/nickderobertis/oneharness/releases/download/v0.40.9/oneharness-v0.40.9-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "3968d03297770575c477bc8c2c5f06f6afafe99431e16080a25508b85889aeaf",
-      "size": 5789813,
-      "format": "tar.gz",
-      "releaseTag": "v0.40.9",
-      "binaries": {
-        "oneharness": {
-          "path": "oneharness",
-          "sha256": "87614b1315924e49e90098a8b8098c35ab5571eeb2a16de87dfb40328511441a"
-        }
-      }
-    },
     "linux-arm64": {
-      "url": "https://github.com/nickderobertis/oneharness/releases/download/v0.40.9/oneharness-v0.40.9-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "b3fc838b2e37a9b79c2ebc3a05993312e574d71f55dae83216de3c1c24a1c17d",
-      "size": 5306233,
+      "url": "https://github.com/nickderobertis/oneharness/releases/download/v0.40.12/oneharness-v0.40.12-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "ee87d25d8e79034fcaa57e8736b966c7d422b747dcdb0a3eb9af89dd1e434376",
+      "size": 5311221,
       "format": "tar.gz",
-      "releaseTag": "v0.40.9",
+      "releaseTag": "v0.40.12",
       "binaries": {
         "oneharness": {
           "path": "oneharness",
-          "sha256": "c7500860e4349d3d7664e1fcbb3d9177e2be5a2b8b81b843fa0ed716b25663eb"
+          "sha256": "f22feb6229fdc7d6a2a97d972dca8ed0079cdff7eb1b1c7a7a0515d857eef3a5"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/nickderobertis/oneharness/releases/download/v0.40.9/oneharness-v0.40.9-aarch64-apple-darwin.tar.gz",
-      "sha256": "5946fc48438364b8ec1a1a9dc9e7c6a1519124b4c3b491b9c6c8a3086c57094e",
-      "size": 4964772,
+      "url": "https://github.com/nickderobertis/oneharness/releases/download/v0.40.12/oneharness-v0.40.12-aarch64-apple-darwin.tar.gz",
+      "sha256": "2945e4651a4b9b91d997bb5e17ea7e3b0717e5f8b20ba6634d008c27926e8307",
+      "size": 4969109,
       "format": "tar.gz",
-      "releaseTag": "v0.40.9",
+      "releaseTag": "v0.40.12",
       "binaries": {
         "oneharness": {
           "path": "oneharness",
-          "sha256": "e52ef576831870e25d316ee62e3177cb55f1c79ff4e54abc35c741ac0f023f55"
-        }
-      }
-    },
-    "win32-x64": {
-      "url": "https://github.com/nickderobertis/oneharness/releases/download/v0.40.9/oneharness-v0.40.9-x86_64-pc-windows-msvc.zip",
-      "sha256": "48c996d5c82a28932d73553f10200c3f5e1cd6212bf46bf59d265081e1dfa753",
-      "size": 5072577,
-      "format": "zip",
-      "releaseTag": "v0.40.9",
-      "binaries": {
-        "oneharness.exe": {
-          "path": "oneharness.exe",
-          "sha256": "9c5091872e4137e813d40a008521fb74745b5220f721fc0b3e183f75f09824ec"
-        }
-      }
-    },
-    "win32-arm64": {
-      "url": "https://github.com/nickderobertis/oneharness/releases/download/v0.40.9/oneharness-v0.40.9-aarch64-pc-windows-msvc.zip",
-      "sha256": "ac218d804cbacd69a1feff35cbfa031db56d7963fd384506f8a9454f2e7daa3b",
-      "size": 4767507,
-      "format": "zip",
-      "releaseTag": "v0.40.9",
-      "binaries": {
-        "oneharness.exe": {
-          "path": "oneharness.exe",
-          "sha256": "9f44fe4dd7ad11a366e0e150ff920594eefcb0292a4cd6a4f98b1c07279a5499"
+          "sha256": "5272d64c763540b3bd64186d9dbb6c5a021196892ae282a04e9cf201979d2715"
         }
       }
     }
