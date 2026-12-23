@@ -1,45 +1,71 @@
 {
   "schema": 1,
   "name": "killport",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "repository": "jkfran/killport",
   "artifacts": {
-    "darwin-x64": {
-      "url": "https://github.com/jkfran/killport/releases/download/v2.0.2/killport-x86_64-apple-darwin.tar.gz",
-      "releaseTag": "v2.0.2",
-      "sha256": "020472223ec771d94185d877b7f93d667641157bf1c48db22aecaa62cd701e5d",
-      "size": 1626817,
+    "linux-x64": {
+      "url": "https://github.com/jkfran/killport/releases/download/v2.0.3/killport-x86_64-linux-gnu.tar.gz",
+      "sha256": "890a758abe535619c6e57b7014e9946167fb4ea92638ad8209d2e069d77bbede",
+      "size": 1837422,
       "format": "tar.gz",
+      "releaseTag": "v2.0.3",
+      "binaries": {
+        "killport": {
+          "path": "killport-x86_64-linux-gnu/killport",
+          "sha256": "9f1e401c093c2ed542509a63c70f9be92f7c41682566c7b66137c99419f6cf2d"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/jkfran/killport/releases/download/v2.0.3/killport-aarch64-linux-gnu.tar.gz",
+      "sha256": "37e3c55ad84d04b5966e1094f0673c899f51a0922e1ca025ece5674906e70c7d",
+      "size": 1775131,
+      "format": "tar.gz",
+      "releaseTag": "v2.0.3",
+      "binaries": {
+        "killport": {
+          "path": "killport-aarch64-linux-gnu/killport",
+          "sha256": "f1ef735aa855fbab32e962feb9549fb607ea5d1b97d86c85ac0e679cc701a6c0"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/jkfran/killport/releases/download/v2.0.3/killport-x86_64-apple-darwin.tar.gz",
+      "sha256": "59263393a03e427ed32051596fe8ed29151dbe73c26cc8b6f7c95b81c718342b",
+      "size": 1642444,
+      "format": "tar.gz",
+      "releaseTag": "v2.0.3",
       "binaries": {
         "killport": {
           "path": "killport-x86_64-apple-darwin/killport",
-          "sha256": "e1777ef19a06d5520d3286f3e8ee84ee7411ecd27064d2bc683f9dede90ecd25"
+          "sha256": "124e8635cab54a16dfdd5630d9a8189b91704f3696c6f4431b63c3b7080bcbec"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/jkfran/killport/releases/download/v2.0.2/killport-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v2.0.2",
-      "sha256": "09e7fd05e77d6a3ae1f23bfa1b3a416534a4f32e25986ab4b1f4859f1449e8ff",
-      "size": 1565665,
+      "url": "https://github.com/jkfran/killport/releases/download/v2.0.3/killport-aarch64-apple-darwin.tar.gz",
+      "sha256": "83dd947b55671e6c80153ee6e00c7f48782dd2d9bd8e04393d7797ffdc26f8b5",
+      "size": 1573741,
       "format": "tar.gz",
+      "releaseTag": "v2.0.3",
       "binaries": {
         "killport": {
           "path": "killport-aarch64-apple-darwin/killport",
-          "sha256": "7243f7a0470a4ea4338a980a371ba0685424a1aaacda685a3b651374e0f5f11a"
+          "sha256": "051d1ecda8cb5f02a1f4b944b5c33b3bf969b965c05a749801a11a8f19a491f4"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/jkfran/killport/releases/download/v2.0.2/killport-x86_64-pc-windows-gnu.tar.gz",
-      "releaseTag": "v2.0.2",
-      "sha256": "1e400414e16409fa9c154217982277ae77f66cc3a394a592221480b7ee1d6554",
-      "size": 2888793,
+      "url": "https://github.com/jkfran/killport/releases/download/v2.0.3/killport-x86_64-pc-windows-gnu.tar.gz",
+      "sha256": "8974f3ffe640e12d18b357e807785f029b202c09cec007711a2d4954af68b388",
+      "size": 2983518,
       "format": "tar.gz",
+      "releaseTag": "v2.0.3",
       "binaries": {
         "killport.exe": {
           "path": "killport-x86_64-pc-windows-gnu/killport.exe",
-          "sha256": "916f0eed0eaa5b058d69d3e9de0497da454e422f44bc43a929e08a2f605a6438"
+          "sha256": "01e80df4b6c90eec30a4ace8e862d3a027be0b919b053c33e2053768a9de652e"
         }
       }
     }
