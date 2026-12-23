@@ -1,84 +1,58 @@
 {
   "schema": 1,
   "name": "fstool",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "repository": "KarpelesLab/fstool",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/KarpelesLab/fstool/releases/download/v0.6.1/fstool-v0.6.1-linux-x86_64.tar.gz",
-      "sha256": "186057899d46c9710d65916afad96936907dc929076e4cc64c33692ec9d75fac",
-      "size": 6188898,
+      "url": "https://github.com/KarpelesLab/fstool/releases/download/v0.6.2/fstool-v0.6.2-linux-x86_64.tar.gz",
+      "sha256": "08c0c2672eb8c2a8058c6b809d0e2cc91c996f60736e4ba917458a8e484ae469",
+      "size": 6266111,
       "format": "tar.gz",
-      "releaseTag": "v0.6.1",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "fstool": {
           "path": "./fstool",
-          "sha256": "fcd5b486cb34fa8b98a7a8b28c914626287935664f5d4b30e1e91620328727d9"
+          "sha256": "86ed344412f8abeb80ca2eb403c9737b695a7eaf10a2992d38efdaf219183071"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/KarpelesLab/fstool/releases/download/v0.6.1/fstool-v0.6.1-linux-aarch64.tar.gz",
-      "sha256": "7110df32296cb0d72115be0ac8f04834f51fb597f4062a584082fe619951641e",
-      "size": 5766805,
+      "url": "https://github.com/KarpelesLab/fstool/releases/download/v0.6.2/fstool-v0.6.2-linux-aarch64.tar.gz",
+      "sha256": "29031d62bdf416f2e15acec48242d85bd8c0e09c97f9aa1ece924fcaefa888b2",
+      "size": 5842574,
       "format": "tar.gz",
-      "releaseTag": "v0.6.1",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "fstool": {
           "path": "./fstool",
-          "sha256": "38bf9de195852f15ebaaf9d0b85f0f3c0dd15b6e1f4dbc616fea81ab8461e64f"
-        }
-      }
-    },
-    "darwin-x64": {
-      "url": "https://github.com/KarpelesLab/fstool/releases/download/v0.6.1/fstool-v0.6.1-macos-universal.tar.gz",
-      "sha256": "076756c98f98b1003de5cd6dc7fa5705a7d7c814a66d03310ff99e561932896f",
-      "size": 11356798,
-      "format": "tar.gz",
-      "releaseTag": "v0.6.1",
-      "binaries": {
-        "fstool": {
-          "path": "./fstool",
-          "sha256": "6bbbf37652b9de436ffa5b90cc7257017e7017fe56290486ca13ad2220ea0d69"
-        }
-      }
-    },
-    "darwin-arm64": {
-      "url": "https://github.com/KarpelesLab/fstool/releases/download/v0.6.1/fstool-v0.6.1-macos-universal.tar.gz",
-      "sha256": "076756c98f98b1003de5cd6dc7fa5705a7d7c814a66d03310ff99e561932896f",
-      "size": 11356798,
-      "format": "tar.gz",
-      "releaseTag": "v0.6.1",
-      "binaries": {
-        "fstool": {
-          "path": "./fstool",
-          "sha256": "6bbbf37652b9de436ffa5b90cc7257017e7017fe56290486ca13ad2220ea0d69"
+          "sha256": "9224f4a902ae3973b6eafae3b30f105f897968d1897d01cea201efeed91c2824"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/KarpelesLab/fstool/releases/download/v0.6.1/fstool-v0.6.1-windows-x86_64.zip",
-      "sha256": "8b68da5f101ea767a0b72771615de92985846e4baed5b1cf09a176cfbb7c3b7e",
-      "size": 5480166,
+      "url": "https://github.com/KarpelesLab/fstool/releases/download/v0.6.2/fstool-v0.6.2-windows-x86_64.zip",
+      "sha256": "a1e0e986ef803c97cf63ddcb6211b94c673b2c7e137835c1c3ceed11e9f4903c",
+      "size": 5559373,
       "format": "zip",
-      "releaseTag": "v0.6.1",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "fstool.exe": {
           "path": "fstool.exe",
-          "sha256": "fa55ac4a021896686647a5cb2763a67f1a5cea6ef8b5b8e54feb73fa843f15d8"
+          "sha256": "3170067aead2db83e11abed681d86f2654bc92a869fe4bbbf83b2e51debeb65f"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/KarpelesLab/fstool/releases/download/v0.6.1/fstool-v0.6.1-windows-aarch64.zip",
-      "sha256": "8a2ca5e1a2bdefc454cc7f51a2d3b145e31362fee1543b52eecce5006e88dcbe",
-      "size": 4931528,
+      "url": "https://github.com/KarpelesLab/fstool/releases/download/v0.6.2/fstool-v0.6.2-windows-aarch64.zip",
+      "sha256": "e20a88487d0aab776be8e70e2954093f9d6013cf6f1a94226a015b1afb172892",
+      "size": 5009925,
       "format": "zip",
-      "releaseTag": "v0.6.1",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "fstool.exe": {
           "path": "fstool.exe",
-          "sha256": "85ae2f5b46b89efb83a6bc7a4d383a6f4a9c03638627d0e49a3b5a00dd9ffcc3"
+          "sha256": "49f36252ec4215df78a2940fc19dc4dbf9ab2b0f88b603a339e2c23f650443d1"
         }
       }
     }
