@@ -1,58 +1,71 @@
 {
   "schema": 1,
   "name": "prmt",
-  "version": "0.7.0",
+  "version": "0.8.1",
   "repository": "3axap4eHko/prmt",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/3axap4eHko/prmt/releases/download/v0.7.0/prmt-x86_64-unknown-linux-musl-ubuntu-24.04.tar.gz",
-      "releaseTag": "v0.7.0",
-      "sha256": "e4eed99dbab6b60ec5b812cefa1af069798994dd59e8a5863504e4f7f4c20ca1",
-      "size": 1639982,
+      "url": "https://github.com/3axap4eHko/prmt/releases/download/v0.8.1/prmt-x86_64-unknown-linux-musl-ubuntu-24.04.tar.gz",
+      "sha256": "ebb76645427bbf4a2311393c4037334b77a36bd8f4a2917a3d9ef91d4b1678b6",
+      "size": 1635589,
       "format": "tar.gz",
+      "releaseTag": "v0.8.1",
       "binaries": {
         "prmt": {
           "path": "prmt-x86_64-unknown-linux-musl-ubuntu-24.04/prmt",
-          "sha256": "452d1094302a46e73e8074e2e92a945dad2aa67023576a32a35e83a80457ae21"
+          "sha256": "11a93cad8546347aefdedc440907d664f7e0d4c0ea65159564b794aca79b256c"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/3axap4eHko/prmt/releases/download/v0.7.0/prmt-aarch64-unknown-linux-musl-ubuntu-24.04.tar.gz",
-      "releaseTag": "v0.7.0",
-      "sha256": "9a71e49819aec872647ff2d7f5de1e9923efb5cda60094ab4eb6a416474d4c84",
-      "size": 1578273,
+      "url": "https://github.com/3axap4eHko/prmt/releases/download/v0.8.1/prmt-aarch64-unknown-linux-musl-ubuntu-24.04.tar.gz",
+      "sha256": "77bd22c801fcdd29f018505ba34334a4cf62dbf326a94c2d3d71460910a73ec6",
+      "size": 1574490,
       "format": "tar.gz",
+      "releaseTag": "v0.8.1",
       "binaries": {
         "prmt": {
           "path": "prmt-aarch64-unknown-linux-musl-ubuntu-24.04/prmt",
-          "sha256": "d9680b3245929c5703b7283c945540f586afe7bae97aa14b7b3420ca22491b58"
+          "sha256": "35ff67764d23c4f61200736eb01ccf89653ae64d658156969ab89cabe0cef0d3"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/3axap4eHko/prmt/releases/download/v0.7.0/prmt-x86_64-apple-darwin-macos-15-intel.tar.gz",
-      "releaseTag": "v0.7.0",
-      "sha256": "4c079bda390f76e02795e8f33f3401a2bfd5b51f327dde509d5d705df9a365ad",
-      "size": 1529867,
+      "url": "https://github.com/3axap4eHko/prmt/releases/download/v0.8.1/prmt-x86_64-apple-darwin-macos-26-intel.tar.gz",
+      "sha256": "b01a751336da11e9b3793073ff8fb2c2236806f8335436717e8a519d2f569313",
+      "size": 1527638,
       "format": "tar.gz",
+      "releaseTag": "v0.8.1",
       "binaries": {
         "prmt": {
-          "path": "prmt-x86_64-apple-darwin-macos-15-intel/prmt",
-          "sha256": "fb9bbe745d81512e65b0cc5d3375c1775ab24a1fdfd5d8cdc6b8c3b430bd392c"
+          "path": "prmt-x86_64-apple-darwin-macos-26-intel/prmt",
+          "sha256": "bc1bc30596f79ed13b428e21d174753b4aba87447c0cfbe90204fc1f2d254391"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/3axap4eHko/prmt/releases/download/v0.8.1/prmt-aarch64-apple-darwin-macos-26.tar.gz",
+      "sha256": "5d458292f12830ab3089ad64f62172d38af7ce67ae7c4b18c9bac4cbc94c336a",
+      "size": 1426996,
+      "format": "tar.gz",
+      "releaseTag": "v0.8.1",
+      "binaries": {
+        "prmt": {
+          "path": "prmt-aarch64-apple-darwin-macos-26/prmt",
+          "sha256": "88c8c5e996f855ff559d6ffff3448c151d22e61cec1d4d6d333055e0af163394"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/3axap4eHko/prmt/releases/download/v0.7.0/prmt-x86_64-pc-windows-msvc-windows-2022.zip",
-      "releaseTag": "v0.7.0",
-      "sha256": "e0bb4eceec7f7d9028c0cdae7afc11ffd412dcf2de185309bec347b2ba678593",
-      "size": 1538946,
+      "url": "https://github.com/3axap4eHko/prmt/releases/download/v0.8.1/prmt-x86_64-pc-windows-msvc-windows-2022.zip",
+      "sha256": "dbbd117c2002559f6115a66159a8246625fb5cc1c557bfae71a70b8f6aa68af8",
+      "size": 1540617,
       "format": "zip",
+      "releaseTag": "v0.8.1",
       "binaries": {
         "prmt.exe": {
           "path": "prmt.exe",
-          "sha256": "bcb589c2a99e0d1475c6bf61c57772361595c10d58c30a70ff0b091182921716"
+          "sha256": "447935b820b74184c74241a04f0ae52930d8134a98914e4558f959f24fc36316"
         }
       }
     }
