@@ -1,111 +1,132 @@
 {
   "schema": 1,
   "name": "wasm-bindgen-cli",
-  "version": "0.2.130",
+  "version": "0.2.131",
   "repository": "wasm-bindgen/wasm-bindgen",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.130/wasm-bindgen-0.2.130-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "9687f3bb551b9f66f37ed32a40d7913a00f7962db653054e56857bc306c3227f",
-      "size": 11860397,
+      "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.131/wasm-bindgen-0.2.131-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "98086fb6ceb07d67906c476c7d1ea86fa1a0c6b8ccf5d1023acdaf7088fec862",
+      "size": 17060830,
       "format": "tar.gz",
-      "releaseTag": "0.2.130",
+      "releaseTag": "0.2.131",
       "binaries": {
         "wasm-bindgen": {
-          "path": "wasm-bindgen-0.2.130-x86_64-unknown-linux-musl/wasm-bindgen",
-          "sha256": "ca4df773020dae87d92b9eadb2b85412bea7a9cf6318ab9999dd119fd9f46931"
+          "path": "wasm-bindgen-0.2.131-x86_64-unknown-linux-musl/wasm-bindgen",
+          "sha256": "0b63180ed8a197a600c71eac02812f2e3157c0e14b28c11b952c047a04eb8549"
         },
         "wasm-bindgen-test-runner": {
-          "path": "wasm-bindgen-0.2.130-x86_64-unknown-linux-musl/wasm-bindgen-test-runner",
-          "sha256": "77375f810a0bc550b0d4f32089c8521990af9989e08477f867e703ae73838872"
+          "path": "wasm-bindgen-0.2.131-x86_64-unknown-linux-musl/wasm-bindgen-test-runner",
+          "sha256": "5f81931dc8b82bbdf9fc1fe98994074d82be6f4c1eb8ddc4f3f36db4fbb9093a"
         },
         "wasm2es6js": {
-          "path": "wasm-bindgen-0.2.130-x86_64-unknown-linux-musl/wasm2es6js",
-          "sha256": "a13136a821d86da19f8d0915e2fd31109bb3dc7a129f8b18c078b4f410cad3ec"
+          "path": "wasm-bindgen-0.2.131-x86_64-unknown-linux-musl/wasm2es6js",
+          "sha256": "37409b6d955f77faf73ff9ed31754fc297d8137f1d8de545010da4eed11ae5dc"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.130/wasm-bindgen-0.2.130-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "99ffc93ce80081b91632e2b539b782821a8f3439ab0fddc645287462b2f55d3d",
-      "size": 11705465,
+      "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.131/wasm-bindgen-0.2.131-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "7fee020e871fe4dc66dbda572e7a12f3d7d8178e026f7f287802d0c44daf5b42",
+      "size": 17455584,
       "format": "tar.gz",
-      "releaseTag": "0.2.130",
+      "releaseTag": "0.2.131",
       "binaries": {
         "wasm-bindgen": {
-          "path": "wasm-bindgen-0.2.130-aarch64-unknown-linux-musl/wasm-bindgen",
-          "sha256": "cb06762193f62126cf95b6ca811b8976ed2c5250ca2e06e45e33ccab9759de4b"
+          "path": "wasm-bindgen-0.2.131-aarch64-unknown-linux-musl/wasm-bindgen",
+          "sha256": "a4aa411bb35de3af79cd149f3f0ed1944d9a425c8938f455d5a79bb6a0b35b3d"
         },
         "wasm-bindgen-test-runner": {
-          "path": "wasm-bindgen-0.2.130-aarch64-unknown-linux-musl/wasm-bindgen-test-runner",
-          "sha256": "5c97df09ef56905786b5b6c34164f392b4db02e625913600b5cebcadbb8c5e22"
+          "path": "wasm-bindgen-0.2.131-aarch64-unknown-linux-musl/wasm-bindgen-test-runner",
+          "sha256": "602ca68edb0b4a8aff521b504c6a2193e6ff7e3342872aa1104e95a0dc6dac48"
         },
         "wasm2es6js": {
-          "path": "wasm-bindgen-0.2.130-aarch64-unknown-linux-musl/wasm2es6js",
-          "sha256": "f3e3498cb5c57e071a5e38d9365cfc205b10bf356a6b31ee74640b73bc595881"
+          "path": "wasm-bindgen-0.2.131-aarch64-unknown-linux-musl/wasm2es6js",
+          "sha256": "3fdd61c989d624bd70ef1eecfb5423938c70a4c21af48f89f22234648964c45e"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.130/wasm-bindgen-0.2.130-x86_64-apple-darwin.tar.gz",
-      "sha256": "eb209c115b7cb95832423c1aa3f4d06d6c53f63ef74fc4b6fb79ef0b2eea5f10",
-      "size": 8509490,
+      "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.131/wasm-bindgen-0.2.131-x86_64-apple-darwin.tar.gz",
+      "sha256": "562673e35c0bb5932bcf1ee24596156ad6a4e061f6e8661aea9ad93751626dcf",
+      "size": 10904316,
       "format": "tar.gz",
-      "releaseTag": "0.2.130",
+      "releaseTag": "0.2.131",
       "binaries": {
         "wasm-bindgen": {
-          "path": "wasm-bindgen-0.2.130-x86_64-apple-darwin/wasm-bindgen",
-          "sha256": "6837f391e5b49945a860b08e8547ac90fea75940b6b83165cae6dca064a5e8da"
+          "path": "wasm-bindgen-0.2.131-x86_64-apple-darwin/wasm-bindgen",
+          "sha256": "77b08bdddb4f0be955812cfa44906ae91d722e2bb908c73709631677f22e91fc"
         },
         "wasm-bindgen-test-runner": {
-          "path": "wasm-bindgen-0.2.130-x86_64-apple-darwin/wasm-bindgen-test-runner",
-          "sha256": "bcfb40658ed314e3b6b86c5db8f0af21181956013acaa1a2fe1634007add7d2c"
+          "path": "wasm-bindgen-0.2.131-x86_64-apple-darwin/wasm-bindgen-test-runner",
+          "sha256": "11a69684898c42182fce4d761db14915d6795d2865d57cad42633532680ee49e"
         },
         "wasm2es6js": {
-          "path": "wasm-bindgen-0.2.130-x86_64-apple-darwin/wasm2es6js",
-          "sha256": "7098c3a76288d6d9b88d73b2da7e234a39b670182feef635084eb9fae1d734bb"
+          "path": "wasm-bindgen-0.2.131-x86_64-apple-darwin/wasm2es6js",
+          "sha256": "791ca0ee087b755bce89c39c2ba72dfa759ace2493b866a4351cc331c46d3dd0"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.130/wasm-bindgen-0.2.130-aarch64-apple-darwin.tar.gz",
-      "sha256": "b90ddb9357f584b1af897d58ad77e4cce2b48fc17e2a967bc249a87f72809444",
-      "size": 8034630,
+      "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.131/wasm-bindgen-0.2.131-aarch64-apple-darwin.tar.gz",
+      "sha256": "b3aa94863df5fda275ba85dd57b3efbe594adf3112d2c21b869d6621da964c0a",
+      "size": 10223018,
       "format": "tar.gz",
-      "releaseTag": "0.2.130",
+      "releaseTag": "0.2.131",
       "binaries": {
         "wasm-bindgen": {
-          "path": "wasm-bindgen-0.2.130-aarch64-apple-darwin/wasm-bindgen",
-          "sha256": "8d56b577cb7f45f067a7c072a4c4f08ce894dd0e2d8f6a558dc1f7f0e7d875d2"
+          "path": "wasm-bindgen-0.2.131-aarch64-apple-darwin/wasm-bindgen",
+          "sha256": "ca60c2bf803cde2978aed3526387910aca3b3e617a1a34bc117fc51f3bbe8c10"
         },
         "wasm-bindgen-test-runner": {
-          "path": "wasm-bindgen-0.2.130-aarch64-apple-darwin/wasm-bindgen-test-runner",
-          "sha256": "2bf094b39d3d8f51e94efe8e89a2888aa815090ae154f3cc16ca5c3b8b7e01d5"
+          "path": "wasm-bindgen-0.2.131-aarch64-apple-darwin/wasm-bindgen-test-runner",
+          "sha256": "18736329c4e353b052aa0cc1f75a90da7b299aaee970e411eddbf53e4aa8571f"
         },
         "wasm2es6js": {
-          "path": "wasm-bindgen-0.2.130-aarch64-apple-darwin/wasm2es6js",
-          "sha256": "157154bad70494fb2bfb824325243a1252e8f588937a0a260b3e16a8673607cb"
+          "path": "wasm-bindgen-0.2.131-aarch64-apple-darwin/wasm2es6js",
+          "sha256": "a9216be922dcd1d05de457c6b2167a5350407eed4882e397fb43b5bb97b696be"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.130/wasm-bindgen-0.2.130-x86_64-pc-windows-msvc.tar.gz",
-      "sha256": "844d23f1b56097549b936dd2e0d561fadebc1e8c9e985d5068b6b919654104ad",
-      "size": 7979162,
+      "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.131/wasm-bindgen-0.2.131-x86_64-pc-windows-msvc.tar.gz",
+      "sha256": "35616827d8492f35aaca103a83ef0fe8a8f6b09b0f3996b892a79b80e5aebae2",
+      "size": 10264916,
       "format": "tar.gz",
-      "releaseTag": "0.2.130",
+      "releaseTag": "0.2.131",
       "binaries": {
         "wasm-bindgen.exe": {
-          "path": "wasm-bindgen-0.2.130-x86_64-pc-windows-msvc/wasm-bindgen.exe",
-          "sha256": "7260ba9be5cc80e09d72a61160bc52849327c3fb54b64b5ecddf4cf9fb522b38"
+          "path": "wasm-bindgen-0.2.131-x86_64-pc-windows-msvc/wasm-bindgen.exe",
+          "sha256": "b2c87dedda65a7519a552b51fe3b95a0c67622acf90f2fb20a6c4402a7239d77"
         },
         "wasm-bindgen-test-runner.exe": {
-          "path": "wasm-bindgen-0.2.130-x86_64-pc-windows-msvc/wasm-bindgen-test-runner.exe",
-          "sha256": "5f2562148ec67f31d875808c990c6148e3334115555b416508d9cbe312c8e352"
+          "path": "wasm-bindgen-0.2.131-x86_64-pc-windows-msvc/wasm-bindgen-test-runner.exe",
+          "sha256": "3c00414a4af9ff426789c8ec684e40f6d663ed28cec3403b89a36635fb907caf"
         },
         "wasm2es6js.exe": {
-          "path": "wasm-bindgen-0.2.130-x86_64-pc-windows-msvc/wasm2es6js.exe",
-          "sha256": "0c0af9cb8259861c8a71d11161fd9e4494e21ae000a5bf3fe9d0f62e1dd9d95f"
+          "path": "wasm-bindgen-0.2.131-x86_64-pc-windows-msvc/wasm2es6js.exe",
+          "sha256": "d37725a02c1be0128e4e464dd122c2461b5496f0a77209ee92d90a0740011eac"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.131/wasm-bindgen-0.2.131-aarch64-pc-windows-msvc.tar.gz",
+      "sha256": "5242a3ad8f926a4bded3cdba1fffcc043cd24d1b1ffe1127e7c2fa5dea95abc8",
+      "size": 9939361,
+      "format": "tar.gz",
+      "releaseTag": "0.2.131",
+      "binaries": {
+        "wasm-bindgen.exe": {
+          "path": "wasm-bindgen-0.2.131-aarch64-pc-windows-msvc/wasm-bindgen.exe",
+          "sha256": "ca5cb89528b7bb7830cdadb40f50727833b0f9bd5ab4aae0169fb8a374fc8c91"
+        },
+        "wasm-bindgen-test-runner.exe": {
+          "path": "wasm-bindgen-0.2.131-aarch64-pc-windows-msvc/wasm-bindgen-test-runner.exe",
+          "sha256": "4b64751c93f3724ed67bf8f3ae93ead294b9004fa3b1dae16d05b1a8fba2f9d1"
+        },
+        "wasm2es6js.exe": {
+          "path": "wasm-bindgen-0.2.131-aarch64-pc-windows-msvc/wasm2es6js.exe",
+          "sha256": "a33e88c1b957d479207b9bc0fa18d522f15135a4465dca93f66ba4ea3ee38e4d"
         }
       }
     }
