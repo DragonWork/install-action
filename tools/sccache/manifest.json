@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "sccache",
-  "version": "0.22.0",
+  "version": "0.23.0",
   "repository": "mozilla/sccache",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "4b3f16ecc0fb2062961848ec79443fe1a925be80b9d1f9a6985a4fbd839e357c",
-      "size": 10849266,
+      "url": "https://github.com/mozilla/sccache/releases/download/v0.23.0/sccache-v0.23.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "14a7dbbc66390341a5107c442d01e2c79b384d9730eaa5e480c7fbb75133fecb",
+      "size": 10878395,
       "format": "tar.gz",
-      "releaseTag": "v0.22.0",
+      "releaseTag": "v0.23.0",
       "binaries": {
         "sccache": {
-          "path": "sccache-v0.22.0-x86_64-unknown-linux-musl/sccache",
-          "sha256": "abbf7285da467073cca08c256880743abaea913c632b40deefe7f7fc36e37873"
+          "path": "sccache-v0.23.0-x86_64-unknown-linux-musl/sccache",
+          "sha256": "6c3cd5513749fdeb4f53ccf5ac77aba3a4664388cd78807efbf65d9a9d239b28"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "cacd62d3ca19167f6ab9a0aeb571bef7b1da368ef008817f3f40074ffa5aceb0",
-      "size": 9251525,
+      "url": "https://github.com/mozilla/sccache/releases/download/v0.23.0/sccache-v0.23.0-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "1fbb6f1e11cd2ffff123b448c45d4b436f79f308a7134a9f1bfb3f1138109007",
+      "size": 9269811,
       "format": "tar.gz",
-      "releaseTag": "v0.22.0",
+      "releaseTag": "v0.23.0",
       "binaries": {
         "sccache": {
-          "path": "sccache-v0.22.0-aarch64-unknown-linux-musl/sccache",
-          "sha256": "5dd5e0d856180be91e2079f47f5d2a2f285395d82afb0b9a326e98a442beb3cf"
+          "path": "sccache-v0.23.0-aarch64-unknown-linux-musl/sccache",
+          "sha256": "3d1332a811c82c7ec5a9007e511332e75a49b5c14094557631f7db161e76ba0a"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-x86_64-apple-darwin.tar.gz",
-      "sha256": "7120b3b0e8e61736a561d72049f2590baa6c19fddabea7b6f99325a008e48a98",
-      "size": 10290414,
+      "url": "https://github.com/mozilla/sccache/releases/download/v0.23.0/sccache-v0.23.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "39bb185430daf7bb3fce6e1ddc5be4d97a1cb6824031818d29a1e10ebd1ebf37",
+      "size": 10314914,
       "format": "tar.gz",
-      "releaseTag": "v0.22.0",
+      "releaseTag": "v0.23.0",
       "binaries": {
         "sccache": {
-          "path": "sccache-v0.22.0-x86_64-apple-darwin/sccache",
-          "sha256": "4f17a7d6499b7312448760a3c0bb0df9f20ea13a10cbc9ec5707f786d1b11914"
+          "path": "sccache-v0.23.0-x86_64-apple-darwin/sccache",
+          "sha256": "3d91632b4b27224ae4b23e3914adc3db32ed4531d570df3639d79645c73b0e39"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-aarch64-apple-darwin.tar.gz",
-      "sha256": "6dc66b4708994e0fae454f290ec010cb54eb3e1d409580c1c4bd5e99aad0d2ab",
-      "size": 8808753,
+      "url": "https://github.com/mozilla/sccache/releases/download/v0.23.0/sccache-v0.23.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "7fb58b9f629842d2922912ba81ef27b06c41f32e2b5b44db389b4a98da55753b",
+      "size": 8799281,
       "format": "tar.gz",
-      "releaseTag": "v0.22.0",
+      "releaseTag": "v0.23.0",
       "binaries": {
         "sccache": {
-          "path": "sccache-v0.22.0-aarch64-apple-darwin/sccache",
-          "sha256": "cd6d2c97161b270a3212119d0c86b2d4bd584aa56a1acf2bb1c14dd197a9e8b6"
+          "path": "sccache-v0.23.0-aarch64-apple-darwin/sccache",
+          "sha256": "657d635e1250b2c427abdfd0dda5cfbbbb17201d4001e4b8cf57192d91046525"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "4a66f4175d9492f1b8912113713a4656521f90b9b3cd0189e2ce0f5ccd16ce7d",
-      "size": 11006059,
+      "url": "https://github.com/mozilla/sccache/releases/download/v0.23.0/sccache-v0.23.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "7c206a459043cedd80071427ab405001db4dc839fef9eb39989f24246d3d201e",
+      "size": 11049383,
       "format": "zip",
-      "releaseTag": "v0.22.0",
+      "releaseTag": "v0.23.0",
       "binaries": {
         "sccache.exe": {
-          "path": "sccache-v0.22.0-x86_64-pc-windows-msvc/sccache.exe",
-          "sha256": "de23e22416b3c0eac52a99b4c67a9bf06fb06a0396127e0752bb8953aeac4d7d"
+          "path": "sccache-v0.23.0-x86_64-pc-windows-msvc/sccache.exe",
+          "sha256": "efc8bad318b14a0febcc7f37ee7f3885bf12a38e3f79cf73ea1f8469c1da7199"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-aarch64-pc-windows-msvc.zip",
-      "sha256": "04b9c9eb406089d13deebc0135dcb9f29acba52c201b78f8a4d11c93486d1e9d",
-      "size": 9451355,
+      "url": "https://github.com/mozilla/sccache/releases/download/v0.23.0/sccache-v0.23.0-aarch64-pc-windows-msvc.zip",
+      "sha256": "5164ab83df4848a9654d41f68aaedfcbbe9791a13332fcd7379f784ceeace4fc",
+      "size": 9474106,
       "format": "zip",
-      "releaseTag": "v0.22.0",
+      "releaseTag": "v0.23.0",
       "binaries": {
         "sccache.exe": {
-          "path": "sccache-v0.22.0-aarch64-pc-windows-msvc/sccache.exe",
-          "sha256": "2a14cd0f56a82659ed5b9da40239cc7db280b39d8f4ba1b7e3619fc069c6d570"
+          "path": "sccache-v0.23.0-aarch64-pc-windows-msvc/sccache.exe",
+          "sha256": "a4865b1931a7704f5f244a0ed9e0c6cc9185e21071504bc7d8b3f3dee4f8dd7a"
         }
       }
     }
