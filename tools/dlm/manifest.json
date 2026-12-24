@@ -1,84 +1,71 @@
 {
   "schema": 1,
   "name": "dlm",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "repository": "agourlay/dlm",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/agourlay/dlm/releases/download/v0.9.0/dlm-v0.9.0-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "c4ec75aa790549ad3b6e7cebfd46a9ab9f1eb802b4a9bdfdb115b09345511378",
-      "size": 2958738,
+      "url": "https://github.com/agourlay/dlm/releases/download/v0.10.0/dlm-v0.10.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "a63a6c3ff312403da881fea6254668cc6678b40ae5ead4c8b02861c9a683a5bc",
+      "size": 2960622,
       "format": "tar.gz",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "dlm": {
           "path": "dlm",
-          "sha256": "ddabd220459fcfa15d5a2b0b2af4cc49d759cd2bb541bb54b7a441772511e70e"
+          "sha256": "1c9274c240bfbe7e8f54ec9cea05e61be49e59820f53ca57a7e52fcdb43a8521"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/agourlay/dlm/releases/download/v0.9.0/dlm-v0.9.0-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "69efccd6dc9582fb77dac17653c781d053664164eca6c43d6d18266621e8c78a",
-      "size": 2752320,
+      "url": "https://github.com/agourlay/dlm/releases/download/v0.10.0/dlm-v0.10.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "c264018843c3519f9c54747d10363f85349aa19e63091f28fa0efb8105e18aae",
+      "size": 2743630,
       "format": "tar.gz",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "dlm": {
           "path": "dlm",
-          "sha256": "4f84b534bffa8a978377ea78133f9c1fa87faba7baf534ddefba8aed5dc7a0b3"
+          "sha256": "a582e5972bf71b437a7e0f103f4bbefe4c2d208ded59c0f53118f15baa12ccb3"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/agourlay/dlm/releases/download/v0.9.0/dlm-v0.9.0-x86_64-apple-darwin.tar.gz",
-      "sha256": "9f20852124dba1eca2aac709edab60417c7d6fbaec9fc47ff6ac44ff7ca44dc5",
-      "size": 2873983,
+      "url": "https://github.com/agourlay/dlm/releases/download/v0.10.0/dlm-v0.10.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "c4dc693c948a2476aeab07caeed867d2aed899ba7a2100563032ca082a8519ac",
+      "size": 2880642,
       "format": "tar.gz",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "dlm": {
           "path": "dlm",
-          "sha256": "091f967faa7a42e6f511a05de1e7db5fb9278bcd9d5806c69f62698b2920b3ee"
-        }
-      }
-    },
-    "darwin-arm64": {
-      "url": "https://github.com/agourlay/dlm/releases/download/v0.9.0/dlm-v0.9.0-aarch64-apple-darwin.tar.gz",
-      "sha256": "bc36b5c88e520e3d63a3586ee5485f58dcd976fd1ee176dd5455979250ae5f90",
-      "size": 2672432,
-      "format": "tar.gz",
-      "releaseTag": "v0.9.0",
-      "binaries": {
-        "dlm": {
-          "path": "dlm",
-          "sha256": "aa0172a93956265657b8049d9885e4d175ecc7f8370947141ad1a57c8a504657"
+          "sha256": "ca6e6d3d45de7ca56bc1f8382d044889a3c709411f23e7ed49eba7bdd42a64aa"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/agourlay/dlm/releases/download/v0.9.0/dlm-v0.9.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "016095c7f4e8f87551c9b4d2bf7f620048e6e3f03343a96300d1918970a1e305",
-      "size": 2505735,
+      "url": "https://github.com/agourlay/dlm/releases/download/v0.10.0/dlm-v0.10.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "36442303fd4ce6871fe3d113dd2fc7fa39ad11908f9bd6295ba807910507e966",
+      "size": 2495684,
       "format": "zip",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "dlm.exe": {
           "path": "dlm.exe",
-          "sha256": "ec0d3b8c5b820cfa19a6a62ef73f624da2b250327b8a505dc50ca7319d4d5c3c"
+          "sha256": "274e3833b26169a663d6dbbb5f45f302ef7df234e7cd3a83a45912bba64012f0"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/agourlay/dlm/releases/download/v0.9.0/dlm-v0.9.0-aarch64-pc-windows-msvc.zip",
-      "sha256": "150b677cf4f1248619e2269a939e7a8802da4accc5978573235dd2fdc945a18c",
-      "size": 2468439,
+      "url": "https://github.com/agourlay/dlm/releases/download/v0.10.0/dlm-v0.10.0-aarch64-pc-windows-msvc.zip",
+      "sha256": "fce5bfb56cffea64974870bbe04a6593f6c0be1431a99b626f471bea54f440fb",
+      "size": 2461180,
       "format": "zip",
-      "releaseTag": "v0.9.0",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "dlm.exe": {
           "path": "dlm.exe",
-          "sha256": "f1b9fb4a09757221b24afcc985889bb25d6bd3abedc05d29ec7806f596cbc729"
+          "sha256": "c1fb17013565b45d37c38a95c012626ed17558f796860655c6e61ab843bd37a4"
         }
       }
     }
