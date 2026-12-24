@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "zerv",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "repository": "wislertt/zerv",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/wislertt/zerv/releases/download/v1.0.2/zerv-x86_64-unknown-linux-musl",
-      "sha256": "7f218c2491daeecf19ae4781566c47a575707af80e0a6d407d148fc5dbce3842",
-      "size": 5520224,
+      "url": "https://github.com/wislertt/zerv/releases/download/v1.0.4/zerv-x86_64-unknown-linux-musl",
+      "sha256": "f7bc2ead384ad7754a17372229e558be22b2a6f82378266baf082075cc6a55bf",
+      "size": 5520272,
       "format": "binary",
-      "releaseTag": "v1.0.2",
+      "releaseTag": "v1.0.4",
       "binaries": {
         "zerv": {
           "path": "zerv-x86_64-unknown-linux-musl",
-          "sha256": "7f218c2491daeecf19ae4781566c47a575707af80e0a6d407d148fc5dbce3842"
+          "sha256": "f7bc2ead384ad7754a17372229e558be22b2a6f82378266baf082075cc6a55bf"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/wislertt/zerv/releases/download/v1.0.2/zerv-aarch64-unknown-linux-musl",
-      "sha256": "e2e14a4befc4e8a29cb6cb5e8b6f8caa46d211f97941bf5ffe1c1c092deacc1a",
+      "url": "https://github.com/wislertt/zerv/releases/download/v1.0.4/zerv-aarch64-unknown-linux-musl",
+      "sha256": "fa3bd3a00d3b26e7cf2a7e101890d641b774760518e744ff012e779f0fa0084e",
       "size": 4820224,
       "format": "binary",
-      "releaseTag": "v1.0.2",
+      "releaseTag": "v1.0.4",
       "binaries": {
         "zerv": {
           "path": "zerv-aarch64-unknown-linux-musl",
-          "sha256": "e2e14a4befc4e8a29cb6cb5e8b6f8caa46d211f97941bf5ffe1c1c092deacc1a"
+          "sha256": "fa3bd3a00d3b26e7cf2a7e101890d641b774760518e744ff012e779f0fa0084e"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/wislertt/zerv/releases/download/v1.0.2/zerv-x86_64-apple-darwin",
-      "sha256": "da65d663fe59a4e03b0ae4a3a15fa1ffbc6bc2b232cb74a50f02870fac3acdc8",
+      "url": "https://github.com/wislertt/zerv/releases/download/v1.0.4/zerv-x86_64-apple-darwin",
+      "sha256": "d1b266f3031ff1893f53e7abfd5b7f0763f938c9dc99bf36ffa35b4d6039ac9c",
       "size": 5291200,
       "format": "binary",
-      "releaseTag": "v1.0.2",
+      "releaseTag": "v1.0.4",
       "binaries": {
         "zerv": {
           "path": "zerv-x86_64-apple-darwin",
-          "sha256": "da65d663fe59a4e03b0ae4a3a15fa1ffbc6bc2b232cb74a50f02870fac3acdc8"
+          "sha256": "d1b266f3031ff1893f53e7abfd5b7f0763f938c9dc99bf36ffa35b4d6039ac9c"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/wislertt/zerv/releases/download/v1.0.2/zerv-aarch64-apple-darwin",
-      "sha256": "d07e8152d4fca939704c04277cf5e932b75821aeff5cf10f9dcabdd87454d3e4",
+      "url": "https://github.com/wislertt/zerv/releases/download/v1.0.4/zerv-aarch64-apple-darwin",
+      "sha256": "b1fc3518cfeb4573728664173d587bcfbdfa6ad03fb5ddedfda92baa1db423f1",
       "size": 4906256,
       "format": "binary",
-      "releaseTag": "v1.0.2",
+      "releaseTag": "v1.0.4",
       "binaries": {
         "zerv": {
           "path": "zerv-aarch64-apple-darwin",
-          "sha256": "d07e8152d4fca939704c04277cf5e932b75821aeff5cf10f9dcabdd87454d3e4"
+          "sha256": "b1fc3518cfeb4573728664173d587bcfbdfa6ad03fb5ddedfda92baa1db423f1"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/wislertt/zerv/releases/download/v1.0.2/zerv-x86_64-pc-windows-msvc.exe",
-      "sha256": "4415c7d165975168e17a1328e2e825ba59f1aea56d51f89a69e4b93bb2ada362",
+      "url": "https://github.com/wislertt/zerv/releases/download/v1.0.4/zerv-x86_64-pc-windows-msvc.exe",
+      "sha256": "8dba455e556947280612556b42146751e7ae1831c99ce0a458b8c55267c73a57",
       "size": 5918720,
       "format": "binary",
-      "releaseTag": "v1.0.2",
+      "releaseTag": "v1.0.4",
       "binaries": {
         "zerv.exe": {
           "path": "zerv-x86_64-pc-windows-msvc.exe",
-          "sha256": "4415c7d165975168e17a1328e2e825ba59f1aea56d51f89a69e4b93bb2ada362"
+          "sha256": "8dba455e556947280612556b42146751e7ae1831c99ce0a458b8c55267c73a57"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/wislertt/zerv/releases/download/v1.0.2/zerv-aarch64-pc-windows-msvc.exe",
-      "sha256": "b1eea16533dd8409cb1bae644d58bd07eba557851256ad6e352dfccac90986a3",
+      "url": "https://github.com/wislertt/zerv/releases/download/v1.0.4/zerv-aarch64-pc-windows-msvc.exe",
+      "sha256": "0dab9fdf1584269c9a73b1343967639303e6c3996d61bd5abb2c8289fb0c977d",
       "size": 4984832,
       "format": "binary",
-      "releaseTag": "v1.0.2",
+      "releaseTag": "v1.0.4",
       "binaries": {
         "zerv.exe": {
           "path": "zerv-aarch64-pc-windows-msvc.exe",
-          "sha256": "b1eea16533dd8409cb1bae644d58bd07eba557851256ad6e352dfccac90986a3"
+          "sha256": "0dab9fdf1584269c9a73b1343967639303e6c3996d61bd5abb2c8289fb0c977d"
         }
       }
     }
