@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "rfc9162-log",
+  "version": "0.16.0",
+  "repository": "stackhands/rfc9162",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/stackhands/rfc9162/releases/download/v0.16.0/rfc9162-sidecar-0.16.0-x86_64-linux-musl",
+      "sha256": "028bb737210e35ab57fd0c1f2077537d4661c4e61a1ee63e452595b5099f1f9c",
+      "size": 1845752,
+      "format": "binary",
+      "releaseTag": "v0.16.0",
+      "binaries": {
+        "rfc9162-sidecar": {
+          "path": "rfc9162-sidecar-0.16.0-x86_64-linux-musl",
+          "sha256": "028bb737210e35ab57fd0c1f2077537d4661c4e61a1ee63e452595b5099f1f9c"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/stackhands/rfc9162/releases/download/v0.16.0/rfc9162-sidecar-0.16.0-aarch64-linux-musl",
+      "sha256": "d16fcffa2bfd2a042d9ed4530db3bc22a7352bb90795991dc1ed7bda0af1dbf4",
+      "size": 1775304,
+      "format": "binary",
+      "releaseTag": "v0.16.0",
+      "binaries": {
+        "rfc9162-sidecar": {
+          "path": "rfc9162-sidecar-0.16.0-aarch64-linux-musl",
+          "sha256": "d16fcffa2bfd2a042d9ed4530db3bc22a7352bb90795991dc1ed7bda0af1dbf4"
+        }
+      }
+    }
+  }
+}
