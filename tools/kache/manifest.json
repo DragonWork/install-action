@@ -1,156 +1,156 @@
 {
   "schema": 1,
   "name": "kache",
-  "version": "2.5.1",
+  "version": "2.6.0",
   "repository": "kunobi-ninja/kache",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "af8c4f205bde66cf650efd35d9d912f9d631e3a19cbe410850600186cb9d00f1",
-      "size": 19296182,
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "8777f1ed84f04a5951e1d556599e5ab5fbd25ce7f547e324a9392b7c82db958f",
+      "size": 19556582,
       "format": "tar.gz",
-      "releaseTag": "v2.5.1",
+      "releaseTag": "v2.6.0",
       "binaries": {
         "kache": {
           "path": "kache",
-          "sha256": "92f157e22233793d956c195895b47cdb6ae8f1fa49011d2b357ba31e7a5f65d2"
+          "sha256": "52ae02e41d3d43056da2e673707def321e251663842a128a356c714d2bcb705d"
         },
         "kache-engine": {
           "path": "kache-engine",
-          "sha256": "f68caef6585dfa29bcfb9738f95648d17c566ed8ca0036451ccf0d24f16f2df0"
+          "sha256": "fc0bba37be30058974606b2f558a165ce9d729aede2975bd9c5a5a9c4308ea46"
         },
         "kache-clang-cl": {
           "path": "kache-clang-cl",
-          "sha256": "9b5a89eef76849b4baffe9b57bf65121c2a973c3af1890a5b23aab68dfbc6241"
+          "sha256": "9f115d7736b74036e08e8e0499ddc23342511f43335bbf830563fb95a66d0917"
         },
         "kache-cl": {
           "path": "kache-cl",
-          "sha256": "e95505c30f4ad831a453f27d5ab021bbf5f0efdde8eed8efd074bee53abd7fc9"
+          "sha256": "12663397b0492dcc8bb09d1c138c7d4e9b2535a44db819943a99617efb4081c5"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "183f6c69006fe37741bd0c2deb56747815349f7760695262dbca71b1bb83de93",
-      "size": 17649062,
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "5e7e27f5fedf0370003ea36f1c18b5493d58f0802830026a6d818fd2748cf7f0",
+      "size": 17875069,
       "format": "tar.gz",
-      "releaseTag": "v2.5.1",
+      "releaseTag": "v2.6.0",
       "binaries": {
         "kache": {
           "path": "kache",
-          "sha256": "5cdbb0c259c3e64dd038936805abf4dd0f68fcc4951413ed75621775ba223c3b"
+          "sha256": "f55b3c70759b7ef46dd7c40806e10b35a060bce95d997c6f5e9b9fde70fc1a9c"
         },
         "kache-engine": {
           "path": "kache-engine",
-          "sha256": "201c66877a09180fb5978e5bc412c3ef25d825661704ed8bbd7d3c4e97ca1e79"
+          "sha256": "dcf97b7c84c019463f90bc4313174fbe8e58a2d40df2f647ea8d772866870181"
         },
         "kache-clang-cl": {
           "path": "kache-clang-cl",
-          "sha256": "9fad83f5a1eebe7d032c05d52cec0e1e0f867589dd6bcf68211f75da36d68456"
+          "sha256": "ee538170b006d934371fe8f79dc93936f35c16ef0018cbc15527e19b7030b54f"
         },
         "kache-cl": {
           "path": "kache-cl",
-          "sha256": "ab35867710681b7a114c8fa29ad5855fd5c8113134a9817ba14e96b5bb65974f"
+          "sha256": "2ae649cd1d89117b5fb4d171070fd23ed06bafd6fbaff3ca07ac75dca20006f4"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-x86_64-apple-darwin.tar.gz",
-      "sha256": "dcf87ab0ccaeba1402cac9b371c221ee507ec4e0eaab9399c42453a178fb8c8b",
-      "size": 18573333,
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-x86_64-apple-darwin.tar.gz",
+      "sha256": "77d0ec57093c79df1ae6401455e96a37f896d8bd6dbdeae361d75d04553f9eb2",
+      "size": 18884110,
       "format": "tar.gz",
-      "releaseTag": "v2.5.1",
+      "releaseTag": "v2.6.0",
       "binaries": {
         "kache": {
           "path": "kache",
-          "sha256": "bc903c614245c021a37d47995b418868df12566e43aab8b6924355eb538fb8f2"
+          "sha256": "27cdf3403291b8260456e3c7baf985f239ba804401cda262285adfb0b9cadd1d"
         },
         "kache-engine": {
           "path": "kache-engine",
-          "sha256": "62f1b5aca56ba02c0a252574c6492fa777f98c831d4289c4ebbcae22d530f355"
+          "sha256": "2062d1611d935364a4ded34aa8044541c2593c6cf8490276093e05d7e7668534"
         },
         "kache-clang-cl": {
           "path": "kache-clang-cl",
-          "sha256": "54d17c52abe33466d5b6fd72915dc9678991caf557a252d6959b8334ed0bda4f"
+          "sha256": "e6d296c0e263e34d6de610dab222dbe2711c91ce375db2972ef0b7f5d580ba0f"
         },
         "kache-cl": {
           "path": "kache-cl",
-          "sha256": "b95ec76a71887b64d97f4c419d2cfd8dc2f20e04772809b67615316411a1c3ab"
+          "sha256": "5fd6848e0d3ccb25ba7debe32124a564581b113c18fb15004e8c7b53098feb95"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-aarch64-apple-darwin.tar.gz",
-      "sha256": "012c57eb31c29f6ee29d575bf70a8fd5b27dce86a0c89447a40619b1c517a809",
-      "size": 16289859,
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-aarch64-apple-darwin.tar.gz",
+      "sha256": "19aaff0c47a40168ca41e633975be12f4b19e8df1dac288d7c787094f82d1f4f",
+      "size": 16535837,
       "format": "tar.gz",
-      "releaseTag": "v2.5.1",
+      "releaseTag": "v2.6.0",
       "binaries": {
         "kache": {
           "path": "kache",
-          "sha256": "f7a61a0ffb0b9955f37b2c689e5767d77cdd2eb01ec760b666a3e82e7c271a15"
+          "sha256": "c99d7c6398daa57dc07e84b6ba3e17d3532df557ab2c35ec311e6654c52d9885"
         },
         "kache-engine": {
           "path": "kache-engine",
-          "sha256": "ef149c55c527108a4f4e05eaa7dd16f8cd12b780648842f377655fa5f0bfee53"
+          "sha256": "75dcbec82e2c656bd8d4cced8e22c145c6c8000f3c354fa2b0201bdc4b61eb94"
         },
         "kache-clang-cl": {
           "path": "kache-clang-cl",
-          "sha256": "6d6ca02ae53db5ff6f3d785f0e3c4d8ede17b2a42d5623d8abb6c54a6b829a73"
+          "sha256": "44ef6020a4133c2b62129ab4cc3681aea6d7af310da3321ebf979d8ada18fdab"
         },
         "kache-cl": {
           "path": "kache-cl",
-          "sha256": "5d5b457365b9f9baa1e8e447cbbeccf7a3a9206402fe2ef8a5c48d0b6653099a"
+          "sha256": "6c6c43ace74aa0216e5aa4bd4c40554097082a140b482bf13f74bba6ff6cf1b4"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-x86_64-pc-windows-msvc.zip",
-      "sha256": "ed24031add8d4205daf173126b6fcf51102285e25a52aa9d6ecc1226f2e84e32",
-      "size": 20373058,
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-x86_64-pc-windows-msvc.zip",
+      "sha256": "23d8b2abd6dc70d7f01865c98d84995893819db19343d9fa8acea6bb9751b5b3",
+      "size": 20682743,
       "format": "zip",
-      "releaseTag": "v2.5.1",
+      "releaseTag": "v2.6.0",
       "binaries": {
         "kache.exe": {
           "path": "kache.exe",
-          "sha256": "b71bd6beebc4b58c3fbfa7c581e90506ea0f0abf1d9c0e05eeaaf01f509a0913"
+          "sha256": "1e185f26df239f91f3c948eb8196cb71e1b7fec3f65a45524cabcef7273652d6"
         },
         "kache-engine.exe": {
           "path": "kache-engine.exe",
-          "sha256": "3d2a998122f165c0bc06dd0bc19e45c2f34ee26882c8d88802699917b1334026"
+          "sha256": "1743ae48b6ac2c56b77c370bbd5e33a1ac0364c5193f7586beb2ea7840fc6e0b"
         },
         "kache-clang-cl.exe": {
           "path": "kache-clang-cl.exe",
-          "sha256": "90fc1c4a8736ca41395d827853bcabda928cf666db23092afaa96c5de01a4a91"
+          "sha256": "789773eafc89c7bf5465b4af35fa978481ca09cd0b343298d9941a63682f2b47"
         },
         "kache-cl.exe": {
           "path": "kache-cl.exe",
-          "sha256": "81d8ff65150d89b140f185c7d3ef3139a3a88140cca2cdd9498a854c14958268"
+          "sha256": "4cee01eb27b1da7f7b177b672a7ec9c5052a327af14038cac0a04b816829d341"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-aarch64-pc-windows-msvc.zip",
-      "sha256": "9b2bd7c2931b9c61a6fe24a56aed335ed682454a7bd806664a0ffa24031ffccb",
-      "size": 18568725,
+      "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.6.0/kache-aarch64-pc-windows-msvc.zip",
+      "sha256": "b35a224e2fb3e101089a79d8cea2f251ee9cf99ef1db05f30c491fcc10010580",
+      "size": 18844647,
       "format": "zip",
-      "releaseTag": "v2.5.1",
+      "releaseTag": "v2.6.0",
       "binaries": {
         "kache.exe": {
           "path": "kache.exe",
-          "sha256": "50b99f9d651f31be24c4a874eccceeb89db82a7e3099db23e2d6579386bda35e"
+          "sha256": "d87c086619ddbe2d71af70e7e3fe6402b23741a95e70c902c3728714ad665155"
         },
         "kache-engine.exe": {
           "path": "kache-engine.exe",
-          "sha256": "f605cf77a071a0274c233128b18d8ca639bf6bd55b2e184901e23681c9155446"
+          "sha256": "6f91c6afc970de4549de5d8c091d5840b8a898746f040955d512e4a2343fdd8a"
         },
         "kache-clang-cl.exe": {
           "path": "kache-clang-cl.exe",
-          "sha256": "e6d75dfdb7686e78407e1092f3758704a92a9128f1afa17eb781dda40e49b676"
+          "sha256": "577f2f601455317c5fe693c3616376f7ac97abd34c578c1eedcf28f8a13dbfbd"
         },
         "kache-cl.exe": {
           "path": "kache-cl.exe",
-          "sha256": "59a6d3e5ab67333fe80692a2d79e4e8915ecf73c265661c9b0df425df60e3742"
+          "sha256": "bb74393a7d071e6735ddb319da3fe887d835012a0c33997e0a6bfb61c31b0c62"
         }
       }
     }
