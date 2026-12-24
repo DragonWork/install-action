@@ -1,19 +1,45 @@
 {
   "schema": 1,
   "name": "nickel-lang-lsp",
-  "version": "1.18.0",
+  "version": "1.19.0",
   "repository": "nickel-lang/nickel",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/nickel-lang/nickel/releases/download/1.18.0/nls-x86_64-windows.exe",
-      "releaseTag": "1.18.0",
-      "sha256": "7e06876c087a180968bee1c83c4d2e29bf7c443cf51fa858ae5f31c8c2c13bfd",
-      "size": 21312512,
+    "linux-x64": {
+      "url": "https://github.com/nickel-lang/nickel/releases/download/1.19.0/nls-x86_64-linux",
+      "sha256": "50cf62995d4d95b17c146b0af6fff6a80d822378d98b0fe7edacf7f7d07048bc",
+      "size": 18847896,
       "format": "binary",
+      "releaseTag": "1.19.0",
       "binaries": {
-        "nls.exe": {
-          "path": "nls-x86_64-windows.exe",
-          "sha256": "7e06876c087a180968bee1c83c4d2e29bf7c443cf51fa858ae5f31c8c2c13bfd"
+        "nls": {
+          "path": "nls-x86_64-linux",
+          "sha256": "50cf62995d4d95b17c146b0af6fff6a80d822378d98b0fe7edacf7f7d07048bc"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/nickel-lang/nickel/releases/download/1.19.0/nls-arm64-linux",
+      "sha256": "7295ab1da5b619c99908cb8b5ff3d17d6ae93e3c9af8e49eed792017bafee636",
+      "size": 16924352,
+      "format": "binary",
+      "releaseTag": "1.19.0",
+      "binaries": {
+        "nls": {
+          "path": "nls-arm64-linux",
+          "sha256": "7295ab1da5b619c99908cb8b5ff3d17d6ae93e3c9af8e49eed792017bafee636"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/nickel-lang/nickel/releases/download/1.19.0/nls-arm64-macos",
+      "sha256": "7002171010d28d2b38a5b391146576ba1e2655de7393c9ab597fa2bb9eb9cd88",
+      "size": 15892400,
+      "format": "binary",
+      "releaseTag": "1.19.0",
+      "binaries": {
+        "nls": {
+          "path": "nls-arm64-macos",
+          "sha256": "7002171010d28d2b38a5b391146576ba1e2655de7393c9ab597fa2bb9eb9cd88"
         }
       }
     }
