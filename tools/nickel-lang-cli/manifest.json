@@ -1,19 +1,45 @@
 {
   "schema": 1,
   "name": "nickel-lang-cli",
-  "version": "1.18.0",
+  "version": "1.19.0",
   "repository": "nickel-lang/nickel",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/nickel-lang/nickel/releases/download/1.18.0/nickel-x86_64-windows.exe",
-      "releaseTag": "1.18.0",
-      "sha256": "efd2192fe1ed17e9a8c1063d90810e5fd6ebc3d057d4d9619cb2ff074800d274",
-      "size": 35698176,
+    "linux-x64": {
+      "url": "https://github.com/nickel-lang/nickel/releases/download/1.19.0/nickel-x86_64-linux",
+      "sha256": "3cd57845ee5adb9c2b6856cb96357c0d3347e9be4195274dd09d439ccc66a91e",
+      "size": 32156872,
       "format": "binary",
+      "releaseTag": "1.19.0",
       "binaries": {
-        "nickel.exe": {
-          "path": "nickel-x86_64-windows.exe",
-          "sha256": "efd2192fe1ed17e9a8c1063d90810e5fd6ebc3d057d4d9619cb2ff074800d274"
+        "nickel": {
+          "path": "nickel-x86_64-linux",
+          "sha256": "3cd57845ee5adb9c2b6856cb96357c0d3347e9be4195274dd09d439ccc66a91e"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/nickel-lang/nickel/releases/download/1.19.0/nickel-arm64-linux",
+      "sha256": "2f836f348b343ea51c96c3743facec57a9043d15d0388d87c9512767e4c5884e",
+      "size": 28452304,
+      "format": "binary",
+      "releaseTag": "1.19.0",
+      "binaries": {
+        "nickel": {
+          "path": "nickel-arm64-linux",
+          "sha256": "2f836f348b343ea51c96c3743facec57a9043d15d0388d87c9512767e4c5884e"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/nickel-lang/nickel/releases/download/1.19.0/nickel-arm64-macos",
+      "sha256": "9a182c4427eb5817c7c92bb5f6ddd5347fe42a2516b108613aec4cfd10d8949c",
+      "size": 26902000,
+      "format": "binary",
+      "releaseTag": "1.19.0",
+      "binaries": {
+        "nickel": {
+          "path": "nickel-arm64-macos",
+          "sha256": "9a182c4427eb5817c7c92bb5f6ddd5347fe42a2516b108613aec4cfd10d8949c"
         }
       }
     }
