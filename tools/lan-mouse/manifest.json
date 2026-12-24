@@ -1,19 +1,45 @@
 {
   "schema": 1,
   "name": "lan-mouse",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "repository": "feschber/lan-mouse",
   "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/feschber/lan-mouse/releases/download/v0.12.0/lan-mouse_0.12.0_amd64.deb",
+      "sha256": "e6e1354163017b7aa440b479f0c6b5ee79bf3788d50782d54d4908574463462d",
+      "size": 4380854,
+      "format": "deb",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "lan-mouse": {
+          "path": "usr/bin/lan-mouse",
+          "sha256": "80858f333fafff334c949e1507f7c854a80dbe6a309339500e67d04197a160a9"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/feschber/lan-mouse/releases/download/v0.12.0/lan-mouse_0.12.0_arm64.deb",
+      "sha256": "a7e1d6314147fb1deecfa34bd26af7b5a29e1fa639c9df2796ae6c72af10ca2e",
+      "size": 3990186,
+      "format": "deb",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "lan-mouse": {
+          "path": "usr/bin/lan-mouse",
+          "sha256": "0907b6ec48ce5d03bcd6aec52cb9c31ed1c81446811ecf787451693eeccfb37b"
+        }
+      }
+    },
     "win32-x64": {
-      "url": "https://github.com/feschber/lan-mouse/releases/download/v0.11.0/lan-mouse-windows-x86_64.zip",
-      "releaseTag": "v0.11.0",
-      "sha256": "f94f4e9bc6e64c5f97f497e6491f3cf478c80f2b2a3e13d88ea18cea581c06a0",
-      "size": 28608065,
+      "url": "https://github.com/feschber/lan-mouse/releases/download/v0.12.0/lan-mouse-windows-x86_64.zip",
+      "sha256": "9c28230fccdb984da367e9b951109d1bc25ecb7d0f9b2da3b32f1ffa24005871",
+      "size": 27085148,
       "format": "zip",
+      "releaseTag": "v0.12.0",
       "binaries": {
         "lan-mouse.exe": {
           "path": "lan-mouse.exe",
-          "sha256": "7cc530d04332cc5fa9cb63607a1e61e080b8baed4578a725cb10a6bf6c68481b"
+          "sha256": "2bce64a8b5490875eeeb11113eed5736dd0c359559565865a121b869c39db0fc"
         }
       }
     }
