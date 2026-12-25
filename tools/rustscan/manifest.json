@@ -1,32 +1,84 @@
 {
   "schema": 1,
   "name": "rustscan",
-  "version": "2.4.1",
+  "version": "3.0.0",
   "repository": "bee-san/RustScan",
   "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/bee-san/RustScan/releases/download/3.0.0/rustscan_3.0.0-1_amd64.deb",
+      "sha256": "ddbe93447565e57c33b224f34631b52c1877c6c7fd0052ea58507f1a8949a563",
+      "size": 1892768,
+      "format": "deb",
+      "releaseTag": "3.0.0",
+      "binaries": {
+        "rustscan": {
+          "path": "./usr/bin/rustscan",
+          "sha256": "1db0316f7482c32660b24eb4b9ab82216f4ae1ae8ec997d507304925d7588de3"
+        }
+      }
+    },
     "linux-arm64": {
-      "url": "https://github.com/bee-san/RustScan/releases/download/2.4.1/aarch64-linux-rustscan.zip",
-      "releaseTag": "2.4.1",
-      "sha256": "4f49103e2dfc9e9709a36da2cd61f1f81613f8d0a203307f750439fc3ce39eae",
-      "size": 2054366,
-      "format": "zip",
+      "url": "https://github.com/bee-san/RustScan/releases/download/3.0.0/aarch64-linux-rustscan.tar.gz",
+      "sha256": "66718f51d1b0717cd820c8e0fa5861469d844a2aefafe782999aa46fd220c6f4",
+      "size": 2130398,
+      "format": "tar.gz",
+      "releaseTag": "3.0.0",
       "binaries": {
         "rustscan": {
           "path": "rustscan",
-          "sha256": "15aa8a9b51332e6500a7f3a8d98a53f87da99a92ce74b7dff12c21fd8bc4ba03"
+          "sha256": "f2fac95e860e0986ef65428148728396540efd21cbc3997373eec8348f054610"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/bee-san/RustScan/releases/download/3.0.0/x86_64-macos-rustscan.tar.gz",
+      "sha256": "2616d5b0404d666a94d4f2a5ed836bd2151b783e0735c7f4cb101449787f4b6c",
+      "size": 2156958,
+      "format": "tar.gz",
+      "releaseTag": "3.0.0",
+      "binaries": {
+        "rustscan": {
+          "path": "rustscan",
+          "sha256": "36d57469f889d05832211e10e25abb112ba9b069ca00810fee449998daffe2f5"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/bee-san/RustScan/releases/download/3.0.0/aarch64-macos-rustscan.tar.gz",
+      "sha256": "e2e1880f0ac89b7324ed1bdf579eb88d0f359364bcd3dfb7ae4fd3b213ad1e25",
+      "size": 1962949,
+      "format": "tar.gz",
+      "releaseTag": "3.0.0",
+      "binaries": {
+        "rustscan": {
+          "path": "rustscan",
+          "sha256": "bd5af652fcc109a2d8321a5ea10b7c3effeae0c6044676796f1041d2d99e5947"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/bee-san/RustScan/releases/download/2.4.1/x86_64-windows-rustscan.exe.zip",
-      "releaseTag": "2.4.1",
-      "sha256": "e26c16f3adccb3c9dd737068941d1de850939b80193c5156218079582f5a7685",
-      "size": 2058866,
+      "url": "https://github.com/bee-san/RustScan/releases/download/3.0.0/x86_64-windows-rustscan.zip",
+      "sha256": "99a522c1191a56fbabd4770d5b7b2f93677a4fff9c50f81f17cbb1349511f029",
+      "size": 2060632,
       "format": "zip",
+      "releaseTag": "3.0.0",
       "binaries": {
         "rustscan.exe": {
           "path": "rustscan.exe",
-          "sha256": "273a1d95b66f9f4dd8a36669a7834c3648fd9871b75071249cb5b080a15050df"
+          "sha256": "ab2b5a62924e12347cd41d74e2c66fda5d90a01d3f9a76c1537288e216d76ddd"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/bee-san/RustScan/releases/download/3.0.0/aarch64-windows-rustscan.zip",
+      "sha256": "66929da904e52f38cc718a0ec1ca83a6e26be3d9989ad84afc046c8fd0b365d4",
+      "size": 1935219,
+      "format": "zip",
+      "releaseTag": "3.0.0",
+      "binaries": {
+        "rustscan.exe": {
+          "path": "rustscan.exe",
+          "sha256": "cc5d3f063ab8a52fc281fe4ab4a30933224a7758eb5bfbf223ffc9663251cb16"
         }
       }
     }
