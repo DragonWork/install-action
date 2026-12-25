@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "cedar-agent",
+  "version": "0.3.0",
+  "repository": "permitio/cedar-agent",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/permitio/cedar-agent/releases/download/0.3.0/cedar-agent-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "31630efcd0498f33787b17a871fba04d0b0724922f4c1827a202026f6b14513b",
+      "size": 7984990,
+      "format": "tar.gz",
+      "releaseTag": "0.3.0",
+      "binaries": {
+        "cedar-agent": {
+          "path": "cedar-agent",
+          "sha256": "8ce57ba2824dc7daf8190fa022b43cf7796cf96a65508802f509cb259b7e1b87"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/permitio/cedar-agent/releases/download/0.3.0/cedar-agent-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "ec14e99f56b4d76e52ae5ea1e5321f993a45ea1bd92cb7809b12920f4f5ea533",
+      "size": 7927117,
+      "format": "tar.gz",
+      "releaseTag": "0.3.0",
+      "binaries": {
+        "cedar-agent": {
+          "path": "cedar-agent",
+          "sha256": "0106b905eccaea92c0f66698f2dbd233a50a8d048d611039ca31699f23dd96ba"
+        }
+      }
+    }
+  }
+}
