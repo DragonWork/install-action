@@ -1,19 +1,71 @@
 {
   "schema": 1,
   "name": "protoc-gen-buffa",
-  "version": "0.9.2",
+  "version": "0.10.0",
   "repository": "anthropics/buffa",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/anthropics/buffa/releases/download/v0.9.2/protoc-gen-buffa-v0.9.2-windows-x86_64.exe",
-      "releaseTag": "v0.9.2",
-      "sha256": "d6346bda11fa0845f46e43935a2c17beb5dcfe56b96db9109a4db88ea0f47814",
-      "size": 5700608,
+    "linux-x64": {
+      "url": "https://github.com/anthropics/buffa/releases/download/v0.10.0/protoc-gen-buffa-v0.10.0-linux-x86_64",
+      "sha256": "6dbbb81c1810f4badd1bab9787c13b991bbde5ab7c136897a2c7a74ed9a8fe64",
+      "size": 5191112,
       "format": "binary",
+      "releaseTag": "v0.10.0",
+      "binaries": {
+        "protoc-gen-buffa": {
+          "path": "protoc-gen-buffa-v0.10.0-linux-x86_64",
+          "sha256": "6dbbb81c1810f4badd1bab9787c13b991bbde5ab7c136897a2c7a74ed9a8fe64"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/anthropics/buffa/releases/download/v0.10.0/protoc-gen-buffa-v0.10.0-linux-aarch64",
+      "sha256": "80956df6c03cb2fdbc296fdc9f0aa40209e78e4d32e6c80951ec17bba980c358",
+      "size": 4362432,
+      "format": "binary",
+      "releaseTag": "v0.10.0",
+      "binaries": {
+        "protoc-gen-buffa": {
+          "path": "protoc-gen-buffa-v0.10.0-linux-aarch64",
+          "sha256": "80956df6c03cb2fdbc296fdc9f0aa40209e78e4d32e6c80951ec17bba980c358"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/anthropics/buffa/releases/download/v0.10.0/protoc-gen-buffa-v0.10.0-darwin-x86_64",
+      "sha256": "e575003d503b71d0c283952949bea923f55fcb6e4522ddcae3ceff4737848e80",
+      "size": 5104568,
+      "format": "binary",
+      "releaseTag": "v0.10.0",
+      "binaries": {
+        "protoc-gen-buffa": {
+          "path": "protoc-gen-buffa-v0.10.0-darwin-x86_64",
+          "sha256": "e575003d503b71d0c283952949bea923f55fcb6e4522ddcae3ceff4737848e80"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/anthropics/buffa/releases/download/v0.10.0/protoc-gen-buffa-v0.10.0-darwin-aarch64",
+      "sha256": "5efa8d512138fac71aac47e7e028d3b7412cd993431c1d3b1da65e7691fa6d1e",
+      "size": 4085488,
+      "format": "binary",
+      "releaseTag": "v0.10.0",
+      "binaries": {
+        "protoc-gen-buffa": {
+          "path": "protoc-gen-buffa-v0.10.0-darwin-aarch64",
+          "sha256": "5efa8d512138fac71aac47e7e028d3b7412cd993431c1d3b1da65e7691fa6d1e"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/anthropics/buffa/releases/download/v0.10.0/protoc-gen-buffa-v0.10.0-windows-x86_64.exe",
+      "sha256": "c0918c80eee3b48539b62858f6639fa81b5bbd525842411a14c45de16f7b6698",
+      "size": 6158336,
+      "format": "binary",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "protoc-gen-buffa.exe": {
-          "path": "protoc-gen-buffa-v0.9.2-windows-x86_64.exe",
-          "sha256": "d6346bda11fa0845f46e43935a2c17beb5dcfe56b96db9109a4db88ea0f47814"
+          "path": "protoc-gen-buffa-v0.10.0-windows-x86_64.exe",
+          "sha256": "c0918c80eee3b48539b62858f6639fa81b5bbd525842411a14c45de16f7b6698"
         }
       }
     }
