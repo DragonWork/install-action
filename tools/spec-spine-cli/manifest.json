@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "spec-spine-cli",
+  "version": "0.33.0",
+  "repository": "statecrafting/spec-spine",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/statecrafting/spec-spine/releases/download/v0.33.0/spec-spine-v0.33.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "2802679a616e0325403da8d18024e91713d5bdfbab5838faacd495d5a864f9ba",
+      "size": 4928586,
+      "format": "tar.gz",
+      "releaseTag": "v0.33.0",
+      "binaries": {
+        "spec-spine": {
+          "path": "./spec-spine",
+          "sha256": "7215236539acfaf92f963f7f21974bb0cd5b10c4c3866dd1e6df95d327825f95"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/statecrafting/spec-spine/releases/download/v0.33.0/spec-spine-v0.33.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "7f9ec0a89b78f348959f1e8e016dac91eb337761a1e9c28d4a779e24f7c25721",
+      "size": 4659331,
+      "format": "tar.gz",
+      "releaseTag": "v0.33.0",
+      "binaries": {
+        "spec-spine": {
+          "path": "./spec-spine",
+          "sha256": "82ce3f0909e598e87479aba8c59e103a29a32f7c2ed34e318d66ddfc31603051"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/statecrafting/spec-spine/releases/download/v0.33.0/spec-spine-v0.33.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "e4bef68851df81025a4e3241c1f9688ee5c1d3176da9d579527d71261025fd4b",
+      "size": 4715099,
+      "format": "tar.gz",
+      "releaseTag": "v0.33.0",
+      "binaries": {
+        "spec-spine": {
+          "path": "./spec-spine",
+          "sha256": "3944e42bf732e0837a3aae462b30bd159da82274497a789764044230e43b117b"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/statecrafting/spec-spine/releases/download/v0.33.0/spec-spine-v0.33.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "067ed98458796ff7fea971bf75a1e8a8b5e807d5895d7b4b1ee1ba1d74924e3a",
+      "size": 4391264,
+      "format": "tar.gz",
+      "releaseTag": "v0.33.0",
+      "binaries": {
+        "spec-spine": {
+          "path": "./spec-spine",
+          "sha256": "5fcb2df6489ecc519befb50e3630415bdcb45b779583656039db5fb943def9eb"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/statecrafting/spec-spine/releases/download/v0.33.0/spec-spine-v0.33.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "222f372f94e70d1e3509c2bf6d9472c5387de93d8f9d5f9e10f5e9c1eb2e5ae4",
+      "size": 4608004,
+      "format": "zip",
+      "releaseTag": "v0.33.0",
+      "binaries": {
+        "spec-spine.exe": {
+          "path": "spec-spine.exe",
+          "sha256": "fce9e724fd6e291798a1548b5b40a0c50a024a52443d7712fcd52ba3fe5d1121"
+        }
+      }
+    }
+  }
+}
