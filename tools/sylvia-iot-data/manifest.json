@@ -1,45 +1,58 @@
 {
   "schema": 1,
   "name": "sylvia-iot-data",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "repository": "woofdogtw/sylvia-iot-core",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.6.1/sylvia-iot-data-x86_64.tar.xz",
-      "sha256": "d5dc5bdb6268fe470d5a5490383a809696e6e45adcbad66ecad06d9a1f83156a",
-      "size": 6847424,
+      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.6.2/sylvia-iot-data-x86_64.tar.xz",
+      "sha256": "f87e13183c9582baee6d29663895741cacf324e6d6dbfc6490fbceb434cf055c",
+      "size": 7016668,
       "format": "tar.xz",
-      "releaseTag": "v0.6.1",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "sylvia-iot-data": {
           "path": "sylvia-iot-data",
-          "sha256": "cdd485e5f483376132954db317add73421a3a56662008eed3e2c09cb8099141b"
+          "sha256": "873a233a0db7b4ddd522d6fc9dbcd485410ff60aed7c8a9126a670beff7ca0c1"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.6.1/sylvia-iot-data-arm64.tar.xz",
-      "sha256": "c63f6a05788e0e8a724e1badb6a4f2f0b29f6e6900e4efe8fa7dd6c2b4da82ec",
-      "size": 5968080,
+      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.6.2/sylvia-iot-data-arm64.tar.xz",
+      "sha256": "6b9ec8c28566b9f429f45bc047baa17d3e26c54d167cc78243423ab33002f968",
+      "size": 6116848,
       "format": "tar.xz",
-      "releaseTag": "v0.6.1",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "sylvia-iot-data": {
           "path": "sylvia-iot-data",
-          "sha256": "a639961b0668172dc779cd312dd50bc562cce8132acd42391bc9dcbbe4ca7c76"
+          "sha256": "9003d0e7448852e2fa21aa9e9aaedbe455e5c708b59bb2c9739f65c71d85e222"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.6.1/sylvia-iot-data-x86_64-windows.zip",
-      "sha256": "a6bbb6b0c671527bbaa85a771c4cb2d1e1d643e037078fb27b0970a1b982fb89",
-      "size": 9285774,
+      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.6.2/sylvia-iot-data-x86_64-windows.zip",
+      "sha256": "a0873d935d8773b8ab2935c33f76dc0a5b9649188c3132ed03f0f0b4811c613c",
+      "size": 9297319,
       "format": "zip",
-      "releaseTag": "v0.6.1",
+      "releaseTag": "v0.6.2",
       "binaries": {
         "sylvia-iot-data.exe": {
           "path": "sylvia-iot-data.exe",
-          "sha256": "d4e7c11fd0b5ec0ffdf33fc2fd14ec1d7c10dfb07f1959ea23470249b59d4b27"
+          "sha256": "bf9e8c45d0cb9676a7f386b4c3f2e594aae663261fa3fcad9ed6badfa806ec44"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/woofdogtw/sylvia-iot-core/releases/download/v0.6.2/sylvia-iot-data-arm64-windows.zip",
+      "sha256": "a5229e1c36d89d31e729bc9139eede320dea87d2d7b72c1afd18e7c57587492e",
+      "size": 8511191,
+      "format": "zip",
+      "releaseTag": "v0.6.2",
+      "binaries": {
+        "sylvia-iot-data.exe": {
+          "path": "sylvia-iot-data.exe",
+          "sha256": "e6b0d79f0fab6f3ac3ac36d0e5f2f60aaa922082ba53fda2ce8ef4d7f8abc7a6"
         }
       }
     }
