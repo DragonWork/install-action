@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "leetcode-cli",
+  "version": "0.5.7",
+  "repository": "clearloop/leetcode-cli",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/clearloop/leetcode-cli/releases/download/v0.5.7/leetcode-cli-v0.5.7-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "d24267b077297ac3ef37491e71a1016a6d526ab0db94c19adfaf876709065d83",
+      "size": 3352855,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.7",
+      "binaries": {
+        "leetcode": {
+          "path": "leetcode",
+          "sha256": "e59957b7a2da7cc4f55909bbc23670758e680f074e8f2e1fb02b00e977dd9eb8"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/clearloop/leetcode-cli/releases/download/v0.5.7/leetcode-cli-v0.5.7-x86_64-apple-darwin.tar.gz",
+      "sha256": "0a8be1528880c26ae9824c50b43b332ca84b72127af6ac37320d2d30caa35f50",
+      "size": 3085860,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.7",
+      "binaries": {
+        "leetcode": {
+          "path": "leetcode",
+          "sha256": "620f465656a4e61aa8cf36f6a7ac6c7abf70b204583a34c1e244dab1470b3521"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/clearloop/leetcode-cli/releases/download/v0.5.7/leetcode-cli-v0.5.7-aarch64-apple-darwin.tar.gz",
+      "sha256": "8e416c3e8ce03aa7fe47bfd16f1604615dee64e2e18d35ba4c32a51580a5d9df",
+      "size": 2977349,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.7",
+      "binaries": {
+        "leetcode": {
+          "path": "leetcode",
+          "sha256": "a00253bdd3896ce59d9c27c455a7caf22ba34b9aa2c5356900da655cd2aff9cd"
+        }
+      }
+    }
+  }
+}
