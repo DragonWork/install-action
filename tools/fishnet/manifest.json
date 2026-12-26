@@ -1,19 +1,71 @@
 {
   "schema": 1,
   "name": "fishnet",
-  "version": "2.15.1",
+  "version": "2.16.0",
   "repository": "lichess-org/fishnet",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/lichess-org/fishnet/releases/download/v2.15.1/fishnet-x86_64-pc-windows-gnu.exe",
-      "releaseTag": "v2.15.1",
-      "sha256": "26c63657a78ca45c0b030b376426e1169c51b1913be455fa29005b07328f8911",
-      "size": 92227432,
+    "linux-x64": {
+      "url": "https://github.com/lichess-org/fishnet/releases/download/v2.16.0/fishnet-x86_64-unknown-linux-musl",
+      "sha256": "fe9656d33d2cd0d5ce367f1b003471cd575411124c006999f8eba1a8c6550059",
+      "size": 94097536,
       "format": "binary",
+      "releaseTag": "v2.16.0",
+      "binaries": {
+        "fishnet": {
+          "path": "fishnet-x86_64-unknown-linux-musl",
+          "sha256": "fe9656d33d2cd0d5ce367f1b003471cd575411124c006999f8eba1a8c6550059"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/lichess-org/fishnet/releases/download/v2.16.0/fishnet-aarch64-unknown-linux-musl",
+      "sha256": "673106474931467c61996c98e174fb6cce18ce64b793d1e3aa21fb7a84975624",
+      "size": 86515240,
+      "format": "binary",
+      "releaseTag": "v2.16.0",
+      "binaries": {
+        "fishnet": {
+          "path": "fishnet-aarch64-unknown-linux-musl",
+          "sha256": "673106474931467c61996c98e174fb6cce18ce64b793d1e3aa21fb7a84975624"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/lichess-org/fishnet/releases/download/v2.16.0/fishnet-x86_64-apple-darwin",
+      "sha256": "a90f25901de056098294fcb713129c3383ecc53c6e36217804fccdc0a4ea9211",
+      "size": 88094816,
+      "format": "binary",
+      "releaseTag": "v2.16.0",
+      "binaries": {
+        "fishnet": {
+          "path": "fishnet-x86_64-apple-darwin",
+          "sha256": "a90f25901de056098294fcb713129c3383ecc53c6e36217804fccdc0a4ea9211"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/lichess-org/fishnet/releases/download/v2.16.0/fishnet-aarch64-apple-darwin",
+      "sha256": "68adf2041482ecf4e8093d52ba8cdb0ab35e2fc976cc6ebf731130e2c2ce2e3a",
+      "size": 85711376,
+      "format": "binary",
+      "releaseTag": "v2.16.0",
+      "binaries": {
+        "fishnet": {
+          "path": "fishnet-aarch64-apple-darwin",
+          "sha256": "68adf2041482ecf4e8093d52ba8cdb0ab35e2fc976cc6ebf731130e2c2ce2e3a"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/lichess-org/fishnet/releases/download/v2.16.0/fishnet-x86_64-pc-windows-gnu.exe",
+      "sha256": "1d2b6a71e706903693e72b7ab4b8990770dc46290a3fefb396f48aca954c57c6",
+      "size": 94189416,
+      "format": "binary",
+      "releaseTag": "v2.16.0",
       "binaries": {
         "fishnet.exe": {
           "path": "fishnet-x86_64-pc-windows-gnu.exe",
-          "sha256": "26c63657a78ca45c0b030b376426e1169c51b1913be455fa29005b07328f8911"
+          "sha256": "1d2b6a71e706903693e72b7ab4b8990770dc46290a3fefb396f48aca954c57c6"
         }
       }
     }
