@@ -1,71 +1,32 @@
 {
   "schema": 1,
   "name": "mago",
-  "version": "1.69.1",
+  "version": "1.70.1",
   "repository": "carthage-software/mago",
   "artifacts": {
-    "linux-x64": {
-      "url": "https://github.com/carthage-software/mago/releases/download/1.69.1/mago-1.69.1-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "8d6c954accbefadb323bc5ff787afe1af4f6df1d14a861b2b6672cca038ba9d5",
-      "size": 14512400,
-      "format": "tar.gz",
-      "releaseTag": "1.69.1",
-      "binaries": {
-        "mago": {
-          "path": "mago-1.69.1-x86_64-unknown-linux-musl/mago",
-          "sha256": "a293ca4055ad42d22334030df824c8e115dd63185594e02bf7bc16252c6da765"
-        }
-      }
-    },
     "linux-arm64": {
-      "url": "https://github.com/carthage-software/mago/releases/download/1.69.1/mago-1.69.1-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "d45dbaf1141de7f63021de8889e5c04229e858bb8c43c768b8ea3ae6d0875da9",
-      "size": 12416497,
+      "url": "https://github.com/carthage-software/mago/releases/download/1.70.1/mago-1.70.1-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "5c0a11c5801e5f1436ed39999252889f6cca1b3aba89f061547de2ca4816528c",
+      "size": 12931248,
       "format": "tar.gz",
-      "releaseTag": "1.69.1",
+      "releaseTag": "1.70.1",
       "binaries": {
         "mago": {
-          "path": "mago-1.69.1-aarch64-unknown-linux-musl/mago",
-          "sha256": "622888915ab21dc9fcfffd4b8e96d520cf9db4845c45ef6899db63740ba71198"
-        }
-      }
-    },
-    "darwin-x64": {
-      "url": "https://github.com/carthage-software/mago/releases/download/1.69.1/mago-1.69.1-x86_64-apple-darwin.tar.gz",
-      "sha256": "bce593ad03d4a3a750ba954c7791b8172e3b21f0a886447507b8f46665447ec1",
-      "size": 14092872,
-      "format": "tar.gz",
-      "releaseTag": "1.69.1",
-      "binaries": {
-        "mago": {
-          "path": "mago-1.69.1-x86_64-apple-darwin/mago",
-          "sha256": "afe5cf86a650b808edc67d9b24b6d07d7ec1980d699274d7a30b7dbebf6585ed"
-        }
-      }
-    },
-    "darwin-arm64": {
-      "url": "https://github.com/carthage-software/mago/releases/download/1.69.1/mago-1.69.1-aarch64-apple-darwin.tar.gz",
-      "sha256": "095808d676264ab9a4709d3d4720fda831ef6a8f50360d3628523c671f808c18",
-      "size": 12699949,
-      "format": "tar.gz",
-      "releaseTag": "1.69.1",
-      "binaries": {
-        "mago": {
-          "path": "mago-1.69.1-aarch64-apple-darwin/mago",
-          "sha256": "a43e9f50cbcd02ca9f6431190fbe50b4cca40cfcff7208f65f09408014da98d4"
+          "path": "mago-1.70.1-aarch64-unknown-linux-musl/mago",
+          "sha256": "8280935826843e1f668253ce762b3c283538e2054a8b788a09cd41c954ce0221"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/carthage-software/mago/releases/download/1.69.1/mago-1.69.1-x86_64-pc-windows-msvc.zip",
-      "sha256": "22d9ad3450696c260fc49b3923851d07872c1746ce5f8e3d72b9e3861a3f8121",
-      "size": 13144277,
-      "format": "zip",
-      "releaseTag": "1.69.1",
+      "url": "https://github.com/carthage-software/mago/releases/download/1.70.1/mago-1.70.1-x86_64-pc-windows-gnu.tar.gz",
+      "sha256": "8e31526b82340611c3e2539bdb4b828dfa09d3ff37d686cf6a899821e5614a5e",
+      "size": 13541185,
+      "format": "tar.gz",
+      "releaseTag": "1.70.1",
       "binaries": {
         "mago.exe": {
-          "path": "mago-1.69.1-x86_64-pc-windows-msvc/mago.exe",
-          "sha256": "d14bfa30f2ace61dad7febf1233ddabd3c3cb3f0e79410e3a3acdc847384d111"
+          "path": "mago-1.70.1-x86_64-pc-windows-gnu/mago.exe",
+          "sha256": "859640cb2ec6de06c4446200dc6e6ee1c51450645b58821c43bb3f74f4a7ebd4"
         }
       }
     }
