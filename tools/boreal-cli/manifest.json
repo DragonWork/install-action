@@ -1,19 +1,58 @@
 {
   "schema": 1,
   "name": "boreal-cli",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "repository": "vthib/boreal",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/vthib/boreal/releases/download/v1.4.0/boreal-v1.4.0-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "v1.4.0",
-      "sha256": "84047ca92d594dbffdfcdb9be66636dad5782db281edee3984fa5593bc794041",
-      "size": 5191680,
+    "linux-x64": {
+      "url": "https://github.com/vthib/boreal/releases/download/v1.4.1/boreal-v1.4.1-x86_64-unknown-linux-gnu",
+      "sha256": "acf633407194e6a6dd741418fe6ea1148412aa447fd4fc7e06dca046efea0667",
+      "size": 6029552,
       "format": "binary",
+      "releaseTag": "v1.4.1",
+      "binaries": {
+        "boreal": {
+          "path": "boreal-v1.4.1-x86_64-unknown-linux-gnu",
+          "sha256": "acf633407194e6a6dd741418fe6ea1148412aa447fd4fc7e06dca046efea0667"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/vthib/boreal/releases/download/v1.4.1/boreal-v1.4.1-x86_64-apple-darwin",
+      "sha256": "344c885432137b212255887f7242d6e2f858639dba426641400ea71dbfba24dc",
+      "size": 5347344,
+      "format": "binary",
+      "releaseTag": "v1.4.1",
+      "binaries": {
+        "boreal": {
+          "path": "boreal-v1.4.1-x86_64-apple-darwin",
+          "sha256": "344c885432137b212255887f7242d6e2f858639dba426641400ea71dbfba24dc"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/vthib/boreal/releases/download/v1.4.1/boreal-v1.4.1-aarch64-apple-darwin",
+      "sha256": "d6145e746990413903168e66933d12c0e02678696faa0716d0a796d7f6a82eef",
+      "size": 4962608,
+      "format": "binary",
+      "releaseTag": "v1.4.1",
+      "binaries": {
+        "boreal": {
+          "path": "boreal-v1.4.1-aarch64-apple-darwin",
+          "sha256": "d6145e746990413903168e66933d12c0e02678696faa0716d0a796d7f6a82eef"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/vthib/boreal/releases/download/v1.4.1/boreal-v1.4.1-x86_64-pc-windows-msvc.exe",
+      "sha256": "26ea605d9b67d66f5766cd90ba4e06c66e5174296e3164aeb19bc3764e800f3e",
+      "size": 5153280,
+      "format": "binary",
+      "releaseTag": "v1.4.1",
       "binaries": {
         "boreal.exe": {
-          "path": "boreal-v1.4.0-x86_64-pc-windows-msvc.exe",
-          "sha256": "84047ca92d594dbffdfcdb9be66636dad5782db281edee3984fa5593bc794041"
+          "path": "boreal-v1.4.1-x86_64-pc-windows-msvc.exe",
+          "sha256": "26ea605d9b67d66f5766cd90ba4e06c66e5174296e3164aeb19bc3764e800f3e"
         }
       }
     }
