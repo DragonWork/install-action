@@ -1,84 +1,71 @@
 {
   "schema": 1,
   "name": "xidlc",
-  "version": "0.117.0",
+  "version": "0.118.0",
   "repository": "xidl/xidl",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/xidl/xidl/releases/download/v0.117.0/xidlc-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "9d1ef09d92bc97f676860991e0432905c15ecb9a9f52e979a12acf71910bde91",
-      "size": 7745815,
+      "url": "https://github.com/xidl/xidl/releases/download/v0.118.0/xidlc-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "fa5ca02e1fc1d22e16f61d8a2dfcadf12a308633887731d93c8c9fcf8081277f",
+      "size": 7764718,
       "format": "tar.gz",
-      "releaseTag": "v0.117.0",
+      "releaseTag": "v0.118.0",
       "binaries": {
         "xidlc": {
           "path": "xidlc",
-          "sha256": "46e562f28abf3a7503b142b2e043121c76811364b885bb43f42ea66019463dbd"
+          "sha256": "162274f32fe7658910a878bc7908c534fdb7a71f9123789f6b1cc0e99730a59c"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/xidl/xidl/releases/download/v0.117.0/xidlc-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "4714e99eeefa8c35e6b0a012bff9a5afdd0212e77923a541c6402e6ec6dfed3a",
-      "size": 7020741,
+      "url": "https://github.com/xidl/xidl/releases/download/v0.118.0/xidlc-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "9659f8adf109af5e8a935649163239dab669e318a08100d6a82204a094f02f6b",
+      "size": 7019992,
       "format": "tar.gz",
-      "releaseTag": "v0.117.0",
+      "releaseTag": "v0.118.0",
       "binaries": {
         "xidlc": {
           "path": "xidlc",
-          "sha256": "e579469382a9fe1df23f23892674ce7e1a74d716a69bc8c43b31324531e2720e"
+          "sha256": "2dd454d3a7baf4b9455846b5d2e11e7b123233ff34c0cbd6d30c45109bdd0252"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/xidl/xidl/releases/download/v0.117.0/xidlc-x86_64-apple-darwin.tar.gz",
-      "sha256": "68b624383db6316f2f97460c4ac4487b15ea7b8d6856f9fa5673e2174b86b1be",
-      "size": 7454251,
+      "url": "https://github.com/xidl/xidl/releases/download/v0.118.0/xidlc-x86_64-apple-darwin.tar.gz",
+      "sha256": "c5bbf33402d717e0a959d42f5302b9fe1c8df5cfd5da1f9d7336a7ebd4748c68",
+      "size": 7464325,
       "format": "tar.gz",
-      "releaseTag": "v0.117.0",
+      "releaseTag": "v0.118.0",
       "binaries": {
         "xidlc": {
           "path": "xidlc",
-          "sha256": "d148aa21ddee8fb45b33a9bd707d5e39e06f381f9a5718fe994d9f1e219a3c5d"
-        }
-      }
-    },
-    "darwin-arm64": {
-      "url": "https://github.com/xidl/xidl/releases/download/v0.117.0/xidlc-aarch64-apple-darwin.tar.gz",
-      "sha256": "4dc3a72c3044704e522ff04dfbb22c7bbc394347dfa0323e3e2f2d3bb76aaf2c",
-      "size": 6993745,
-      "format": "tar.gz",
-      "releaseTag": "v0.117.0",
-      "binaries": {
-        "xidlc": {
-          "path": "xidlc",
-          "sha256": "14ae92694fda25c99073a5e44129c7b855326c609e7fe98e665c6e32f125af70"
+          "sha256": "1d0ecc3df8e26a81868774ba821ccb46624ffc7c9c1bbc5ab23510d457aa5858"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/xidl/xidl/releases/download/v0.117.0/xidlc-x86_64-pc-windows-msvc.zip",
-      "sha256": "00855ad4f5c40057196164f56bd87cf724e38c053c997b2c7cbb0cfd1819c8de",
-      "size": 7698288,
+      "url": "https://github.com/xidl/xidl/releases/download/v0.118.0/xidlc-x86_64-pc-windows-msvc.zip",
+      "sha256": "b7e57d21e6ceac89629a44facdd76f24f8ef9ed00479de1cd5cbe11d31a3dce7",
+      "size": 7711789,
       "format": "zip",
-      "releaseTag": "v0.117.0",
+      "releaseTag": "v0.118.0",
       "binaries": {
         "xidlc.exe": {
           "path": "xidlc.exe",
-          "sha256": "65984c049fbabfb93817c83b74ee57ff4ac7288c34c2a8c8985b57e11014d242"
+          "sha256": "dea83126327e39921e5efff2fc7073a9bd8c9cbc6c7f6bfed247f4e9479d2b5c"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/xidl/xidl/releases/download/v0.117.0/xidlc-aarch64-pc-windows-msvc.zip",
-      "sha256": "f4c7b608e523800183c9f1249e98c8b0ef9813fab5d0b4978173f4076e60c1dc",
-      "size": 7163544,
+      "url": "https://github.com/xidl/xidl/releases/download/v0.118.0/xidlc-aarch64-pc-windows-msvc.zip",
+      "sha256": "b1a4c6381d85621202c91f72f19a3633335d9f6bdb31578551d16746cc96ab5a",
+      "size": 7173786,
       "format": "zip",
-      "releaseTag": "v0.117.0",
+      "releaseTag": "v0.118.0",
       "binaries": {
         "xidlc.exe": {
           "path": "xidlc.exe",
-          "sha256": "66169c669f70e1e8b7cac69a8c072c0240f08a7c65714dfea3bbdbcaccd2aab4"
+          "sha256": "501d332f1e354312d648ec7f8e93a07f92360c3ecea606ad58cccf28b24f0d58"
         }
       }
     }
