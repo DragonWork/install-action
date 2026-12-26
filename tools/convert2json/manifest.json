@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "name": "convert2json",
-  "version": "3.1.1",
+  "version": "3.1.2",
   "repository": "simonrupf/convert2json",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/simonrupf/convert2json/releases/download/3.1.1/convert2json-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "9224cfaf62329ef57092952927e0964c65e2625a142a7f7e9eb74db7f7fe26c7",
-      "size": 6450732,
+      "url": "https://github.com/simonrupf/convert2json/releases/download/3.1.2/convert2json-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "ce35736b8b2be5a39006e01ce6ee632e0c4139c5a1a2994284235ad0970ab474",
+      "size": 6419748,
       "format": "tar.gz",
-      "releaseTag": "3.1.1",
+      "releaseTag": "3.1.2",
       "binaries": {
         "bson2json": {
           "path": "bson2json",
-          "sha256": "96ed722549d07c95bb0f54353f178172d83a33001e33b5e3c5df8e330136ec99"
+          "sha256": "52dc6fd9b01bf09b43f16bdd35bb6495ba7e761d40e55b1f318bd64cc67bbf52"
         },
         "bsonq": {
           "path": "bsonq",
-          "sha256": "60f28e6c27966637ff3c2b158b3d7dac67d2f775c1413f79489d591d3916c325"
+          "sha256": "ba92f872566f15f1812c37a4893a45f6378649ec5919e5f0f4e731dfe01d39d9"
         },
         "cbor2json": {
           "path": "cbor2json",
@@ -25,39 +25,39 @@
         },
         "cborq": {
           "path": "cborq",
-          "sha256": "0930978c8d9da23efc4de85106dae8eab0c5fc726e1b74ee22bc7796f9d56762"
+          "sha256": "36bf1a5cbd672cff760cd7568c7aeee99c113357d8f345e24ce0cf7c3a6e7ed0"
         },
         "cq": {
           "path": "cq",
-          "sha256": "de3c108f2caaed33614dab07b94ecfdcee27a95db452a46a924be61aba34b226"
+          "sha256": "35cb13a69514456f73b07d6339e8a718ef9023bdc442578f564b511da26eedbb"
         },
         "csv2json": {
           "path": "csv2json",
-          "sha256": "1b188f335b0f8f36b24a50ca466236b461582adbcc7a0f6ba60594aad50ab9fa"
+          "sha256": "313be64ab97529fcc05db6b2be5933dbea0d60578c4bcf983108b3dffa4abb8e"
         },
         "ini2json": {
           "path": "ini2json",
-          "sha256": "c26f7750d3a53d2f6051c68a1390f98a5e10d3b2435ef91340852f1c805509d7"
+          "sha256": "82cb106327b797dce0d77e01dd2630b5c1ac54c4e560e1ad14a83d305fb4a3a4"
         },
         "iq": {
           "path": "iq",
-          "sha256": "bb1541cd8c41d1c748fd971eae0bb2e3a925f57c8bef7abd906f174bd0dbb4d8"
+          "sha256": "df18cf3fab380fed15e519118ad6f7104b61d269448cdb47fb4b18cf41025ca1"
         },
         "msg2json": {
           "path": "msg2json",
-          "sha256": "4c3416133fdff986776d1376b5f8ac1b7fd7d450e25a76566b2e25543de50fff"
+          "sha256": "8281e1da6fd45bec426d93c4e71493fe6648dfc7f7ade4d847fa63a1f4b4032b"
         },
         "msgq": {
           "path": "msgq",
-          "sha256": "755fff3a454cfd0895ef683eaf1e3219df6cb0e6254001149ac737f0bf4f8c9a"
+          "sha256": "5ead0e35365f62731fa9b9dd69f1cd77e8aaa436297b87e8e73db60cf87d691c"
         },
         "plist2json": {
           "path": "plist2json",
-          "sha256": "ad8ac4cd7d4e083b54f5a4e8d91f78567d71492bf8ace7317bff9a1acf928581"
+          "sha256": "7fc54350dc1f7926d55fa20bbeb6722406f3c119749545f048314ffc7f501780"
         },
         "plistq": {
           "path": "plistq",
-          "sha256": "24c75bfe23fd277b9895a37f2d5124e38e5c19f1db82fe91086d00e4e0672367"
+          "sha256": "d10cf6546520926a7ebafc5081d3873fb6da57bae939b055e36ab45dfba799f4"
         },
         "rq": {
           "path": "rq",
@@ -69,88 +69,88 @@
         },
         "toml2json": {
           "path": "toml2json",
-          "sha256": "08235cab715f138244506236ea254d5dab57f4d307cdc2e5db27e848f2365ffa"
+          "sha256": "cc931c85793172e899480ba80132562d00bcdc8a44faadeb9f193c69e3ea063d"
         },
         "tq": {
           "path": "tq",
-          "sha256": "88b357c07d4006ec7c465770140419e29fba61cad1880f221e19a377059a5bb7"
+          "sha256": "a8c40db5f702d500094fbb321654b591e730300210ed31dfae04153be734d690"
         },
         "xml2json": {
           "path": "xml2json",
-          "sha256": "5d44520cd210715337ae01403f2dc755281696b6ad3e7b87108716efb887606e"
+          "sha256": "c003e2295be39f05b361b93fd88aa08cc351092221adb30ba41e220a19f64e47"
         },
         "xq": {
           "path": "xq",
-          "sha256": "5e51f0bf0d1d11ae2c6b7bbc95fb31c0a7db9c619c0a542f0a864038e7394c1d"
+          "sha256": "c5a6c5bcaec756a4b6994923df4df93f5a33e0af352582cdc8af47d2bad45b38"
         },
         "yaml2json": {
           "path": "yaml2json",
-          "sha256": "80c5c831a314c830ef5b1ad005b153281689a3aa943d0aef8950b33e30e278d8"
+          "sha256": "3cee5500a4aa99958aad75df1c67ba86efc463941eb26c8c6395f1835cfa2e5f"
         },
         "yq": {
           "path": "yq",
-          "sha256": "036b9af6fc55ce5134ef4da7ac8adde18688c9f4ab3f5a0e5c749e0f18dd7ae9"
+          "sha256": "97758c0d06862f066a8f7ffffbb8b937db0407b2f31cde961aaa575addbe4760"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/simonrupf/convert2json/releases/download/3.1.1/convert2json-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "77f95d422080775abf00595474b0f46e51ba48b737b0400e94c580222443e13e",
-      "size": 6090146,
+      "url": "https://github.com/simonrupf/convert2json/releases/download/3.1.2/convert2json-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "950c7614e3669e0acd05e09f8340c32d8cb1149d322b361ede76f0645fc9212a",
+      "size": 6064319,
       "format": "tar.gz",
-      "releaseTag": "3.1.1",
+      "releaseTag": "3.1.2",
       "binaries": {
         "bson2json": {
           "path": "bson2json",
-          "sha256": "9aa8d911c9c55245621368c193cd2b2326706c0cf900a9d1caf8358969cdbe19"
+          "sha256": "6b688ebe0aa12eb2018a59d7e0586255288973c348874277c1ee7eb8da0d2d65"
         },
         "bsonq": {
           "path": "bsonq",
-          "sha256": "59f86c5942cb2bea9cdbb1d368bfdfe02ca9bb903b11bff50f7e6d5eae25402e"
+          "sha256": "d886c6af9482f4b74096740b4c41715ddcd37a4f762f2ce161c6d1d97579ec53"
         },
         "cbor2json": {
           "path": "cbor2json",
-          "sha256": "3374ceea6258466a1aae6e1d9a0a0beb468b424a3a8d4ae307474a075f9b5ae9"
+          "sha256": "a1a8e4b122338cae090586a0bd17dadca8affa79189c23b2b4d2e653ae149c0b"
         },
         "cborq": {
           "path": "cborq",
-          "sha256": "380f35040314460fc239a9a6e90537825234c712854d989e799f2b96df24e2ca"
+          "sha256": "08a2f3b7c48aa85a44ee72cef3d3564ac9adb11aa80789be516adca9cd110a3e"
         },
         "cq": {
           "path": "cq",
-          "sha256": "bd1fc1c53e287c8539c2c2ec6b900988ed0a6c467dc596cf5838034bd9f74340"
+          "sha256": "7eb07433d57f4bfe72c6efecd84cfe323c3c232bed092cc0619811e096cc586f"
         },
         "csv2json": {
           "path": "csv2json",
-          "sha256": "a3f151b44faf8bf67700b6b7e555382798de3831b950004805cb450f31fba317"
+          "sha256": "a614fee48e4842a4884b2e02eb17a58160204b0569daef6e2be6539e0f996cad"
         },
         "ini2json": {
           "path": "ini2json",
-          "sha256": "5feb14a59871a19614e18eb3d76251d3b1b4d256521af7f14ad6e8be71d4cb8e"
+          "sha256": "06650abb84d527ae9e715987bcfb75df3de4de67c6130b0fec6c7651de49e962"
         },
         "iq": {
           "path": "iq",
-          "sha256": "00478c6a5d1279e7c173ad3d8451b46829f7878dfafac578ab73a71417cadf06"
+          "sha256": "4bf672361be207db4eb6c62072a38c8e7c62da735f85e3000b408a406376def0"
         },
         "msg2json": {
           "path": "msg2json",
-          "sha256": "8ec60166a35755030dc583f135128054ddf581fa25bd3086876db4e06c5d84a5"
+          "sha256": "f66dc295b4c699a4b12de0f760f0c99f7b328814f1f9d6c164a43bfee3a63d1a"
         },
         "msgq": {
           "path": "msgq",
-          "sha256": "a830585d9782b3bca7a6bea19e535b34c3dfff4358c0c6e99eaae1e1bc7c0e33"
+          "sha256": "f5423417b8c46caace0c00744e77322effbf03b28c3f4e0ff645dfb70e4758b7"
         },
         "plist2json": {
           "path": "plist2json",
-          "sha256": "d4ac3ef280c3ec0ba42363a26659ce19adc8e7c363340ebfcd475682b3242826"
+          "sha256": "6bbfd08a2c12eb76543b0ec967208f02dd50ea927997aa8af8a678d9323a12bc"
         },
         "plistq": {
           "path": "plistq",
-          "sha256": "8b5f7bf12f6889161a2b59a14e57c04b958968b332bac77c2e44a6306cef83ab"
+          "sha256": "e5e01111215a344c02427c5c4b0d26b9a1efe5e3bbf8ec1fd785a21a35eec009"
         },
         "rq": {
           "path": "rq",
-          "sha256": "cb4d3a3c40fcc6d67048c3890bc25a8ac9669a80a241f7f5d9f2bb73228df560"
+          "sha256": "20048e5f1e1b45e23e2953f6704cb536b7a45e9b410be8cff0d03fac6dd5f919"
         },
         "rsv2json": {
           "path": "rsv2json",
@@ -158,294 +158,294 @@
         },
         "toml2json": {
           "path": "toml2json",
-          "sha256": "5dd8f27328952f42e09b251b778ec89a8e1e157bc34bc5e123ad44a1a5aad655"
+          "sha256": "077c5161cd9943f276c87754befe50cd8514519c2b94409f9337a32466a4514c"
         },
         "tq": {
           "path": "tq",
-          "sha256": "24edaa153299f93ab771521e9f5d0c36a0f8d8200d600aed6e887d2814befd37"
+          "sha256": "2fea2a2f14fe174a482500e3155febf11fb269a272f5b60b11eaa122e635bdbd"
         },
         "xml2json": {
           "path": "xml2json",
-          "sha256": "e79c383489fbd0c80fc07aaa629f52612047a00e43b4c58a44f4ffef3df0fd3b"
+          "sha256": "35bf50a0b1e48f84c020ac98ff648a1863e6911019b3ffa1610c9dab0f4ee888"
         },
         "xq": {
           "path": "xq",
-          "sha256": "0aae85016ed27d54e9017d769371fa70d39f0c6b0a23366ce4418664ab10218c"
+          "sha256": "7d4257adff983829de34019db3a261c5049f3ba662925fb6b64531d6ed191bbf"
         },
         "yaml2json": {
           "path": "yaml2json",
-          "sha256": "7a2d3059a07d3debd06a0fe26825ee47f046502de79a9d9dc7dca1c445bbb914"
+          "sha256": "050474a28ff5ce84f5ed34409513476dd81ea6fabcc3f78a9e73a4c266a94466"
         },
         "yq": {
           "path": "yq",
-          "sha256": "d18bc61f34a4e213429114e39b34247c4ee078e955ece21b6bf739f0133ae8d6"
+          "sha256": "2c3baf3ddad54a6276aba393f2fb9b1303504a7a226329ff4215dc07c6b0dd0d"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/simonrupf/convert2json/releases/download/3.1.1/convert2json-universal-apple-darwin.tar.gz",
-      "sha256": "96b355ad0d3be4f51da6c25557f190aee294abcba0abe3df0106ce1f41f732d4",
-      "size": 12026065,
+      "url": "https://github.com/simonrupf/convert2json/releases/download/3.1.2/convert2json-universal-apple-darwin.tar.gz",
+      "sha256": "8d46f24918a77894152ffa3741772dd90a671e5ca990548ea3a194cc0ff14f09",
+      "size": 11974056,
       "format": "tar.gz",
-      "releaseTag": "3.1.1",
+      "releaseTag": "3.1.2",
       "binaries": {
         "bson2json": {
           "path": "bson2json",
-          "sha256": "aac0e430a4288c9f14aa1739648ff9469d47b35be8abbf72890901d67e3d951e"
+          "sha256": "e685f6faae7631b09f76f6f67d944497003f792715ab56f4d6d999056dddd353"
         },
         "bsonq": {
           "path": "bsonq",
-          "sha256": "224c3c175fada6b99237fc9ac36cf65548def96e6ad9f80c703c107151f11afd"
+          "sha256": "939c5e367c660860b84bac4f8600c13285c2e5499508279be1b3eab47e7574ea"
         },
         "cbor2json": {
           "path": "cbor2json",
-          "sha256": "64a78752b211c7d5ddf93edc8433ffdfd4e3b3f6c58447a152a84dfb44a8905e"
+          "sha256": "18b935a4009ee301f2050fb6942f908cb5c599de364a81d8697fddea7b91988b"
         },
         "cborq": {
           "path": "cborq",
-          "sha256": "ec572cfc1028533f16b78bb860d742331da32df3d46c465cfe9294ab012c7b17"
+          "sha256": "3c14cc74ea16a2ee1b84ca44b800a0ed67591e2a47a8da4934a4b2fcd0fe8efb"
         },
         "cq": {
           "path": "cq",
-          "sha256": "76767e842d3b118fd79e3ba3667883ef286d177a4d3d423746f34ca084d65331"
+          "sha256": "fa7b760ff999b74baa6cb8e9598f8c8ec3668904103a949cad24062ba41ea49f"
         },
         "csv2json": {
           "path": "csv2json",
-          "sha256": "c83b75deaf87ffc0065297a4cd4fe3568391f20adb139b82ad1ab7fc39ba6aca"
+          "sha256": "d27965014e497093f79164b9a67bf96f81c3347c96508bc29f2b5ccb32a6a69b"
         },
         "ini2json": {
           "path": "ini2json",
-          "sha256": "769d4c84890659a63acabe54f42e2a2bd76073dbe6c5e150628733956aacee95"
+          "sha256": "3d5a80add619bb707f5a8c40f98bd064ec8b4e2bc0cd6c629b5c5fc9941816ec"
         },
         "iq": {
           "path": "iq",
-          "sha256": "51fde2fe46f5ba331c6f2024b43a4f38e894c0e8ea78e691a191361017244009"
+          "sha256": "597bb9d2f469e2355f943ba24c76a1b9ce44ebe05533683074d8c8f940065895"
         },
         "msg2json": {
           "path": "msg2json",
-          "sha256": "f8d48d37d3365bcd623d967333c8c2996235042a4879d463668f544a8a4d8b2b"
+          "sha256": "af4b1d14742948f8edc4d3a84a40b6aeba38492852d32aabcd0278899801d554"
         },
         "msgq": {
           "path": "msgq",
-          "sha256": "c3b5ee7fb5b879283b1fa245eea25098b00db797ecda58354f2491922749526e"
+          "sha256": "a7528b252a32ea1bc9abc51cc991b1b52ae8b7332ce0ad0c365f2bac0f612fa4"
         },
         "plist2json": {
           "path": "plist2json",
-          "sha256": "b2532bc509ac1a54fda2e083fbdf05a19247f1fb52fef7feeb7fb404c9899aaa"
+          "sha256": "c8b6ce44dd6a5358494550329e0df680a593530af36e367063918b3082db7aed"
         },
         "plistq": {
           "path": "plistq",
-          "sha256": "6a772e6a9706ac32aebc1512772be7793072e5f4f477960155c3ce8d80163257"
+          "sha256": "6336ca1b47e1a2959b7b450f3f29a6d5dd4f5284371e7423b64117c3ba5ee684"
         },
         "rq": {
           "path": "rq",
-          "sha256": "a6080ac121f13250892d84e77a8d6525d1e80cdce303d12263d90de0da1c8170"
+          "sha256": "36aacf4ad052f9b0584cc71f29c92f296a4faf04629c2d3bed6d6831b06e172d"
         },
         "rsv2json": {
           "path": "rsv2json",
-          "sha256": "d85cc7738cbfd2f5156fbe79a55fe2ec8743aa78948293b8244beb918f910f05"
+          "sha256": "e034ced2cc214fd44a8fb64d21a15f18e3913eec0c30187824ae33d5f4111d5e"
         },
         "toml2json": {
           "path": "toml2json",
-          "sha256": "6434cc683aff8d6155747c9a23679aa43d3226dc54f6db61c22a59701f0c734f"
+          "sha256": "da1b1ffe7ebb76997e3dcdd81b398cfe809abb95f5b7aac8f9ca4883107e0933"
         },
         "tq": {
           "path": "tq",
-          "sha256": "7baa662f4f836b9aabf7a5262be2895e3677b439fbf6eadbe66549f53aa95daf"
+          "sha256": "5d1aacc691336d8e2cbc9aff8b21771f7030a8e4cbcf9e284638ffe137456e77"
         },
         "xml2json": {
           "path": "xml2json",
-          "sha256": "3a8b2536713fc7555bdc593912d777665de05abbf061eb41373e0e2c51aad110"
+          "sha256": "d87c7e52019daea371fa1966125b99b0f8ab0a2c47ecb0954c52cc25b9d7326c"
         },
         "xq": {
           "path": "xq",
-          "sha256": "57d1ea40cc0afab7f0d207fee5645c3577abad3f1b2d47bdf9066e9c398ebf8e"
+          "sha256": "7758cc01f98e6b0370200d1b08f68b3ce3fca78611219faa21779e1d011f141a"
         },
         "yaml2json": {
           "path": "yaml2json",
-          "sha256": "05cf79c880fe2205ee8a9c0916d0ff15eefb39ef1ca1db8e5bb037aa09334343"
+          "sha256": "54714ee2ba51507d732c952e4aef2c02229f61548ad4369e0406de55f53fd007"
         },
         "yq": {
           "path": "yq",
-          "sha256": "450ffa1c548301718db5c7d66e2ab183e31b0851e330bc550a24308665082e68"
+          "sha256": "a47e96ca9b96ddb949f292467d7f2887059a315a2a1cb932f18af5cdd089f687"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/simonrupf/convert2json/releases/download/3.1.1/convert2json-universal-apple-darwin.tar.gz",
-      "sha256": "96b355ad0d3be4f51da6c25557f190aee294abcba0abe3df0106ce1f41f732d4",
-      "size": 12026065,
+      "url": "https://github.com/simonrupf/convert2json/releases/download/3.1.2/convert2json-universal-apple-darwin.tar.gz",
+      "sha256": "8d46f24918a77894152ffa3741772dd90a671e5ca990548ea3a194cc0ff14f09",
+      "size": 11974056,
       "format": "tar.gz",
-      "releaseTag": "3.1.1",
+      "releaseTag": "3.1.2",
       "binaries": {
         "bson2json": {
           "path": "bson2json",
-          "sha256": "aac0e430a4288c9f14aa1739648ff9469d47b35be8abbf72890901d67e3d951e"
+          "sha256": "e685f6faae7631b09f76f6f67d944497003f792715ab56f4d6d999056dddd353"
         },
         "bsonq": {
           "path": "bsonq",
-          "sha256": "224c3c175fada6b99237fc9ac36cf65548def96e6ad9f80c703c107151f11afd"
+          "sha256": "939c5e367c660860b84bac4f8600c13285c2e5499508279be1b3eab47e7574ea"
         },
         "cbor2json": {
           "path": "cbor2json",
-          "sha256": "64a78752b211c7d5ddf93edc8433ffdfd4e3b3f6c58447a152a84dfb44a8905e"
+          "sha256": "18b935a4009ee301f2050fb6942f908cb5c599de364a81d8697fddea7b91988b"
         },
         "cborq": {
           "path": "cborq",
-          "sha256": "ec572cfc1028533f16b78bb860d742331da32df3d46c465cfe9294ab012c7b17"
+          "sha256": "3c14cc74ea16a2ee1b84ca44b800a0ed67591e2a47a8da4934a4b2fcd0fe8efb"
         },
         "cq": {
           "path": "cq",
-          "sha256": "76767e842d3b118fd79e3ba3667883ef286d177a4d3d423746f34ca084d65331"
+          "sha256": "fa7b760ff999b74baa6cb8e9598f8c8ec3668904103a949cad24062ba41ea49f"
         },
         "csv2json": {
           "path": "csv2json",
-          "sha256": "c83b75deaf87ffc0065297a4cd4fe3568391f20adb139b82ad1ab7fc39ba6aca"
+          "sha256": "d27965014e497093f79164b9a67bf96f81c3347c96508bc29f2b5ccb32a6a69b"
         },
         "ini2json": {
           "path": "ini2json",
-          "sha256": "769d4c84890659a63acabe54f42e2a2bd76073dbe6c5e150628733956aacee95"
+          "sha256": "3d5a80add619bb707f5a8c40f98bd064ec8b4e2bc0cd6c629b5c5fc9941816ec"
         },
         "iq": {
           "path": "iq",
-          "sha256": "51fde2fe46f5ba331c6f2024b43a4f38e894c0e8ea78e691a191361017244009"
+          "sha256": "597bb9d2f469e2355f943ba24c76a1b9ce44ebe05533683074d8c8f940065895"
         },
         "msg2json": {
           "path": "msg2json",
-          "sha256": "f8d48d37d3365bcd623d967333c8c2996235042a4879d463668f544a8a4d8b2b"
+          "sha256": "af4b1d14742948f8edc4d3a84a40b6aeba38492852d32aabcd0278899801d554"
         },
         "msgq": {
           "path": "msgq",
-          "sha256": "c3b5ee7fb5b879283b1fa245eea25098b00db797ecda58354f2491922749526e"
+          "sha256": "a7528b252a32ea1bc9abc51cc991b1b52ae8b7332ce0ad0c365f2bac0f612fa4"
         },
         "plist2json": {
           "path": "plist2json",
-          "sha256": "b2532bc509ac1a54fda2e083fbdf05a19247f1fb52fef7feeb7fb404c9899aaa"
+          "sha256": "c8b6ce44dd6a5358494550329e0df680a593530af36e367063918b3082db7aed"
         },
         "plistq": {
           "path": "plistq",
-          "sha256": "6a772e6a9706ac32aebc1512772be7793072e5f4f477960155c3ce8d80163257"
+          "sha256": "6336ca1b47e1a2959b7b450f3f29a6d5dd4f5284371e7423b64117c3ba5ee684"
         },
         "rq": {
           "path": "rq",
-          "sha256": "a6080ac121f13250892d84e77a8d6525d1e80cdce303d12263d90de0da1c8170"
+          "sha256": "36aacf4ad052f9b0584cc71f29c92f296a4faf04629c2d3bed6d6831b06e172d"
         },
         "rsv2json": {
           "path": "rsv2json",
-          "sha256": "d85cc7738cbfd2f5156fbe79a55fe2ec8743aa78948293b8244beb918f910f05"
+          "sha256": "e034ced2cc214fd44a8fb64d21a15f18e3913eec0c30187824ae33d5f4111d5e"
         },
         "toml2json": {
           "path": "toml2json",
-          "sha256": "6434cc683aff8d6155747c9a23679aa43d3226dc54f6db61c22a59701f0c734f"
+          "sha256": "da1b1ffe7ebb76997e3dcdd81b398cfe809abb95f5b7aac8f9ca4883107e0933"
         },
         "tq": {
           "path": "tq",
-          "sha256": "7baa662f4f836b9aabf7a5262be2895e3677b439fbf6eadbe66549f53aa95daf"
+          "sha256": "5d1aacc691336d8e2cbc9aff8b21771f7030a8e4cbcf9e284638ffe137456e77"
         },
         "xml2json": {
           "path": "xml2json",
-          "sha256": "3a8b2536713fc7555bdc593912d777665de05abbf061eb41373e0e2c51aad110"
+          "sha256": "d87c7e52019daea371fa1966125b99b0f8ab0a2c47ecb0954c52cc25b9d7326c"
         },
         "xq": {
           "path": "xq",
-          "sha256": "57d1ea40cc0afab7f0d207fee5645c3577abad3f1b2d47bdf9066e9c398ebf8e"
+          "sha256": "7758cc01f98e6b0370200d1b08f68b3ce3fca78611219faa21779e1d011f141a"
         },
         "yaml2json": {
           "path": "yaml2json",
-          "sha256": "05cf79c880fe2205ee8a9c0916d0ff15eefb39ef1ca1db8e5bb037aa09334343"
+          "sha256": "54714ee2ba51507d732c952e4aef2c02229f61548ad4369e0406de55f53fd007"
         },
         "yq": {
           "path": "yq",
-          "sha256": "450ffa1c548301718db5c7d66e2ab183e31b0851e330bc550a24308665082e68"
+          "sha256": "a47e96ca9b96ddb949f292467d7f2887059a315a2a1cb932f18af5cdd089f687"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/simonrupf/convert2json/releases/download/3.1.1/convert2json-x86_64-pc-windows-msvc.zip",
-      "sha256": "1ed4abc403fde6f7dccae5b478baebcab6c2f43f59533ce24e3fc1177ed14553",
-      "size": 4583950,
+      "url": "https://github.com/simonrupf/convert2json/releases/download/3.1.2/convert2json-x86_64-pc-windows-msvc.zip",
+      "sha256": "d769eb03f722bfda8be26ced73c6620e65fd76aaccd34bc663ed541c47a9b2ce",
+      "size": 4564424,
       "format": "zip",
-      "releaseTag": "3.1.1",
+      "releaseTag": "3.1.2",
       "binaries": {
         "bson2json.exe": {
           "path": "bson2json.exe",
-          "sha256": "9e38d32d285ec60f67b70dbefb65938b1d247b768e2bf6201de29f92abb3b8b1"
+          "sha256": "47e7c794016980e5995adf85dae4f6fa6e1be31fa4cb1e19018db8c562ad0f93"
         },
         "bsonq.exe": {
           "path": "bsonq.exe",
-          "sha256": "157c8674c89beea461d4aeea1a0a4561f6e839ef100c699bb0e7492519e218e1"
+          "sha256": "9eefbfdb97fa0a78011238d829da9c05a287f120114eb0a81a5765a7a9d0d666"
         },
         "cbor2json.exe": {
           "path": "cbor2json.exe",
-          "sha256": "36c5323a990bf88954c87640ffd8fb7190eb03d546f9cb4bdd4c6de2f72be90e"
+          "sha256": "28c147a4907a62ed1f30bc1e7a16687114538d813fdc9f11f7314a804fa5109d"
         },
         "cborq.exe": {
           "path": "cborq.exe",
-          "sha256": "3463e5242a3f7cde2f0d6ccec26f23a5883ea990a7ea8a8610512a6249aa4d98"
+          "sha256": "8669ef1a6dca69af563ddf53448689a886462868de726411b866e67276f22e95"
         },
         "cq.exe": {
           "path": "cq.exe",
-          "sha256": "660e821e81a3cb54bf06c0b7adac5ff90bc7f055ec56664a14df2c0e2780a1d4"
+          "sha256": "9f0d7e0c56f64015c086047a8d5e230641bd41a488d3b76c5382545df923327a"
         },
         "csv2json.exe": {
           "path": "csv2json.exe",
-          "sha256": "a93d88f99b00b9f4c881236decf2c7443b2982c05fe23ee7fe90202cd715e81d"
+          "sha256": "24b9a9c482e82648a7086e85f2d3d75f669cdbdbf013bec025e1b3527e11e25c"
         },
         "ini2json.exe": {
           "path": "ini2json.exe",
-          "sha256": "3fc568b9645dfa6ebace5a7b5b0d58d7b8a11618673e5a697b357f86cecd4daf"
+          "sha256": "d7307c2234190db496ece83ccae1c03fe4515c335a9a54ee53e27d0a304b5e33"
         },
         "iq.exe": {
           "path": "iq.exe",
-          "sha256": "106a47be118fece9d9e535dbdc1cf2c244724137be525648c1448d56e6416af8"
+          "sha256": "468820944cd27248785594ca937ba1b4a1a22129f977a19c36f8f758cc8e6f59"
         },
         "msg2json.exe": {
           "path": "msg2json.exe",
-          "sha256": "638bb4f747a355944c0bfdca8e3a1ff9bf902304961b0379c52303127e23db60"
+          "sha256": "bad7e113093f2966c14cf7a4f886137860ee213c580e48f75a7e878615fd31bb"
         },
         "msgq.exe": {
           "path": "msgq.exe",
-          "sha256": "bbb8101fa2fdf6d1a5c9bc478e749f140765ef2e83f6a46be051ec3a51532a6d"
+          "sha256": "e404ed7f4c2851da1b992d777a68bdd37e3e70ab2ab9fb40f232930e7690bd13"
         },
         "plist2json.exe": {
           "path": "plist2json.exe",
-          "sha256": "6c6a41afe6da5fd3d377dce696815756f209362d8bb4faa8d889e58db5f4501a"
+          "sha256": "fb5c2c05ef9304ab3430373060b6432b3def5ba30acb16a002461ea82811573f"
         },
         "plistq.exe": {
           "path": "plistq.exe",
-          "sha256": "2caedb8208c958add85671d6bdb770a69f04cfc57663c83b1c4a0a98777dfc6f"
+          "sha256": "2ff90806e24dfa22bbb7092a70023c2c23c3aeac82412128598a71e8f5539184"
         },
         "rq.exe": {
           "path": "rq.exe",
-          "sha256": "5d3d6cb0338999bfe29444b08cd13a4831adaef80339ee5e53cf914faae05819"
+          "sha256": "1101adb3f0b22de30a6de73ac72ae44eaf2121b4569d33df8d95c7cdf05a1c13"
         },
         "rsv2json.exe": {
           "path": "rsv2json.exe",
-          "sha256": "af5a878c0e540d35aef79aa100811e8cbbd800039d8de048369ccded9460651e"
+          "sha256": "399fbac43b483e689f83eca53c241a75b96252608c69258e68e351b129505c0e"
         },
         "toml2json.exe": {
           "path": "toml2json.exe",
-          "sha256": "ebf1408c721045165ae1c3b498dcca03744120f6b50b7835242f931a50b2a1f1"
+          "sha256": "18771d925d1061611fb63247a854de2eb0b3645cb9d7aa6661c06242bfbac0b3"
         },
         "tq.exe": {
           "path": "tq.exe",
-          "sha256": "44fe61d6b0be3a8740a2b8bcd332b03ff9a9243fe0c815f3855da3c9010b956e"
+          "sha256": "a2ee5231b8d90567f1f6689c89154c785084364cb150f712cf5bd66fd2938844"
         },
         "xml2json.exe": {
           "path": "xml2json.exe",
-          "sha256": "f116bf9fccd4a0eacd030e7ddca65ef389e3a011f88f16df465d6975eef508fe"
+          "sha256": "984b62b74818a09f2b7d39948cd363dcda2e460078ed671a630e8388e1d2c854"
         },
         "xq.exe": {
           "path": "xq.exe",
-          "sha256": "f85fcf697d19278a3c4a0cbc56ffae1d8544d256a5c2d28b2c819be8e52ee215"
+          "sha256": "d1ce6b36d117e8b941f1728f7220999a19a69b32152092b61e2d8a77636aa812"
         },
         "yaml2json.exe": {
           "path": "yaml2json.exe",
-          "sha256": "c35db9ba38fb5e185b17425b283700f5075c2f1e6d3962a2c556604d8685a627"
+          "sha256": "64b10e8a6a3308149f6645bcee94316b5e684a9f3aa1d981e83545e0d14776cd"
         },
         "yq.exe": {
           "path": "yq.exe",
-          "sha256": "8692b595d2b8e155d7d6a90ac1c9ad2f32b332eb42b43add37fcc7c3271c4708"
+          "sha256": "5153d3b899db17d5d9fe8d4bc3720194b2f9d096e5332c4e14151eb3070862f2"
         }
       }
     }
