@@ -1,36 +1,36 @@
 {
   "schema": 1,
   "name": "rudof_cli",
-  "version": "0.3.42",
+  "version": "0.3.52",
   "repository": "rudof-project/rudof",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/rudof-project/rudof/releases/download/0.3.42/rudof_0.3.42_amd64.deb",
-      "sha256": "f9371be538678d91e00124ca5dd1e916e6f69b2e2f15e4d2adbca11d7e02f674",
-      "size": 24504372,
+      "url": "https://github.com/rudof-project/rudof/releases/download/0.3.52/rudof_0.3.52_amd64.deb",
+      "sha256": "e9e1939786c0fbf0442e52b4712627b179a7fa39e1c44ad73fac97b3474fba6d",
+      "size": 27822388,
       "format": "deb",
-      "releaseTag": "0.3.42",
+      "releaseTag": "0.3.52",
       "binaries": {
         "rudof": {
           "path": "./usr/bin/rudof",
-          "sha256": "a4beae425797d4f127609b67083a9fe99d8ef6a16a7445807893d0cf36437b1f"
+          "sha256": "3d913b137d44fdcb72ab65170458531334fc8adf487e40193648b0d483923a6c"
         },
         "rudof-completions": {
           "path": "./usr/bin/rudof-completions",
-          "sha256": "4530d5ea484e7d2809cc0ea7e912641c547f41a9df0d3c767fc3ef95244aab58"
+          "sha256": "73830750c8562daaaab33e2e3f246431fbfa14b3db8fa82a91f2b0cd2429b7b8"
         }
       }
     },
-    "win32-x64": {
-      "url": "https://github.com/rudof-project/rudof/releases/download/0.3.42/rudof_0.3.42_x86_64_windows_msvc.exe",
-      "sha256": "966507a6a75635a5765078453a1fda996296262b496724d4a98f596b43f32e4f",
-      "size": 61513728,
+    "linux-arm64": {
+      "url": "https://github.com/rudof-project/rudof/releases/download/0.3.52/rudof_0.3.52_aarch64_linux_gnu",
+      "sha256": "39e32d2032dfe44d469dd44af34884a7aec62953884ff4aa37f82a29979e840f",
+      "size": 89392712,
       "format": "binary",
-      "releaseTag": "0.3.42",
+      "releaseTag": "0.3.52",
       "binaries": {
-        "rudof.exe": {
-          "path": "rudof_0.3.42_x86_64_windows_msvc.exe",
-          "sha256": "966507a6a75635a5765078453a1fda996296262b496724d4a98f596b43f32e4f"
+        "rudof": {
+          "path": "rudof_0.3.52_aarch64_linux_gnu",
+          "sha256": "39e32d2032dfe44d469dd44af34884a7aec62953884ff4aa37f82a29979e840f"
         }
       }
     }
