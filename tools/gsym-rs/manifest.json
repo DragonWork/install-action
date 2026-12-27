@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "gsym-rs",
+  "version": "0.2.2",
+  "repository": "pablogsal/gsym-rs",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/pablogsal/gsym-rs/releases/download/v0.2.2/gsymtool-0.2.2-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "79edde9212a50d115968cb6118e9a5ed58f35bc2842f62e98410d489afb9b61d",
+      "size": 2409013,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.2",
+      "binaries": {
+        "gsymtool": {
+          "path": "gsymtool-0.2.2-x86_64-unknown-linux-musl/gsymtool",
+          "sha256": "ac67de6af16b7aedee31c9e618923c49882513fe5eab16efb87791f449e12a94"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/pablogsal/gsym-rs/releases/download/v0.2.2/gsymtool-0.2.2-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "df8a27c6a6b63feedd49ce9b3c0905882aeedb5e23f9e68800d3e247d1085837",
+      "size": 2341081,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.2",
+      "binaries": {
+        "gsymtool": {
+          "path": "gsymtool-0.2.2-aarch64-unknown-linux-musl/gsymtool",
+          "sha256": "255a357e6e76f326bb8594f3d057c89d6fd8ff09d031443893d21ec3ef58a37d"
+        }
+      }
+    }
+  }
+}
