@@ -1,45 +1,71 @@
 {
   "schema": 1,
   "name": "mago",
-  "version": "1.72.0",
+  "version": "1.72.1",
   "repository": "carthage-software/mago",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/carthage-software/mago/releases/download/1.72.0/mago-1.72.0-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "934b9812dcb340aaee2c5ad6117a689f1284236f4cc5899ef4f854a579a38538",
-      "size": 14024322,
+      "url": "https://github.com/carthage-software/mago/releases/download/1.72.1/mago-1.72.1-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "2c3f6787a4f7e2fe9c9b83c29e3769c121309eb56cae9309ec31a1d8cb438bad",
+      "size": 15048218,
       "format": "tar.gz",
-      "releaseTag": "1.72.0",
+      "releaseTag": "1.72.1",
       "binaries": {
         "mago": {
-          "path": "mago-1.72.0-x86_64-unknown-linux-gnu/mago",
-          "sha256": "6e09fc433a45a638710690363c78aa53a37ddffa78503265d83e5fe9764aec84"
+          "path": "mago-1.72.1-x86_64-unknown-linux-musl/mago",
+          "sha256": "e6e52c0eae64f0645462f32f0f6010eee77ee36d93a71e312db87974055221f2"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/carthage-software/mago/releases/download/1.72.0/mago-1.72.0-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "2c935b5f3e924d0b7649a0f50a6bdd9a60f4fddb3199c40f2194d0de942ccc71",
-      "size": 13041469,
+      "url": "https://github.com/carthage-software/mago/releases/download/1.72.1/mago-1.72.1-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "3d86e8f57f09ee49e344e4856d9078a3f8852724c2e48160a35587612e9a99ec",
+      "size": 13042035,
       "format": "tar.gz",
-      "releaseTag": "1.72.0",
+      "releaseTag": "1.72.1",
       "binaries": {
         "mago": {
-          "path": "mago-1.72.0-aarch64-unknown-linux-musl/mago",
-          "sha256": "9f184819362d4b0740f32cf3d482e1956038ea82596b7ea2e9e941ca0c2d9d68"
+          "path": "mago-1.72.1-aarch64-unknown-linux-musl/mago",
+          "sha256": "eb96c2ebe2b2a6ab9b63cd72eefbcb45d05e891281a66889a1c59e3cfcf0c840"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/carthage-software/mago/releases/download/1.72.1/mago-1.72.1-x86_64-apple-darwin.tar.gz",
+      "sha256": "df8da77cafe139f6f065b33f09c943b90aa144db493a9e6b1b4d4c604b595522",
+      "size": 15089485,
+      "format": "tar.gz",
+      "releaseTag": "1.72.1",
+      "binaries": {
+        "mago": {
+          "path": "mago-1.72.1-x86_64-apple-darwin/mago",
+          "sha256": "3bbcdb2bc07a232b401d6bf5733f192837853ba735c941cf257c33b2a5a4d657"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/carthage-software/mago/releases/download/1.72.1/mago-1.72.1-aarch64-apple-darwin.tar.gz",
+      "sha256": "ff4d4a4cdfb101ada0adf0eccc91e190bf9fed1d4dbddfc79ca85634f6fb2161",
+      "size": 13551614,
+      "format": "tar.gz",
+      "releaseTag": "1.72.1",
+      "binaries": {
+        "mago": {
+          "path": "mago-1.72.1-aarch64-apple-darwin/mago",
+          "sha256": "edd7249df6007b120c9d42ac3ca832220253321b0ac157bb5d1cc3be70b0962c"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/carthage-software/mago/releases/download/1.72.0/mago-1.72.0-x86_64-pc-windows-gnu.tar.gz",
-      "sha256": "44ee75befdcc0c4dbf227414c712b1ab45cf01158b3457b20ced3712d8125527",
-      "size": 13686970,
-      "format": "tar.gz",
-      "releaseTag": "1.72.0",
+      "url": "https://github.com/carthage-software/mago/releases/download/1.72.1/mago-1.72.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "c2bbc7e71e7e2d5a4657936a1282c301f8d5c3c07818bf9d6c616dd4f0d795cd",
+      "size": 13575349,
+      "format": "zip",
+      "releaseTag": "1.72.1",
       "binaries": {
         "mago.exe": {
-          "path": "mago-1.72.0-x86_64-pc-windows-gnu/mago.exe",
-          "sha256": "1c783988e21673ba2302e509f1e0ed63f29bc7b0b250fd5b76953adf8561e2cb"
+          "path": "mago-1.72.1-x86_64-pc-windows-msvc/mago.exe",
+          "sha256": "80bc41a010f9781d0f0d0510f3e799aacd98a368f1f16777be990842898a66f3"
         }
       }
     }
