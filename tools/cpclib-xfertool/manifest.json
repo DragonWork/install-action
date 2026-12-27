@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "name": "cpclib-xfertool",
+  "version": "0.12.0",
+  "repository": "cpcsdk/rust.cpclib",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.12.0/cpclib-linux-x86_64.tar.gz",
+      "sha256": "63b28c95c8973ec2b4064007686f29cd6b0088563eb50f74fe060ebd3278acc4",
+      "size": 97154334,
+      "format": "tar.gz",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "cpclib-xfertool": {
+          "path": "cpclib-linux-x86_64/cpclib-xfertool",
+          "sha256": "9951dc570a9613b84ddf78dc9ff66577a83bcf59e3e5b368d4c449f5b615b7c0"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.12.0/cpclib-linux-aarch64.tar.gz",
+      "sha256": "f6b3095835a068dc8095b944ed9532a368ebf96cc90f04c42ae840d2999406cf",
+      "size": 93410589,
+      "format": "tar.gz",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "cpclib-xfertool": {
+          "path": "cpclib-linux-aarch64/cpclib-xfertool",
+          "sha256": "2fe042efd33d42a9ca9be24cbc2477fcb2175786af6e7ed594d79622e6b58c01"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.12.0/cpclib-windows-x86_64.zip",
+      "sha256": "6930e0fe100d754927c8c378302ac4c24e46e9d0aedbb449a16fb33d94dfd50c",
+      "size": 82246630,
+      "format": "zip",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "cpclib-xfertool.exe": {
+          "path": "cpclib-windows-x86_64/cpclib-xfertool.exe",
+          "sha256": "033c92370758d5caccbd47b6cc51f9b24c99daadb2b7476159fc036fc84b8cee"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.12.0/cpclib-windows-aarch64.zip",
+      "sha256": "b1b9b99a0fbd4da07eeab96cf8527050bc789913df6326af110fbd271d72fbf1",
+      "size": 78452144,
+      "format": "zip",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "cpclib-xfertool.exe": {
+          "path": "cpclib-windows-aarch64/cpclib-xfertool.exe",
+          "sha256": "6a9ee40068b3ccaec8dd31a53fe18e3f025d5e95e21528e64ae0e304818435a3"
+        }
+      }
+    }
+  }
+}
