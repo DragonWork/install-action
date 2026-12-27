@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "io-pimdir",
+  "version": "1.0.0",
+  "repository": "pimalaya/io-pimdir",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/pimalaya/io-pimdir/releases/download/v1.0.0/pimdir.x86_64-linux.tgz",
+      "sha256": "25e7c477e01cf185915e52b808dc7aa455e9e7a29413b5c60ad16da33d02adfe",
+      "size": 4126126,
+      "format": "tar.gz",
+      "releaseTag": "v1.0.0",
+      "binaries": {
+        "pimdir": {
+          "path": "pimdir",
+          "sha256": "29a64c98dae169d35f5192054bd0c1fbae1202236317ab5b57cf0dc94d2b9ba3"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/pimalaya/io-pimdir/releases/download/v1.0.0/pimdir.aarch64-linux.tgz",
+      "sha256": "6811480e350e8bb3c578e7ff71dfe60a1c555b7e0f234afca2e7be5f59bb4bc6",
+      "size": 3848408,
+      "format": "tar.gz",
+      "releaseTag": "v1.0.0",
+      "binaries": {
+        "pimdir": {
+          "path": "pimdir",
+          "sha256": "7a761be38a65c087e5484fb664dd81c856b8f8c7a083e43a2f7ac04682325462"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/pimalaya/io-pimdir/releases/download/v1.0.0/pimdir.x86_64-darwin.tgz",
+      "sha256": "116f3f9628ae98e3cbdd0dcad47c81120c981209b9c10ba8b7dc8362834e9936",
+      "size": 4014026,
+      "format": "tar.gz",
+      "releaseTag": "v1.0.0",
+      "binaries": {
+        "pimdir": {
+          "path": "pimdir",
+          "sha256": "fe7c2984934a59ae73d6fc16d5d4897c21834d3c1d38d9adcb443136b560d9f3"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/pimalaya/io-pimdir/releases/download/v1.0.0/pimdir.aarch64-darwin.tgz",
+      "sha256": "e08d61b2dc557ae38e1240e97056adc0686f6098a03a0af4ffa559f5e96efbb0",
+      "size": 3587249,
+      "format": "tar.gz",
+      "releaseTag": "v1.0.0",
+      "binaries": {
+        "pimdir": {
+          "path": "pimdir",
+          "sha256": "42a2ca27f5a1a5ca28562706571d9331ef90da52490681de816644303dea186a"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/pimalaya/io-pimdir/releases/download/v1.0.0/pimdir.x86_64-windows.zip",
+      "sha256": "de57575705c08d852ed9822d702728a37288525be0c97382de9a86708a9a618a",
+      "size": 3961905,
+      "format": "zip",
+      "releaseTag": "v1.0.0",
+      "binaries": {
+        "pimdir.exe": {
+          "path": "pimdir.exe",
+          "sha256": "f6d118800cedc16073669c105bbe6b7138f6b8df1c1ae25b92f8e5bcac4f1333"
+        }
+      }
+    }
+  }
+}
