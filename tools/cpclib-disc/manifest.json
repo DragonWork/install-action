@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "name": "cpclib-disc",
+  "version": "0.12.0",
+  "repository": "cpcsdk/rust.cpclib",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.12.0/cpclib-linux-x86_64.tar.gz",
+      "sha256": "63b28c95c8973ec2b4064007686f29cd6b0088563eb50f74fe060ebd3278acc4",
+      "size": 97154334,
+      "format": "tar.gz",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "dskmanager": {
+          "path": "cpclib-linux-x86_64/dskmanager",
+          "sha256": "03ad071c9ac711b7f51678a7f87ef04c3275daf3b1c2ee3e3074d111fa08c9ef"
+        },
+        "hideur": {
+          "path": "cpclib-linux-x86_64/hideur",
+          "sha256": "4641ad7defc666bd3534d4a3eb5738e17f303fc515b6326b45105ebab6885def"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.12.0/cpclib-linux-aarch64.tar.gz",
+      "sha256": "f6b3095835a068dc8095b944ed9532a368ebf96cc90f04c42ae840d2999406cf",
+      "size": 93410589,
+      "format": "tar.gz",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "dskmanager": {
+          "path": "cpclib-linux-aarch64/dskmanager",
+          "sha256": "82c691c7100e270b93f407b0322f47e143b660c95dc15d5abcf4690ca3bf7491"
+        },
+        "hideur": {
+          "path": "cpclib-linux-aarch64/hideur",
+          "sha256": "c946712cdfd280696833c6206b44ade5ad8f18a9d4139d2812f68c458b868f06"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.12.0/cpclib-windows-x86_64.zip",
+      "sha256": "6930e0fe100d754927c8c378302ac4c24e46e9d0aedbb449a16fb33d94dfd50c",
+      "size": 82246630,
+      "format": "zip",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "dskmanager.exe": {
+          "path": "cpclib-windows-x86_64/dskmanager.exe",
+          "sha256": "8ca62a6c08233554dc4e6c693fbd379287c890be74503dadb3b0469d05a81946"
+        },
+        "hideur.exe": {
+          "path": "cpclib-windows-x86_64/hideur.exe",
+          "sha256": "a7093f2865ed3973b2eb712bf90fcc9017cee69b029521fb805e9343790d80da"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.12.0/cpclib-windows-aarch64.zip",
+      "sha256": "b1b9b99a0fbd4da07eeab96cf8527050bc789913df6326af110fbd271d72fbf1",
+      "size": 78452144,
+      "format": "zip",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "dskmanager.exe": {
+          "path": "cpclib-windows-aarch64/dskmanager.exe",
+          "sha256": "a744c8fdaaf084ae4f54e84bd14da5aba7ee94151127622f685fb8630cdec482"
+        },
+        "hideur.exe": {
+          "path": "cpclib-windows-aarch64/hideur.exe",
+          "sha256": "234f94dd45bdbfe6c8211e043c0da96b58272361c62b4aa2f42b287d8850ce44"
+        }
+      }
+    }
+  }
+}
