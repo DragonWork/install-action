@@ -1,84 +1,32 @@
 {
   "schema": 1,
   "name": "watchexec-cli",
-  "version": "2.9.1",
+  "version": "2.10.0",
   "repository": "watchexec/watchexec",
   "artifacts": {
-    "linux-x64": {
-      "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-musl.tar.xz",
-      "sha256": "6f453d071770f175eae3114a43003b7d339831a72c14cfc35c05a149f07655c3",
-      "size": 3185772,
-      "format": "tar.xz",
-      "releaseTag": "v2.9.1",
-      "binaries": {
-        "watchexec": {
-          "path": "watchexec-2.9.1-x86_64-unknown-linux-musl/watchexec",
-          "sha256": "31571828394ef661da823117744b510be5e4e0ec118231224c673c0dd924e439"
-        }
-      }
-    },
     "linux-arm64": {
-      "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-musl.tar.xz",
-      "sha256": "c03f68f2e810ffb5fe775779d3fd9f984955872c72cee983b5fe4c8ab2015420",
-      "size": 2705940,
+      "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-unknown-linux-musl.tar.xz",
+      "sha256": "ccf74e143802bb4a173d2c2a0b47e8ea1acea6759639c7f76c0fd0424099b0f7",
+      "size": 2831168,
       "format": "tar.xz",
-      "releaseTag": "v2.9.1",
+      "releaseTag": "v2.10.0",
       "binaries": {
         "watchexec": {
-          "path": "watchexec-2.9.1-aarch64-unknown-linux-musl/watchexec",
-          "sha256": "1e48167a413e4c3e1c2f43f22a0c427f66fb52bdbf07cf3676fa18de88f4710c"
-        }
-      }
-    },
-    "darwin-x64": {
-      "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-apple-darwin.tar.xz",
-      "sha256": "59d1698b9393c1596638dafbb52f01ee18fc4ca7845040e449e2473363041b8e",
-      "size": 2682404,
-      "format": "tar.xz",
-      "releaseTag": "v2.9.1",
-      "binaries": {
-        "watchexec": {
-          "path": "watchexec-2.9.1-x86_64-apple-darwin/watchexec",
-          "sha256": "c32d17c042acad4f9df8c4cdb0f20cab5e5c3e91d8c1c609c6d6beb6afffd1ec"
+          "path": "watchexec-2.10.0-aarch64-unknown-linux-musl/watchexec",
+          "sha256": "f22cc3966db4f43a8441f87b2cecb88c39c8090839385ecf0abafedb04072eb3"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-apple-darwin.tar.xz",
-      "sha256": "9aeb8297f52d7abb2f65fcd202fe7ea69de59fd1fe9f66352ba38d5dc93e5eb5",
-      "size": 2285120,
+      "url": "https://github.com/watchexec/watchexec/releases/download/v2.10.0/watchexec-2.10.0-aarch64-apple-darwin.tar.xz",
+      "sha256": "c04a738dea9c9e622a894063a57dcf2a244af74fc4be783d447385902e5751b3",
+      "size": 2293740,
       "format": "tar.xz",
-      "releaseTag": "v2.9.1",
+      "releaseTag": "v2.10.0",
       "binaries": {
         "watchexec": {
-          "path": "watchexec-2.9.1-aarch64-apple-darwin/watchexec",
-          "sha256": "c173d82d61309992ce90cf454a1195f0952914011b6e02e8b9b52cbb85ec0270"
-        }
-      }
-    },
-    "win32-x64": {
-      "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip",
-      "sha256": "859e5fc095ee7d1aa7d0880576d63d91396b665aac570f1a9658cb401b44eb22",
-      "size": 4019253,
-      "format": "zip",
-      "releaseTag": "v2.9.1",
-      "binaries": {
-        "watchexec.exe": {
-          "path": "watchexec-2.9.1-x86_64-pc-windows-msvc/watchexec.exe",
-          "sha256": "0c53f6400aea7432db3833c06fc3722d1e3d970b690d4a884fef21895eab5848"
-        }
-      }
-    },
-    "win32-arm64": {
-      "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-pc-windows-msvc.zip",
-      "sha256": "4baf63e1e432dd753c33e0a332830ddf325f7be7973af2244f8b92fba1e8d861",
-      "size": 3670804,
-      "format": "zip",
-      "releaseTag": "v2.9.1",
-      "binaries": {
-        "watchexec.exe": {
-          "path": "watchexec-2.9.1-aarch64-pc-windows-msvc/watchexec.exe",
-          "sha256": "c61f037de708975d059008b3f4417d58899914a8bacdf57e28f64245e370260e"
+          "path": "watchexec-2.10.0-aarch64-apple-darwin/watchexec",
+          "sha256": "ac692e2a20bd9da2f1f2500b5e7bb9d9844de3e447f41edcc0dbca69f05b5dc7"
         }
       }
     }
