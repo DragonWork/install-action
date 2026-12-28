@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "py2pyd",
+  "version": "0.1.9",
+  "repository": "loonghao/py2pyd",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/loonghao/py2pyd/releases/download/v0.1.9/py2pyd-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "06f41ca1beec47502281cdd0539e670aa511415cba9f3acd75faf93c28408fb1",
+      "size": 7494326,
+      "format": "tar.gz",
+      "releaseTag": "v0.1.9",
+      "binaries": {
+        "py2pyd": {
+          "path": "py2pyd",
+          "sha256": "f05b5391a518d3dca0092ce53ec4a65df921a0609b7a92d7fde7a8e9b1de0c70"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/loonghao/py2pyd/releases/download/v0.1.9/py2pyd-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "3afd8bbd19291594c25dcc362f164dff670cc3fa77afe9a213807419205accc7",
+      "size": 7098212,
+      "format": "tar.gz",
+      "releaseTag": "v0.1.9",
+      "binaries": {
+        "py2pyd": {
+          "path": "py2pyd",
+          "sha256": "1d4a93a4cb0cb6e000eee991edc33052eb260c20fdd47456cd14bcf127fef419"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/loonghao/py2pyd/releases/download/v0.1.9/py2pyd-aarch64-apple-darwin.tar.gz",
+      "sha256": "523dfa34748df95ff68a4d5d16086487fd5092434f37a4f28470aa5570d497b1",
+      "size": 6512234,
+      "format": "tar.gz",
+      "releaseTag": "v0.1.9",
+      "binaries": {
+        "py2pyd": {
+          "path": "py2pyd",
+          "sha256": "05e3aeba500cab27e391edd5a609abeb4112c2b0a4e6d87b808c822d47aead5d"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/loonghao/py2pyd/releases/download/v0.1.9/py2pyd-x86_64-pc-windows-msvc.zip",
+      "sha256": "e028b821f8dbf24d203b11da9e20b7b5decc4af2087461bccdc5b806c4b5b216",
+      "size": 6073074,
+      "format": "zip",
+      "releaseTag": "v0.1.9",
+      "binaries": {
+        "py2pyd.exe": {
+          "path": "py2pyd.exe",
+          "sha256": "9d36891ee0aff01652be9a2cb37a5b007b3319b0b1a616fdac8d5de21f20f180"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/loonghao/py2pyd/releases/download/v0.1.9/py2pyd-aarch64-pc-windows-msvc.zip",
+      "sha256": "9f57cef5c3d7f482f6b83c8447631e51ecba12011f6dcc1f92210b0c49e0639a",
+      "size": 5801752,
+      "format": "zip",
+      "releaseTag": "v0.1.9",
+      "binaries": {
+        "py2pyd.exe": {
+          "path": "py2pyd.exe",
+          "sha256": "99dda3270d319b02930c92525249dda964522e71bdef90ffe753719f51e40427"
+        }
+      }
+    }
+  }
+}
