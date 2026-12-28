@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "git-perf",
+  "version": "0.22.0",
+  "repository": "kaihowl/git-perf",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/kaihowl/git-perf/releases/download/git-perf-v0.22.0/git-perf-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "266a9ebf45e59cd6c385794711c813ab87e2b937a2c2268ed620330a159bd6e7",
+      "size": 2033092,
+      "format": "tar.xz",
+      "releaseTag": "git-perf-v0.22.0",
+      "binaries": {
+        "git-perf": {
+          "path": "git-perf-x86_64-unknown-linux-musl/git-perf",
+          "sha256": "7c7b8e4b351e8218fd0f12ad4c38f42fe7f3d3f1560a87408d50175bcb2702ea"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/kaihowl/git-perf/releases/download/git-perf-v0.22.0/git-perf-aarch64-unknown-linux-gnu.tar.xz",
+      "sha256": "44cba79b504d99bc0f68d0f26075b35b0791a6799c39786e2609d425157d13cc",
+      "size": 1778904,
+      "format": "tar.xz",
+      "releaseTag": "git-perf-v0.22.0",
+      "binaries": {
+        "git-perf": {
+          "path": "git-perf-aarch64-unknown-linux-gnu/git-perf",
+          "sha256": "43be7e7e01d106356f14ac6e3deaee6501e36a8e08bbfdf66b99bc42c0e32e83"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/kaihowl/git-perf/releases/download/git-perf-v0.22.0/git-perf-aarch64-apple-darwin.tar.xz",
+      "sha256": "10e79f5c85793a208da1f9e07af265f2d66b5e177ac38a8d108d1a3e2dbf6352",
+      "size": 1630492,
+      "format": "tar.xz",
+      "releaseTag": "git-perf-v0.22.0",
+      "binaries": {
+        "git-perf": {
+          "path": "git-perf-aarch64-apple-darwin/git-perf",
+          "sha256": "74415e11aac010e385d8b79a2361479657f701bbfd2768f837a4d66f6d346388"
+        }
+      }
+    }
+  }
+}
