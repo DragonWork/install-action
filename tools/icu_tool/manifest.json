@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "icu_tool",
-  "version": "0.11.1",
+  "version": "0.12.0",
   "repository": "W-Mai/icu",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/W-Mai/icu/releases/download/v0.11.1/icu_tool-x86_64-unknown-linux-musl.tar.xz",
-      "releaseTag": "v0.11.1",
-      "sha256": "5c3fc0d92f0a4cc07b383fe6fc89478b02fb6d38b4b8d11bf190cf53aa6587b0",
-      "size": 11853880,
+      "url": "https://github.com/W-Mai/icu/releases/download/v0.12.0/icu_tool-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "861a24a5fb2f28713dcb459785e1ea7cef605e6583adb21287d63b3c7fcf2a16",
+      "size": 12179396,
       "format": "tar.xz",
+      "releaseTag": "v0.12.0",
       "binaries": {
         "icu": {
           "path": "icu_tool-x86_64-unknown-linux-musl/icu",
-          "sha256": "e31ff680b1450a4cc750ff486bc3d57cd3722de3299cf36360ecf20fe0d3d498"
+          "sha256": "04ebe60675a352fc79cda79889eec2b563c5cde7ab36cabc4a5f0924ffb8d7ad"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/W-Mai/icu/releases/download/v0.11.1/icu_tool-aarch64-unknown-linux-musl.tar.xz",
-      "releaseTag": "v0.11.1",
-      "sha256": "2254b4813db9b141231f2d8db4e99ac22b22b87f080f859575ace468a2c2ddf0",
-      "size": 10666036,
+      "url": "https://github.com/W-Mai/icu/releases/download/v0.12.0/icu_tool-aarch64-unknown-linux-musl.tar.xz",
+      "sha256": "ac3a03fda7e32010f239f084137674320eb2b0f298c8de6374405d354d6cb506",
+      "size": 11138512,
       "format": "tar.xz",
+      "releaseTag": "v0.12.0",
       "binaries": {
         "icu": {
           "path": "icu_tool-aarch64-unknown-linux-musl/icu",
-          "sha256": "2232fedcdf0afe7439fee88c4ab556219e4dada8314f39cf5ad6abc0ff0cbb33"
+          "sha256": "55024cb8923c1f8268a8a609d24485609f67f83358279dc01c41458989359ee3"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/W-Mai/icu/releases/download/v0.11.1/icu_tool-x86_64-apple-darwin.tar.xz",
-      "releaseTag": "v0.11.1",
-      "sha256": "93fed3ade0f7248f84cc79179341ba7cfa13a57ccad221cf4b93dfec095f0f18",
-      "size": 8204720,
+      "url": "https://github.com/W-Mai/icu/releases/download/v0.12.0/icu_tool-x86_64-apple-darwin.tar.xz",
+      "sha256": "2a86bdaac62973e081b59d4ec0f56fcc417821434dc6c289985d9c1964955493",
+      "size": 8530200,
       "format": "tar.xz",
+      "releaseTag": "v0.12.0",
       "binaries": {
         "icu": {
           "path": "icu_tool-x86_64-apple-darwin/icu",
-          "sha256": "bdf216a607e90b6146d2b802cde9b043e8cc4042ffce83fba94fd81adaf2eb81"
+          "sha256": "b474137a93605e20daf399286741e11951576778e9c74c5bb8bd8446ba5ffb01"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/W-Mai/icu/releases/download/v0.11.1/icu_tool-aarch64-apple-darwin.tar.xz",
-      "releaseTag": "v0.11.1",
-      "sha256": "397106d314fee020821bc25a3cf594007ee769b5776cf13d9761c865fe921202",
-      "size": 7308132,
+      "url": "https://github.com/W-Mai/icu/releases/download/v0.12.0/icu_tool-aarch64-apple-darwin.tar.xz",
+      "sha256": "68c7467745afd5af740c17f866d0a3cd3942846ee6fbf54a6f1dfee7c24f286d",
+      "size": 7159784,
       "format": "tar.xz",
+      "releaseTag": "v0.12.0",
       "binaries": {
         "icu": {
           "path": "icu_tool-aarch64-apple-darwin/icu",
-          "sha256": "bc007b7280202780246fe8093731dc4ae5b70356d5f1e9f05595cef2aa7daec4"
+          "sha256": "5e4764342db787d670a0560b1048a88f61db415d27fed04625167e6cc277d67e"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/W-Mai/icu/releases/download/v0.11.1/icu_tool-x86_64-pc-windows-msvc.zip",
-      "releaseTag": "v0.11.1",
-      "sha256": "30888c21ca0265801376bbb9bc612c2801464eaa4e6552dcf2fdc07ec62492bd",
-      "size": 14568689,
+      "url": "https://github.com/W-Mai/icu/releases/download/v0.12.0/icu_tool-x86_64-pc-windows-msvc.zip",
+      "sha256": "aeeb9bf7418818860d19d6d0e74c533f7e11cb1cf88a213b474ed8629b7ab1d6",
+      "size": 15331124,
       "format": "zip",
+      "releaseTag": "v0.12.0",
       "binaries": {
         "icu.exe": {
           "path": "icu.exe",
-          "sha256": "b281fc4530499900ba954bda6502c0f7863604b5cb25036021ae5d2e9967266f"
+          "sha256": "b9d476453cedd5142de92aed84507212fd4d0c441644e6ae01625aeaa3b425ae"
         }
       }
     }
