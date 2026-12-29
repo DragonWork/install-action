@@ -1,32 +1,58 @@
 {
   "schema": 1,
   "name": "e57-to-las",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "repository": "nivalis-studio/e57-to-las",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/nivalis-studio/e57-to-las/releases/download/v0.8.0/e57-to-las-x86_64-unknown-linux-gnu.tar.gz",
-      "releaseTag": "v0.8.0",
-      "sha256": "b09cb069e2c18bfa6860812cc46ca47c8ccf032846a1329e246d2071780e80cd",
-      "size": 640268,
+      "url": "https://github.com/nivalis-studio/e57-to-las/releases/download/v0.9.0/e57-to-las-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "6cf07024299cf54cae082312ebb35ec1931a9498c309b474aa4747b5c8f14747",
+      "size": 680574,
       "format": "tar.gz",
+      "releaseTag": "v0.9.0",
       "binaries": {
         "e57-to-las": {
           "path": "e57-to-las",
-          "sha256": "5705c9c913be0a55548d9995480b1b8594677584a35632ab797a619ab93bad94"
+          "sha256": "e0df1babd6921dc04ac59897c387d199debe01a398340acf9c2c8fce326997b3"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/nivalis-studio/e57-to-las/releases/download/v0.9.0/e57-to-las-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "29308a4dd96adfb2a6d4c4c8c4ad68fd592414a24227f416982b66e24b7caa67",
+      "size": 646439,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.0",
+      "binaries": {
+        "e57-to-las": {
+          "path": "e57-to-las",
+          "sha256": "1bf9866d0a642323751b4e20314de8af6bdeb0917e95213b110ab489a82378bc"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/nivalis-studio/e57-to-las/releases/download/v0.9.0/e57-to-las-x86_64-apple-darwin.tar.gz",
+      "sha256": "a6ea36c8511c857a63be38bf4cc27323452508a6e44b8985e9420bd39927b9bb",
+      "size": 643513,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.0",
+      "binaries": {
+        "e57-to-las": {
+          "path": "e57-to-las",
+          "sha256": "655aab0a0395e36e94ba8321aab9f44771c112532ae4c908b44e16f402e7ef8f"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/nivalis-studio/e57-to-las/releases/download/v0.8.0/e57-to-las-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v0.8.0",
-      "sha256": "b012ac752c7e75717d6818951af62c60565079e8359748b729db98d23902b6af",
-      "size": 573340,
+      "url": "https://github.com/nivalis-studio/e57-to-las/releases/download/v0.9.0/e57-to-las-aarch64-apple-darwin.tar.gz",
+      "sha256": "9aa641abfcae3f41b6f72c11847bc27298371fb6d66b5d932def34cb1b635a8e",
+      "size": 610264,
       "format": "tar.gz",
+      "releaseTag": "v0.9.0",
       "binaries": {
         "e57-to-las": {
           "path": "e57-to-las",
-          "sha256": "43545ee7feaab0f520859835cc92169bb070b042651a7393e5e685cbee76f3fe"
+          "sha256": "c85577b23721fb013299054ce018fe82983789c1c6bda8a37c684c52ea77db96"
         }
       }
     }
