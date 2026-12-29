@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "name": "microbin",
+  "version": "2.2.0",
+  "repository": "szabodanika/microbin",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "ac605b805f6d35467200d0448171f2a7bfb68718b29b145470e5bb5121ac9679",
+      "size": 6850729,
+      "format": "tar.gz",
+      "releaseTag": "v2.2.0",
+      "binaries": {
+        "microbin": {
+          "path": "microbin",
+          "sha256": "a50952b7c3f96fc95fbaadc879b0a6c93a71664801436c4c62b4776c028c9184"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "1ed590752acaa6f6e10e78e7df8142aadb3787f707a73c22433770ab3cdb8f39",
+      "size": 6823776,
+      "format": "tar.gz",
+      "releaseTag": "v2.2.0",
+      "binaries": {
+        "microbin": {
+          "path": "microbin",
+          "sha256": "32aa8eb64e17e52415fb40c72d772c98678c3b14a98b581a3a0a51981f80f0ff"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "c4e2c7382daa4cf6815066a5e48c6694c5a5c1dd1a721e84b40f10c29a9dab13",
+      "size": 4554413,
+      "format": "tar.gz",
+      "releaseTag": "v2.2.0",
+      "binaries": {
+        "microbin": {
+          "path": "microbin",
+          "sha256": "a62f90cae86c3be0caef00ed21755994b8526b82df8090391255c2547cd63f6e"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "1144298acfff278f2a6cbe502c060e18cbd6d596f1b383df599d2637779ea348",
+      "size": 4336812,
+      "format": "tar.gz",
+      "releaseTag": "v2.2.0",
+      "binaries": {
+        "microbin": {
+          "path": "microbin",
+          "sha256": "e310d3243d1b47afe569446c7cba3a2b50e8cdc8fe423d3b1c4a10ae7fb7e1e2"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "afab237aeb71d6a4a44c9529d79964dccd6143aa2cbf543b96ffd354c9fc9bc4",
+      "size": 4616492,
+      "format": "zip",
+      "releaseTag": "v2.2.0",
+      "binaries": {
+        "microbin.exe": {
+          "path": "microbin.exe",
+          "sha256": "e9347a3eb90517eaaeea5e34fca316710ae1632451a6a29f11990a05aa380772"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-aarch64-pc-windows-msvc.zip",
+      "sha256": "55d5ea574fd6d9438bce6624b7a88e51d36892810b5c46172996320af5f6c754",
+      "size": 4120518,
+      "format": "zip",
+      "releaseTag": "v2.2.0",
+      "binaries": {
+        "microbin.exe": {
+          "path": "microbin.exe",
+          "sha256": "aec6df8337b0382c309c785e18b7e8ee3bd0c4a29777c552390018597127740d"
+        }
+      }
+    }
+  }
+}
