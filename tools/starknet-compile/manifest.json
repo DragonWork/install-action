@@ -1,32 +1,32 @@
 {
   "schema": 1,
   "name": "starknet-compile",
-  "version": "2.22.0",
+  "version": "2.23.0",
   "repository": "starkware-libs/cairo",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/starkware-libs/cairo/releases/download/v2.22.0/release-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "d428189bdfb526a45636de92134b43cb685847ecdb7e6ad5f1321138ed36f86c",
-      "size": 53380693,
+      "url": "https://github.com/starkware-libs/cairo/releases/download/v2.23.0/release-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "2c34ff38b6a7246f2fc5246788fe7746b2a9791d2c0f0ac850b286947f44aa54",
+      "size": 53479429,
       "format": "tar.gz",
-      "releaseTag": "v2.22.0",
+      "releaseTag": "v2.23.0",
       "binaries": {
         "starknet-compile": {
           "path": "cairo/bin/starknet-compile",
-          "sha256": "2b0a49f73c85194ad028a32487e4fb0b41edcb30c17944fce542be2adc5b3973"
+          "sha256": "6678944c86bff77bf4fb290f958c350d8eb67041d8a6ab3c30dbdeed50be9d13"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/starkware-libs/cairo/releases/download/v2.22.0/release-aarch64-apple-darwin.tar",
-      "sha256": "ff32f139d050577720c6d2b0eb5eb82f7f6b317f03ccb67d8299690e98925bc7",
-      "size": 46476398,
+      "url": "https://github.com/starkware-libs/cairo/releases/download/v2.23.0/release-aarch64-apple-darwin.tar",
+      "sha256": "cb098e7b26dc929715e2be098f8146a2c25a3bf251963b069b2f3c61e008eb5d",
+      "size": 46575948,
       "format": "tar",
-      "releaseTag": "v2.22.0",
+      "releaseTag": "v2.23.0",
       "binaries": {
         "starknet-compile": {
           "path": "cairo/bin/starknet-compile",
-          "sha256": "63b45b7affb25380f67ad8358b9e848970a96be00eeec5f20bb389aecf762bf5"
+          "sha256": "331e6fbd43df6061b4a5707010534e3bda8d81f80df0b1a320d122d85c36ce4c"
         }
       }
     }
