@@ -1,32 +1,58 @@
 {
   "schema": 1,
   "name": "rdfless",
-  "version": "0.4.39",
+  "version": "0.4.41",
   "repository": "larsw/rdfless",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/larsw/rdfless/releases/download/v0.4.39/rdfless_0.4.39_amd64-ubuntu-20.04.deb",
-      "sha256": "f100a4f25a78813df04cf050845a40f01a9431fb46394e3e3d58234d4808c16a",
-      "size": 1217820,
+      "url": "https://github.com/larsw/rdfless/releases/download/v0.4.41/rdfless_0.4.41_amd64-ubuntu-20.04.deb",
+      "sha256": "0f2fc05d1098641d39ca4076c483db2d9a57ca906d2b68feb821397c803bb4ea",
+      "size": 1306328,
       "format": "deb",
-      "releaseTag": "v0.4.39",
+      "releaseTag": "v0.4.41",
       "binaries": {
         "rdfless": {
           "path": "./usr/bin/rdfless",
-          "sha256": "652fbcd7435d2226398868749e05c6832e46df679beac184a23470cb64496aa1"
+          "sha256": "71948ced37842d61ee0e4f1ff84ecd469af61686fbe02ddaf04b69a6054de104"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/larsw/rdfless/releases/download/v0.4.41/rdfless-0.4.41-macos-x86_64",
+      "sha256": "869804b937fc42630dac713a5eadc5fde1245321f61cf8e007e1997d2beca2ec",
+      "size": 5330256,
+      "format": "binary",
+      "releaseTag": "v0.4.41",
+      "binaries": {
+        "rdfless": {
+          "path": "rdfless-0.4.41-macos-x86_64",
+          "sha256": "869804b937fc42630dac713a5eadc5fde1245321f61cf8e007e1997d2beca2ec"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/larsw/rdfless/releases/download/v0.4.41/rdfless-0.4.41-macos-arm64",
+      "sha256": "e6465585fcede6a83ce132b8248c79487b09a7027340a2d036b7608d0cb9f47e",
+      "size": 5163664,
+      "format": "binary",
+      "releaseTag": "v0.4.41",
+      "binaries": {
+        "rdfless": {
+          "path": "rdfless-0.4.41-macos-arm64",
+          "sha256": "e6465585fcede6a83ce132b8248c79487b09a7027340a2d036b7608d0cb9f47e"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/larsw/rdfless/releases/download/v0.4.39/rdfless-0.4.39-windows-x86_64.exe",
-      "sha256": "a1438893610c240f111b98d69c8ee1f5547ba816b0d47605cc0d118c9f904fee",
-      "size": 4248522,
+      "url": "https://github.com/larsw/rdfless/releases/download/v0.4.41/rdfless-0.4.41-windows-x86_64.exe",
+      "sha256": "36c843b1410c691fc7729ef44d283cffd6c1d821f8c963ec3dc7c5506b85a8d7",
+      "size": 4210390,
       "format": "binary",
-      "releaseTag": "v0.4.39",
+      "releaseTag": "v0.4.41",
       "binaries": {
         "rdfless.exe": {
-          "path": "rdfless-0.4.39-windows-x86_64.exe",
-          "sha256": "a1438893610c240f111b98d69c8ee1f5547ba816b0d47605cc0d118c9f904fee"
+          "path": "rdfless-0.4.41-windows-x86_64.exe",
+          "sha256": "36c843b1410c691fc7729ef44d283cffd6c1d821f8c963ec3dc7c5506b85a8d7"
         }
       }
     }
