@@ -1,19 +1,32 @@
 {
   "schema": 1,
   "name": "duckscript_cli",
-  "version": "0.12.0",
+  "version": "0.13.1",
   "repository": "sagiegurari/duckscript",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/sagiegurari/duckscript/releases/download/0.12.0/duckscript-v0.12.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "045305f38e9ae051482589578764e66922c586603adceda66b1db9c92f25dee5",
-      "size": 1396097,
+    "linux-x64": {
+      "url": "https://github.com/sagiegurari/duckscript/releases/download/0.13.1/duckscript-v0.13.1-x86_64-unknown-linux-gnu.zip",
+      "sha256": "a8c3e1afa214ac6a092cbf8fe5928eb3d95c7cda0a4b584683a007da55131e29",
+      "size": 1586353,
       "format": "zip",
-      "releaseTag": "0.12.0",
+      "releaseTag": "0.13.1",
+      "binaries": {
+        "duck": {
+          "path": "duckscript-v0.13.1-x86_64-unknown-linux-gnu/duck",
+          "sha256": "54a6036e8f8eac1387f697a9406b2116c7792e98e120c5db8ef2ff004387944a"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/sagiegurari/duckscript/releases/download/0.13.1/duckscript-v0.13.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "d1db013e89df0c01a2685599df1ac3e4bbe8bf2dae05eabfd50e924d5c07c7b3",
+      "size": 1396227,
+      "format": "zip",
+      "releaseTag": "0.13.1",
       "binaries": {
         "duck.exe": {
           "path": "duck.exe",
-          "sha256": "0c8550c9629d0733f6f56dd3adffb3b2eebb22647e7ad439065cd910cf60b1d7"
+          "sha256": "27458432d650eb546760306d7eb4de00eee06f1421b97804ffcb4e38c0919cf5"
         }
       }
     }
