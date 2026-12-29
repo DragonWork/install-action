@@ -1,49 +1,36 @@
 {
   "schema": 1,
   "name": "rudof_cli",
-  "version": "0.3.53",
+  "version": "0.3.54",
   "repository": "rudof-project/rudof",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/rudof-project/rudof/releases/download/0.3.53/rudof_0.3.53_amd64.deb",
-      "sha256": "67f0b64c0ff7d2afba7d2805ebd0d1ce7efbd3fdd2f7943b8119d3175bf71fc7",
-      "size": 27913792,
+      "url": "https://github.com/rudof-project/rudof/releases/download/0.3.54/rudof_0.3.54_amd64.deb",
+      "sha256": "2a6836b983f3b6cb823fde3e30c59d33ed1b4c3c8436a24ba29067de4a68d918",
+      "size": 28136840,
       "format": "deb",
-      "releaseTag": "0.3.53",
+      "releaseTag": "0.3.54",
       "binaries": {
         "rudof": {
           "path": "./usr/bin/rudof",
-          "sha256": "f4eeb3ca7d2bb21bd2ac5f324637402de3e8b39039a99b105563265a0fa116e5"
+          "sha256": "5ec4387d34d0f9d4ac57f6dd8ca4846b921aeb5f3d500d14673ca462a2aaff48"
         },
         "rudof-completions": {
           "path": "./usr/bin/rudof-completions",
-          "sha256": "53370cb859278c6c86ec722c0a8f6664cd90a2f71b0bdbcb647024e5a1901421"
+          "sha256": "10cbac02672bb78b4666041f4804fffbc7baebac1a71ce8a4c0793e9443f41ac"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/rudof-project/rudof/releases/download/0.3.53/rudof_0.3.53_aarch64_linux_gnu",
-      "sha256": "74333640455e5a0978fbe04196c52c6e3db056db2960f0d6f8587053229d0524",
-      "size": 89992360,
+      "url": "https://github.com/rudof-project/rudof/releases/download/0.3.54/rudof_0.3.54_aarch64_linux_gnu",
+      "sha256": "66ee510f499acd4a81812ecfc342b01f693eca3e410323c017dac17bae9e74e1",
+      "size": 90917920,
       "format": "binary",
-      "releaseTag": "0.3.53",
+      "releaseTag": "0.3.54",
       "binaries": {
         "rudof": {
-          "path": "rudof_0.3.53_aarch64_linux_gnu",
-          "sha256": "74333640455e5a0978fbe04196c52c6e3db056db2960f0d6f8587053229d0524"
-        }
-      }
-    },
-    "win32-x64": {
-      "url": "https://github.com/rudof-project/rudof/releases/download/0.3.53/rudof_0.3.53_x86_64_windows_msvc.exe",
-      "sha256": "53043d8f3171fff0ad410d6911ffd1e1849eaa5945a4c80af7f47d067d0d8b52",
-      "size": 70226432,
-      "format": "binary",
-      "releaseTag": "0.3.53",
-      "binaries": {
-        "rudof.exe": {
-          "path": "rudof_0.3.53_x86_64_windows_msvc.exe",
-          "sha256": "53043d8f3171fff0ad410d6911ffd1e1849eaa5945a4c80af7f47d067d0d8b52"
+          "path": "rudof_0.3.54_aarch64_linux_gnu",
+          "sha256": "66ee510f499acd4a81812ecfc342b01f693eca3e410323c017dac17bae9e74e1"
         }
       }
     }
