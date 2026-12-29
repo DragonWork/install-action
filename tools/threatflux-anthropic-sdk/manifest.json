@@ -1,91 +1,91 @@
 {
   "schema": 1,
   "name": "threatflux-anthropic-sdk",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "repository": "ThreatFlux/anthropic_rust_sdk",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/ThreatFlux/anthropic_rust_sdk/releases/download/v0.6.2/threatflux-anthropic-sdk-linux-amd64.tar.gz",
-      "sha256": "6d3d8b149ad49356cb6b59ba2068589f566594c032b58566ff381095234f3b6f",
-      "size": 3868637,
+      "url": "https://github.com/ThreatFlux/anthropic_rust_sdk/releases/download/v0.6.3/threatflux-anthropic-sdk-linux-amd64.tar.gz",
+      "sha256": "484083cceedb726685b56a7807d5d9a4a2191a2aba72ae1b0009571dd2947b23",
+      "size": 3864045,
       "format": "tar.gz",
-      "releaseTag": "v0.6.2",
+      "releaseTag": "v0.6.3",
       "binaries": {
         "check_my_usage": {
           "path": "./check_my_usage",
-          "sha256": "73cd376803dfb343a0d53720763b6a9db141ff3b3324bfd2a470e5d354bc492a"
+          "sha256": "17672e66bbcb92254fc1dad4871f8246bdd1095cc5b2a43068bb8f642eda84eb"
         },
         "test_api": {
           "path": "./test_api",
-          "sha256": "c5ee95539cc02210578570908c0813cd16a1f123ec648f3bad8535aed907afe1"
+          "sha256": "c45c3f542468e4c4d8a63364d7ce3a8cfee59b5786fc58475e7103bb54877042"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/ThreatFlux/anthropic_rust_sdk/releases/download/v0.6.2/threatflux-anthropic-sdk-linux-arm64.tar.gz",
-      "sha256": "3d7159f723d4dbcd1ae0ac8c17d73965640853c51ab0d22e004dba2dbc069143",
-      "size": 3717331,
+      "url": "https://github.com/ThreatFlux/anthropic_rust_sdk/releases/download/v0.6.3/threatflux-anthropic-sdk-linux-arm64.tar.gz",
+      "sha256": "fd1b30e5d13bd95d5c026fcdac318e119a1cda6c4bf2b9408bc9aceaaf32462f",
+      "size": 3738064,
       "format": "tar.gz",
-      "releaseTag": "v0.6.2",
+      "releaseTag": "v0.6.3",
       "binaries": {
         "check_my_usage": {
           "path": "./check_my_usage",
-          "sha256": "51091eecb451bf33a053c527cd921cc3116c5f44933110f8a21b4c0bf36378d0"
+          "sha256": "2249c4fe6204d6e1cf49f24f9300503d25553ff58a3d82467c16f742033803e6"
         },
         "test_api": {
           "path": "./test_api",
-          "sha256": "bbeb795b37acdf6616763229c5eb25428b64743293db014b9c92745ba117a0c8"
+          "sha256": "8ba48ae8f132b4a34443289cf0f45c2380f361ae5bd6126f7ed29c18af9fc959"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/ThreatFlux/anthropic_rust_sdk/releases/download/v0.6.2/threatflux-anthropic-sdk-macos-amd64.tar.gz",
-      "sha256": "766005ec1400520479dcebc26b2b15203b4a80fc5df23bfda9212b0c53c2b17b",
-      "size": 3666340,
+      "url": "https://github.com/ThreatFlux/anthropic_rust_sdk/releases/download/v0.6.3/threatflux-anthropic-sdk-macos-amd64.tar.gz",
+      "sha256": "48cf2ce90be688a92e4b4ac64968483e23657193ea797443cc8cd745daab6d67",
+      "size": 3656883,
       "format": "tar.gz",
-      "releaseTag": "v0.6.2",
+      "releaseTag": "v0.6.3",
       "binaries": {
         "check_my_usage": {
           "path": "./check_my_usage",
-          "sha256": "fa0445d71169e9d29dd1b89805a497d26e74748c625c8c53e9504c62aade90b3"
+          "sha256": "e77c5f8fd8e965798686368bae78d1b0aea0d132e23db89e3778aae83be790d8"
         },
         "test_api": {
           "path": "./test_api",
-          "sha256": "5f16c408d8beffe991c61aaa035827c4d8bac9c219169241afe99bdf69d32647"
+          "sha256": "2b1711e86f7351639efa3465d9227cdce586ede98f341892257d5a0a6540f457"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/ThreatFlux/anthropic_rust_sdk/releases/download/v0.6.2/threatflux-anthropic-sdk-macos-arm64.tar.gz",
-      "sha256": "c6f5b3bde7f9e287c77b521b4460ac557fa890de27c2072bebae95ce1939c76b",
-      "size": 3511029,
+      "url": "https://github.com/ThreatFlux/anthropic_rust_sdk/releases/download/v0.6.3/threatflux-anthropic-sdk-macos-arm64.tar.gz",
+      "sha256": "e4dd0e682397ad21f6d7ad018593c7987d22c53734d19d4729ccb8054f149183",
+      "size": 3536802,
       "format": "tar.gz",
-      "releaseTag": "v0.6.2",
+      "releaseTag": "v0.6.3",
       "binaries": {
         "check_my_usage": {
           "path": "./check_my_usage",
-          "sha256": "1a85eb2f04b3d870ec0a310257222200c235d456893c190ce39ce939aee43270"
+          "sha256": "f3e662e09a0e26e1f823062a6d9ee097f88677c352c866ee053c293cee1a6a2f"
         },
         "test_api": {
           "path": "./test_api",
-          "sha256": "7aadbbcb676354406725b0d11539a03584eadd838bddc117090099e3ab2641cd"
+          "sha256": "93488f225604b28f53972f8b087fa0b9be35a5c66254695e1aa9c71eb13de26b"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/ThreatFlux/anthropic_rust_sdk/releases/download/v0.6.2/threatflux-anthropic-sdk-windows-amd64.zip",
-      "sha256": "3d8a826d4c8f725ed426828491e282134dffde6ce66adb7dd54345e4a4add1b3",
-      "size": 3055788,
+      "url": "https://github.com/ThreatFlux/anthropic_rust_sdk/releases/download/v0.6.3/threatflux-anthropic-sdk-windows-amd64.zip",
+      "sha256": "42bbdbe4e809c7b4a5c86b425de19a837f97db666a23223e9009b4933f114cb3",
+      "size": 3044158,
       "format": "zip",
-      "releaseTag": "v0.6.2",
+      "releaseTag": "v0.6.3",
       "binaries": {
         "check_my_usage.exe": {
           "path": "check_my_usage.exe",
-          "sha256": "3fb921fe087a58aa03de3e1c273ce59aa9cefeb6093490a0a420f844649529a7"
+          "sha256": "90832716e356813983b58e5bca661f52c084173adc4c0c101084d2f1f96a8058"
         },
         "test_api.exe": {
           "path": "test_api.exe",
-          "sha256": "f51e15e253ed58d6c4a8de83b747f2f1bbd769a1629505f8d23149d0e1a76e76"
+          "sha256": "22b9d8624294cc7b71e3c480f0c532f28c613ab6d250873309c6b3e5e8ea6128"
         }
       }
     }
