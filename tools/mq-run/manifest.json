@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "name": "mq-run",
+  "version": "0.12.0",
+  "repository": "harehare/mq",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/harehare/mq/releases/download/v0.12.0/mq-x86_64-unknown-linux-musl.deb",
+      "sha256": "f019eefae73b4a7ec6bef0192043d959c0e3d80d85cf9da4dd8115b02d46a502",
+      "size": 4719288,
+      "format": "deb",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "mq": {
+          "path": "./usr/bin/mq",
+          "sha256": "30c720338e3cb22866cea3585c20f70e6288f580f8a910e3492a26a4eb3a5171"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/harehare/mq/releases/download/v0.12.0/mq-aarch64-unknown-linux-musl.deb",
+      "sha256": "ffc80aad790d5fd7d2a98be9000227fe7aa08143021b359906f4670ad4eb9479",
+      "size": 4068988,
+      "format": "deb",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "mq": {
+          "path": "./usr/bin/mq",
+          "sha256": "9ce33c64ab99523796902fc1d5251c20b3922332a26faf246e3d6c38e7cd5fa3"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/harehare/mq/releases/download/v0.12.0/mq-run-aarch64-apple-darwin.tar.gz",
+      "sha256": "a2e2203236279ed3b0bbc9730c1b366eebe4597cd8ffe8569e8027817b01bc06",
+      "size": 11915064,
+      "format": "tar.gz",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "mq": {
+          "path": "mq",
+          "sha256": "aa8d46c500a656dff5888305bd6608b7191fc6b4f1b1f97594c59c665937a76e"
+        },
+        "mq-dbg": {
+          "path": "mq-dbg",
+          "sha256": "523429250415eaf545a7d6e5b22b2360272bc9d3b751d862bfa41c076948dc9d"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/harehare/mq/releases/download/v0.12.0/mq-run-x86_64-pc-windows-msvc.tar.gz",
+      "sha256": "7d4ee324f933c563d173411d59f647465c3b9081e172ed1fedeef01f1b2a955e",
+      "size": 12304326,
+      "format": "tar.gz",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "mq.exe": {
+          "path": "mq.exe",
+          "sha256": "ccb6a153c5cc1fdd597f6eb47e0988dcf0de6b5446c91b37bf87930b165a1874"
+        },
+        "mq-dbg.exe": {
+          "path": "mq-dbg.exe",
+          "sha256": "e31b1dd5d239a0a0419f590125d287eabdcd23cd1a9263eabdc4990448f2e7df"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/harehare/mq/releases/download/v0.12.0/mq-run-aarch64-pc-windows-msvc.tar.gz",
+      "sha256": "8149b71a6b754f9bc13136a0e016989d709b7713949012039db3fd5d9171d4fd",
+      "size": 11773295,
+      "format": "tar.gz",
+      "releaseTag": "v0.12.0",
+      "binaries": {
+        "mq.exe": {
+          "path": "mq.exe",
+          "sha256": "05a30151b96e210bb5de661f9e3295f35e74310aa3c08cde4846d3e919184460"
+        },
+        "mq-dbg.exe": {
+          "path": "mq-dbg.exe",
+          "sha256": "0b07b2e45f1035e5ea1c217f132f62992e37a393509ebb1545ff10a64f78e304"
+        }
+      }
+    }
+  }
+}
