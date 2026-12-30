@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "name": "sift-music",
+  "version": "0.18.6",
+  "repository": "radiosilence/sift",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/radiosilence/sift/releases/download/v0.18.6/sift-linux-x86_64.tar.gz",
+      "sha256": "2c6abb1dae98a5e51eab59b47db491e511c689838f5980a845a27a91ba9b5896",
+      "size": 9516135,
+      "format": "tar.gz",
+      "releaseTag": "v0.18.6",
+      "binaries": {
+        "sift": {
+          "path": "sift",
+          "sha256": "3fadbc803a2b8c904cfe597deb9aaf588513b02325b6be55622255e124e81475"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/radiosilence/sift/releases/download/v0.18.6/sift-linux-arm64.tar.gz",
+      "sha256": "7a3384d77ea10895446618c5ddc7cc710e2a729282f484a72ccc70ff9faf381a",
+      "size": 8948477,
+      "format": "tar.gz",
+      "releaseTag": "v0.18.6",
+      "binaries": {
+        "sift": {
+          "path": "sift",
+          "sha256": "dc2a60bc1f305ac3fde08531e83e1bc3ead5bd75a9b88a6c9430fa8982401877"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/radiosilence/sift/releases/download/v0.18.6/sift-macos-arm64.tar.gz",
+      "sha256": "2db2b335abf402aead9be23fd6a896960626878e6e52072a4062ed1a4a39cfa4",
+      "size": 8103513,
+      "format": "tar.gz",
+      "releaseTag": "v0.18.6",
+      "binaries": {
+        "sift": {
+          "path": "sift",
+          "sha256": "af5d0eb335edc52eb47cb7542c419eeca57b9cd3cc4c0e03f99c2fd6b0d85bec"
+        }
+      }
+    }
+  }
+}
