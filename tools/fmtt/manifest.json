@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "name": "fmtt",
+  "version": "0.9.4",
+  "repository": "SichangHe/fmtt",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/SichangHe/fmtt/releases/download/v0.9.4/fmtt-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "cbd960e5b7aef8d8194f5e3108749242ac36bca3bf8149d7a71b4a5ca341f932",
+      "size": 1114945,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.4",
+      "binaries": {
+        "fmtt": {
+          "path": "fmtt",
+          "sha256": "c592ac6fc4f8298c9f5557fd2459314f984e0c4b4b0dc9fa54aab008cdebf726"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/SichangHe/fmtt/releases/download/v0.9.4/fmtt-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "d51553c6844429234029ec381259d5eae96d1985aea18f7c0d0554a60960cb5f",
+      "size": 1041983,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.4",
+      "binaries": {
+        "fmtt": {
+          "path": "fmtt",
+          "sha256": "fc33e5be568491bbed97766e7370db077135d732d486963ce64698045af4b98a"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/SichangHe/fmtt/releases/download/v0.9.4/fmtt-x86_64-apple-darwin.tar.gz",
+      "sha256": "86f1dd152fe53a4aeeed651c2cf7f871acf25a45e389bcc0f4f9a59102a87d07",
+      "size": 1012013,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.4",
+      "binaries": {
+        "fmtt": {
+          "path": "fmtt",
+          "sha256": "94b22d6348b7f0efb3ac78b1f42c222b6ba683087949f247c2e14f51245fc6c4"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/SichangHe/fmtt/releases/download/v0.9.4/fmtt-aarch64-apple-darwin.tar.gz",
+      "sha256": "908120d285b8e4a22fbb242d91a59a2379da730668fcc217396ede98e64b709e",
+      "size": 961411,
+      "format": "tar.gz",
+      "releaseTag": "v0.9.4",
+      "binaries": {
+        "fmtt": {
+          "path": "fmtt",
+          "sha256": "962bb44f70c49ff4e91427a873a35e978098e26d7aaa87a7a8987a223a4472f9"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/SichangHe/fmtt/releases/download/v0.9.4/fmtt-x86_64-pc-windows-msvc.zip",
+      "sha256": "bafb818f6e7dfbb43adf84a89a77a5442be5ee05c94f64270f29aa0fbe25effd",
+      "size": 863037,
+      "format": "zip",
+      "releaseTag": "v0.9.4",
+      "binaries": {
+        "fmtt.exe": {
+          "path": "fmtt.exe",
+          "sha256": "1a30886af62d4c277ef17d3fd284cf8c5e42b8cd124b707db290d0392597567f"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/SichangHe/fmtt/releases/download/v0.9.4/fmtt-aarch64-pc-windows-msvc.zip",
+      "sha256": "3a70e114cbb730ba08a403ac50f3978a83f59e10aba388fbe507c889202dcf75",
+      "size": 811429,
+      "format": "zip",
+      "releaseTag": "v0.9.4",
+      "binaries": {
+        "fmtt.exe": {
+          "path": "fmtt.exe",
+          "sha256": "32eabe2e49e648f528dd7dc71ead55472f10f14a7333d807d99e269734a277e8"
+        }
+      }
+    }
+  }
+}
