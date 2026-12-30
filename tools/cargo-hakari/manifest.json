@@ -1,32 +1,71 @@
 {
   "schema": 1,
   "name": "cargo-hakari",
-  "version": "0.9.39",
+  "version": "0.9.40",
   "repository": "guppy-rs/guppy",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/guppy-rs/guppy/releases/download/cargo-hakari-0.9.39/cargo-hakari-0.9.39-x86_64-unknown-linux-musl.tar.gz",
-      "releaseTag": "cargo-hakari-0.9.39",
-      "sha256": "6437e3dede815ff68b7671c15ad65240a7c80118e5a6a07d68ff85d29e78d017",
-      "size": 2513107,
+      "url": "https://github.com/guppy-rs/guppy/releases/download/cargo-hakari-0.9.40/cargo-hakari-0.9.40-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "19ab7f7be76dfafce7112cec3c5c779d73289250be1c910232948e403ad7789d",
+      "size": 2585360,
       "format": "tar.gz",
+      "releaseTag": "cargo-hakari-0.9.40",
       "binaries": {
         "cargo-hakari": {
           "path": "cargo-hakari",
-          "sha256": "f4db8980e76d5acdf3d07430c4910092c1906ba41e91e40b1976d15c1b299893"
+          "sha256": "134099cc59d5a6735c55187ecda7ece12b6342a0290cb87eb90c189bfecdbac3"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/guppy-rs/guppy/releases/download/cargo-hakari-0.9.39/cargo-hakari-0.9.39-aarch64-unknown-linux-gnu.tar.gz",
-      "releaseTag": "cargo-hakari-0.9.39",
-      "sha256": "c92f6c556e84f00da1ea0a26217eea5be3d701f1ee9d24a04066a46b65886fbc",
-      "size": 2281137,
+      "url": "https://github.com/guppy-rs/guppy/releases/download/cargo-hakari-0.9.40/cargo-hakari-0.9.40-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "1c469d555752156d44b7ed6ee5f8ff384f053e8f78e6b5cfabe2b90c89519954",
+      "size": 2336331,
       "format": "tar.gz",
+      "releaseTag": "cargo-hakari-0.9.40",
       "binaries": {
         "cargo-hakari": {
           "path": "cargo-hakari",
-          "sha256": "21aed204ad7a0eba39928ab5321d32fd670fd74073281b5aa8fef74680945e53"
+          "sha256": "0d7304e0e240501f08510d500eb76678b3bd0ba658cde715559580017ab13541"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/guppy-rs/guppy/releases/download/cargo-hakari-0.9.40/cargo-hakari-0.9.40-universal-apple-darwin.tar.gz",
+      "sha256": "d9ca3e61ed786b9905553ebc4662a2617bd0b53d4f7fa6b8f15cdb028b06ea9b",
+      "size": 4606055,
+      "format": "tar.gz",
+      "releaseTag": "cargo-hakari-0.9.40",
+      "binaries": {
+        "cargo-hakari": {
+          "path": "cargo-hakari",
+          "sha256": "3672eecf6ba7e42fe25add8bd7d73957f3c914bfb3f83c7878093bba555a75b6"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/guppy-rs/guppy/releases/download/cargo-hakari-0.9.40/cargo-hakari-0.9.40-universal-apple-darwin.tar.gz",
+      "sha256": "d9ca3e61ed786b9905553ebc4662a2617bd0b53d4f7fa6b8f15cdb028b06ea9b",
+      "size": 4606055,
+      "format": "tar.gz",
+      "releaseTag": "cargo-hakari-0.9.40",
+      "binaries": {
+        "cargo-hakari": {
+          "path": "cargo-hakari",
+          "sha256": "3672eecf6ba7e42fe25add8bd7d73957f3c914bfb3f83c7878093bba555a75b6"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/guppy-rs/guppy/releases/download/cargo-hakari-0.9.40/cargo-hakari-0.9.40-x86_64-pc-windows-msvc.zip",
+      "sha256": "cb6b422395667668eb0bb7eaabe00292e961a1a8b81cbc6841d1f1a5393cdda4",
+      "size": 2144808,
+      "format": "zip",
+      "releaseTag": "cargo-hakari-0.9.40",
+      "binaries": {
+        "cargo-hakari.exe": {
+          "path": "cargo-hakari.exe",
+          "sha256": "4e6e8880d23b6580b3a03b2c32fe73efc896d5961349808cf2c6066b1841dd1d"
         }
       }
     }
