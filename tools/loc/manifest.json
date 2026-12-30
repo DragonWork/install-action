@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "loc",
+  "version": "0.5.0",
+  "repository": "cgag/loc",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/cgag/loc/releases/download/v0.5.0/loc-v0.5.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "fff013c09b5ca533671f2c3d9dd5250e6ceb02e8181645cfa4205196a81de08e",
+      "size": 1007068,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "loc": {
+          "path": "loc-v0.5.0-x86_64-unknown-linux-musl/loc",
+          "sha256": "77f1f7aecdba531f41a7198a1b5ffe7e0cac5faac0588fe0beb6498dfb4b64e2"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/cgag/loc/releases/download/v0.5.0/loc-v0.5.0-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "485f0b7d903b53a7f9b6abba73c3fdf83452d2a1a14ab8da36fe6846a2ac30e0",
+      "size": 892922,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "loc": {
+          "path": "loc-v0.5.0-aarch64-unknown-linux-musl/loc",
+          "sha256": "5f6f0df29d4a0d0309e3628b39f705b4fe81cf7bd2713e5bf7cf167396064f8d"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/cgag/loc/releases/download/v0.5.0/loc-v0.5.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "4b029fab230e4b61a4bde886fa47a9bed1192153974d903dc21241bf5b9ba836",
+      "size": 892435,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "loc": {
+          "path": "loc-v0.5.0-x86_64-apple-darwin/loc",
+          "sha256": "422979c94b90d1ab8fb1de3416d2e44b3db963d3397d82da50294a0e15034100"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/cgag/loc/releases/download/v0.5.0/loc-v0.5.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "62d88f05016fde22408c1423151a9e2090572041f34b9c617ddc3258d4fcb1a2",
+      "size": 821688,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "loc": {
+          "path": "loc-v0.5.0-aarch64-apple-darwin/loc",
+          "sha256": "77489d83fd183115cb7bed007eefae981e80d0580af1e60c30b82c0a14b25d15"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/cgag/loc/releases/download/v0.5.0/loc-v0.5.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "eb8e385bfb1b486fd8cf1b3d5a13dc91b93e9e0cf1648a0099d6db02f6001108",
+      "size": 851790,
+      "format": "zip",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "loc.exe": {
+          "path": "loc-v0.5.0-x86_64-pc-windows-msvc/loc.exe",
+          "sha256": "a45c564999218ff59e38946501ecf103fe17d3f868e598c8d78f5988ea789891"
+        }
+      }
+    }
+  }
+}
