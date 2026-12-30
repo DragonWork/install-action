@@ -1,71 +1,84 @@
 {
   "schema": 1,
   "name": "skim",
-  "version": "5.9.0",
+  "version": "6.0.0",
   "repository": "skim-rs/skim",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/skim-rs/skim/releases/download/v5.9.0/skim-x86_64-unknown-linux-musl.tar.xz",
-      "sha256": "de1ab4c6a0e53e3ed7850048ddd622b830b5aee2dc8ad8f0925f1fbf79e01eef",
-      "size": 2625000,
+      "url": "https://github.com/skim-rs/skim/releases/download/v6.0.0/skim-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "a7a8a789a1aad19a7d0d3aff5f476000b750e0cf837a18df532342718c30e8f9",
+      "size": 1751284,
       "format": "tar.xz",
-      "releaseTag": "v5.9.0",
+      "releaseTag": "v6.0.0",
       "binaries": {
         "sk": {
           "path": "skim-x86_64-unknown-linux-musl/sk",
-          "sha256": "41350ef67cf41f87d9583145c5eb72fdee1d705593280365a139f6d5303ed1ec"
+          "sha256": "ac9ecdcbf1187962c7ef226da48491d7a126597c2f9ff5ca4cb83682844614dd"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/skim-rs/skim/releases/download/v5.9.0/skim-aarch64-unknown-linux-musl.tar.xz",
-      "sha256": "651fa4314223e3c32478f32cab22cf046943c6852caa220c73f211f785bc257a",
-      "size": 2021988,
+      "url": "https://github.com/skim-rs/skim/releases/download/v6.0.0/skim-aarch64-unknown-linux-musl.tar.xz",
+      "sha256": "707a8becda8f8d1396609329570ae8d5bf54b8e61eb49f36a521357b4c66c5c7",
+      "size": 1493728,
       "format": "tar.xz",
-      "releaseTag": "v5.9.0",
+      "releaseTag": "v6.0.0",
       "binaries": {
         "sk": {
           "path": "skim-aarch64-unknown-linux-musl/sk",
-          "sha256": "4c2d4d01805ce471489441e7c835e09075c79b9bf66e305e5a5d1a985491d19d"
+          "sha256": "d872c66b7717b23f8f8f6acbecfff7f4b6aa5de8254e4c865c2a96276928d0fd"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/skim-rs/skim/releases/download/v5.9.0/skim-x86_64-apple-darwin.tar.xz",
-      "sha256": "71832e5264f15a617991061232c09eaa85a6c9afe49cbf09848ba5a07d8438d8",
-      "size": 2457312,
+      "url": "https://github.com/skim-rs/skim/releases/download/v6.0.0/skim-x86_64-apple-darwin.tar.xz",
+      "sha256": "12cd8375f8e09256a0b4c9baf46ffe2ff3d9950cf37322210d9879344419e1b2",
+      "size": 1623164,
       "format": "tar.xz",
-      "releaseTag": "v5.9.0",
+      "releaseTag": "v6.0.0",
       "binaries": {
         "sk": {
           "path": "skim-x86_64-apple-darwin/sk",
-          "sha256": "df9158694d25765ae45a65c6079d77df11a2a6269b445c07c5226c894a6d179b"
+          "sha256": "9249aaf7ea4eac3df39237b90614c006fb05da130be960b22940f1cd2d9528d1"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/skim-rs/skim/releases/download/v5.9.0/skim-aarch64-apple-darwin.tar.xz",
-      "sha256": "9fe50c046ca23def3fb6b6d01cf60cc2c4aa24752936f5745899c61c324b6b26",
-      "size": 1890824,
+      "url": "https://github.com/skim-rs/skim/releases/download/v6.0.0/skim-aarch64-apple-darwin.tar.xz",
+      "sha256": "102806711f728619d65dc4f73eae1e092c85c6e6e681710b3fa5355b97f36764",
+      "size": 1407188,
       "format": "tar.xz",
-      "releaseTag": "v5.9.0",
+      "releaseTag": "v6.0.0",
       "binaries": {
         "sk": {
           "path": "skim-aarch64-apple-darwin/sk",
-          "sha256": "f1bc68808fe5cc41fe24cf0668fa493ae5a2da1547b5646c5f83a33d26ba93bf"
+          "sha256": "5ae112b48f8f894e71dce8562460485b922fdd2f8ded838bcb40f5e29f388dc0"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/skim-rs/skim/releases/download/v5.9.0/skim-x86_64-pc-windows-msvc.zip",
-      "sha256": "12ffcb2568b070d3337aeb00c9eafb84fab63b76f00dc709ab9e0079ee1e1e27",
-      "size": 3870293,
+      "url": "https://github.com/skim-rs/skim/releases/download/v6.0.0/skim-x86_64-pc-windows-msvc.zip",
+      "sha256": "349997fcb8d20e907369f5322683ab6faa644ddcf13e32bc3a6f1078d229a49c",
+      "size": 2422117,
       "format": "zip",
-      "releaseTag": "v5.9.0",
+      "releaseTag": "v6.0.0",
       "binaries": {
         "sk.exe": {
           "path": "sk.exe",
-          "sha256": "f85d002d1b0b661b8e8ff9d066563522e83cc29a88f14f3641809df412a586f2"
+          "sha256": "1b02ce019ae756c691ea42c60ce5c6841f27cacae89462e0fea331b612fea670"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/skim-rs/skim/releases/download/v6.0.0/skim-aarch64-pc-windows-msvc.zip",
+      "sha256": "15260b7569ee1fe1dc456c4692be9cd43987ea6a25639dc755f9dee7c401137f",
+      "size": 2296586,
+      "format": "zip",
+      "releaseTag": "v6.0.0",
+      "binaries": {
+        "sk.exe": {
+          "path": "sk.exe",
+          "sha256": "2a58bb2b48fbe9f25fdcf6f9785d871db9a1cd126bfd0452a9f5b800c594e381"
         }
       }
     }
