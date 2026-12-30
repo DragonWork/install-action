@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "name": "inference-engine",
+  "version": "0.1.110",
+  "repository": "legra-ai/inference-engine",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/legra-ai/inference-engine/releases/download/v0.1.110/inference-engine-x86_64-unknown-linux-gnu.zip",
+      "sha256": "05edb22a8a011b7d7fb0a93122bd333819ce862ab7ef92c6ff77bf6b2bb98ad9",
+      "size": 11332145,
+      "format": "zip",
+      "releaseTag": "v0.1.110",
+      "binaries": {
+        "inference-engine": {
+          "path": "inference-engine",
+          "sha256": "493dd03960430fa5b5e73ce8e404c032cf2f5d15ccf8206b25291f786d20cc9c"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/legra-ai/inference-engine/releases/download/v0.1.110/inference-engine-aarch64-unknown-linux-gnu.zip",
+      "sha256": "46da627c5c27a1b31d428fa8c41c7fd5f65420741667c8497db2cbe7e79db9be",
+      "size": 10929212,
+      "format": "zip",
+      "releaseTag": "v0.1.110",
+      "binaries": {
+        "inference-engine": {
+          "path": "inference-engine",
+          "sha256": "b3a6e770cab4096c4c715e659537e8b7830d8f73508437edf35177d8a52ddde4"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/legra-ai/inference-engine/releases/download/v0.1.110/inference-engine-aarch64-apple-darwin.zip",
+      "sha256": "296f5a8551495a9efba437d9c24a27747dd78a960c77ee2706cd79a4092187a4",
+      "size": 10125256,
+      "format": "zip",
+      "releaseTag": "v0.1.110",
+      "binaries": {
+        "inference-engine": {
+          "path": "inference-engine",
+          "sha256": "04737c051fb0647d1e333ddd436e7b0330c15215167436f8abe392ae4606c8bd"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/legra-ai/inference-engine/releases/download/v0.1.110/inference-engine-x86_64-pc-windows-msvc.zip",
+      "sha256": "51dcaf6434854f707eb5c61f3b22e6faea0706406059bfe0f2daed856e18c519",
+      "size": 10745628,
+      "format": "zip",
+      "releaseTag": "v0.1.110",
+      "binaries": {
+        "inference-engine.exe": {
+          "path": "inference-engine.exe",
+          "sha256": "cb9fae65e8d15316c124549e6197dafa97d13f9c90d397d898c6d11053db250d"
+        }
+      }
+    }
+  }
+}
