@@ -1,45 +1,58 @@
 {
   "schema": 1,
   "name": "flowrs-tui",
-  "version": "0.18.10",
+  "version": "0.20.0",
   "repository": "jvanbuel/flowrs",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.10/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz",
-      "sha256": "a5b2397c286e2d9929c00c9359fb06e3a8392db4089485e260df0415ae8fa53a",
-      "size": 3462420,
+      "url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.20.0/flowrs-tui-x86_64-unknown-linux-gnu.tar.xz",
+      "sha256": "01484c035f58ba877f3d71bca390493406836b19d9a7a142c4cc347a2f3255ac",
+      "size": 3465036,
       "format": "tar.xz",
-      "releaseTag": "flowrs-tui-v0.18.10",
+      "releaseTag": "flowrs-tui-v0.20.0",
       "binaries": {
         "flowrs": {
           "path": "flowrs-tui-x86_64-unknown-linux-gnu/flowrs",
-          "sha256": "cf4b17841268278094d243c344dcfbcee9586c3b09832d6aa1c82ae3f75402c6"
+          "sha256": "e10909178cdd2b2378e6dcea44d11decc3b66634e1bcc90ca337d1c9d2d7334b"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.10/flowrs-tui-x86_64-apple-darwin.tar.xz",
-      "sha256": "6c61867363cd839e9cecc4b84e84fdc44af349e81b958bcbb10f098b826539cf",
-      "size": 3147280,
+      "url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.20.0/flowrs-tui-x86_64-apple-darwin.tar.xz",
+      "sha256": "ce0df8f73b95587470cff02fb835acc9f7211546a31d8602b4453f18f78cc35f",
+      "size": 3158556,
       "format": "tar.xz",
-      "releaseTag": "flowrs-tui-v0.18.10",
+      "releaseTag": "flowrs-tui-v0.20.0",
       "binaries": {
         "flowrs": {
           "path": "flowrs-tui-x86_64-apple-darwin/flowrs",
-          "sha256": "5fc2850f0aac0cbb4471e40e44a2338ef22b0c17c3004e1571e71bd1b5c29345"
+          "sha256": "cc3f466c68b420662281c4b1938aaf5c30f76fd011ad57df861fe6069dd4fbda"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.18.10/flowrs-tui-aarch64-apple-darwin.tar.xz",
-      "sha256": "899fa3542c849fba95686e095dd63dba5f75f2dfe67645202cc9e8c56fa2e56a",
-      "size": 3004508,
+      "url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.20.0/flowrs-tui-aarch64-apple-darwin.tar.xz",
+      "sha256": "0d1495ba696231efe881d5c996f388c1c0626b2c99bd6a5cbd195448305f8b45",
+      "size": 3015676,
       "format": "tar.xz",
-      "releaseTag": "flowrs-tui-v0.18.10",
+      "releaseTag": "flowrs-tui-v0.20.0",
       "binaries": {
         "flowrs": {
           "path": "flowrs-tui-aarch64-apple-darwin/flowrs",
-          "sha256": "e412f379aee9c166a9ace5693dc7e0fd6828bc9a92c637e6c3f06be3e68aec29"
+          "sha256": "67d357fa7df84f4780d951f07c4c7b932b9bee404ba7dfd780c2aa16a0f8dce0"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/jvanbuel/flowrs/releases/download/flowrs-tui-v0.20.0/flowrs-tui-x86_64-pc-windows-msvc.zip",
+      "sha256": "cc8cb60dde12139977604b3e4a45f4b5e634e3fb26f9e088dbafe62e9f6c5063",
+      "size": 4319907,
+      "format": "zip",
+      "releaseTag": "flowrs-tui-v0.20.0",
+      "binaries": {
+        "flowrs.exe": {
+          "path": "flowrs.exe",
+          "sha256": "892b6f2c65703c9e6f0881792bfcd66e4307a97eac34eed9fd693a9ae4f287d9"
         }
       }
     }
