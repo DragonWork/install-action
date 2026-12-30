@@ -1,19 +1,84 @@
 {
   "schema": 1,
   "name": "dsm",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "repository": "Yakiyo/dsm",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/Yakiyo/dsm/releases/download/v1.0.2/dsm-x86_64-pc-windows-msvc.exe",
-      "releaseTag": "v1.0.2",
-      "sha256": "44e9ce010ac3d46b4156ecc0b7eca5aeb7b71d883c375ff880c959ca63a6894a",
-      "size": 2572800,
+    "linux-x64": {
+      "url": "https://github.com/Yakiyo/dsm/releases/download/v1.1.0/dsm-x86_64-unknown-linux-musl",
+      "sha256": "56a5c7c3c386b528fc456fecc0155e72d5c8c8b7ec9a148850e25225998e35df",
+      "size": 4542472,
       "format": "binary",
+      "releaseTag": "v1.1.0",
+      "binaries": {
+        "dsm": {
+          "path": "dsm-x86_64-unknown-linux-musl",
+          "sha256": "56a5c7c3c386b528fc456fecc0155e72d5c8c8b7ec9a148850e25225998e35df"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/Yakiyo/dsm/releases/download/v1.1.0/dsm-aarch64-unknown-linux-musl",
+      "sha256": "6464de00914f8877d7551e40a7fd93b0b31b1b92e0f3c4293dbff7654b3aa882",
+      "size": 3677688,
+      "format": "binary",
+      "releaseTag": "v1.1.0",
+      "binaries": {
+        "dsm": {
+          "path": "dsm-aarch64-unknown-linux-musl",
+          "sha256": "6464de00914f8877d7551e40a7fd93b0b31b1b92e0f3c4293dbff7654b3aa882"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/Yakiyo/dsm/releases/download/v1.1.0/dsm-x86_64-apple-darwin",
+      "sha256": "fc4ab38af850f849b0059dbd3e2f5311508bc15232cd7c3c319b6a3fcbf1c030",
+      "size": 3954096,
+      "format": "binary",
+      "releaseTag": "v1.1.0",
+      "binaries": {
+        "dsm": {
+          "path": "dsm-x86_64-apple-darwin",
+          "sha256": "fc4ab38af850f849b0059dbd3e2f5311508bc15232cd7c3c319b6a3fcbf1c030"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/Yakiyo/dsm/releases/download/v1.1.0/dsm-aarch64-apple-darwin",
+      "sha256": "0b737ecb31b6e55462263609cc7d2ab27a2423c4365a19e68a2aa130e3a24d34",
+      "size": 3270784,
+      "format": "binary",
+      "releaseTag": "v1.1.0",
+      "binaries": {
+        "dsm": {
+          "path": "dsm-aarch64-apple-darwin",
+          "sha256": "0b737ecb31b6e55462263609cc7d2ab27a2423c4365a19e68a2aa130e3a24d34"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/Yakiyo/dsm/releases/download/v1.1.0/dsm-x86_64-pc-windows-msvc.exe",
+      "sha256": "1ab873ac9167cf9606a9f85ba5d876e9d34349488285821744c643ea297b99f3",
+      "size": 3793920,
+      "format": "binary",
+      "releaseTag": "v1.1.0",
       "binaries": {
         "dsm.exe": {
           "path": "dsm-x86_64-pc-windows-msvc.exe",
-          "sha256": "44e9ce010ac3d46b4156ecc0b7eca5aeb7b71d883c375ff880c959ca63a6894a"
+          "sha256": "1ab873ac9167cf9606a9f85ba5d876e9d34349488285821744c643ea297b99f3"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/Yakiyo/dsm/releases/download/v1.1.0/dsm-aarch64-pc-windows-msvc.exe",
+      "sha256": "6b5efa5e5ef172356ae0653d764e8c5603e7cb08e6b204638aa1576ae04b74c3",
+      "size": 3231232,
+      "format": "binary",
+      "releaseTag": "v1.1.0",
+      "binaries": {
+        "dsm.exe": {
+          "path": "dsm-aarch64-pc-windows-msvc.exe",
+          "sha256": "6b5efa5e5ef172356ae0653d764e8c5603e7cb08e6b204638aa1576ae04b74c3"
         }
       }
     }
