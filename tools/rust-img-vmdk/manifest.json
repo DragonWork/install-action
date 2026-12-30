@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "name": "rust-img-vmdk",
+  "version": "0.8.0",
+  "repository": "antimatter-studios/rust-img-vmdk",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/antimatter-studios/rust-img-vmdk/releases/download/v0.8.0/rust-img-vmdk-0.8.0-linux-x86_64.tar.gz",
+      "sha256": "0504451f4314dac83d70a6f6878ac8a5053c886b01ff074ed744b8e98f3339e7",
+      "size": 661494,
+      "format": "tar.gz",
+      "releaseTag": "v0.8.0",
+      "binaries": {
+        "rust-img-vmdk": {
+          "path": "bin/rust-img-vmdk",
+          "sha256": "bcf465d49d8564271eb2957b867eab3fd018c1cc09386509e814f107780874b1"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/antimatter-studios/rust-img-vmdk/releases/download/v0.8.0/rust-img-vmdk-0.8.0-linux-arm64.tar.gz",
+      "sha256": "b4a4d162c30dfe8d6c3d086766f31a4e8786a4dc993f4845c9a8d5bf93919f64",
+      "size": 626479,
+      "format": "tar.gz",
+      "releaseTag": "v0.8.0",
+      "binaries": {
+        "rust-img-vmdk": {
+          "path": "bin/rust-img-vmdk",
+          "sha256": "4005369e92772ac371d1d6a2fe18484c0e734a0074ffcf85626f30448febe349"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/antimatter-studios/rust-img-vmdk/releases/download/v0.8.0/rust-img-vmdk-0.8.0-darwin-arm64.tar.gz",
+      "sha256": "644b6249dafc60e1ec69a62d9f365021a3af55abd8f7222b43dd3750dd814ee1",
+      "size": 597812,
+      "format": "tar.gz",
+      "releaseTag": "v0.8.0",
+      "binaries": {
+        "rust-img-vmdk": {
+          "path": "bin/rust-img-vmdk",
+          "sha256": "2bf1ed2ff445720eb14f705b1ae5f75201a9b3402f2c307b178dacdaab70ca31"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/antimatter-studios/rust-img-vmdk/releases/download/v0.8.0/rust-img-vmdk-0.8.0-windows-x86_64.zip",
+      "sha256": "431d04714b8a33ba137d729acca2bbc46bb947b5009ddc09eef7cfae536e05ed",
+      "size": 1265410,
+      "format": "zip",
+      "releaseTag": "v0.8.0",
+      "binaries": {
+        "rust-img-vmdk.exe": {
+          "path": "bin/rust-img-vmdk.exe",
+          "sha256": "08af9a87590513562f1dc579b900f32aeaf06e88e5f616abf15271e2f5a54de3"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/antimatter-studios/rust-img-vmdk/releases/download/v0.8.0/rust-img-vmdk-0.8.0-windows-arm64.zip",
+      "sha256": "65f69bae85b7027f1abf628a71472ac9068a57a73ddbdc77edf1eaccfa589b16",
+      "size": 1122973,
+      "format": "zip",
+      "releaseTag": "v0.8.0",
+      "binaries": {
+        "rust-img-vmdk.exe": {
+          "path": "bin/rust-img-vmdk.exe",
+          "sha256": "d155046e23ac327ce14de41cd4daf22d5c1d172b54f65dbe300104752e95f32e"
+        }
+      }
+    }
+  }
+}
