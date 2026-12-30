@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "name": "ogle",
+  "version": "2.3.9",
+  "repository": "lpenz/ogle",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/lpenz/ogle/releases/download/2.3.9/ogle-2.3.9_amd64.tar.gz",
+      "sha256": "55de4ea10065614aa627e859a38506e6b069305af43ba8d5bc9e45d9652e1d94",
+      "size": 1631677,
+      "format": "tar.gz",
+      "releaseTag": "2.3.9",
+      "binaries": {
+        "ogle": {
+          "path": "ogle",
+          "sha256": "c041ffb3f88aefd08694d1b6aeae04ffc8dec7b17c18ad383401e6e999058498"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/lpenz/ogle/releases/download/2.3.9/ogle-2.3.9_arm64.tar.gz",
+      "sha256": "4fb81bce93d2a2e312f3f3d036e61a1e8c2962c4645ea2cfdc3445ca1c0fe15c",
+      "size": 1604692,
+      "format": "tar.gz",
+      "releaseTag": "2.3.9",
+      "binaries": {
+        "ogle": {
+          "path": "ogle",
+          "sha256": "d696578744ebf4d1607b800e9e01d713d3f85ea2143922d081d53c52379c91ec"
+        }
+      }
+    }
+  }
+}
