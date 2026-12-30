@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "knope",
-  "version": "0.24.0",
+  "version": "0.24.1",
   "repository": "knope-dev/knope",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.0/knope-x86_64-unknown-linux-musl.tgz",
-      "sha256": "256a1e8bfafb63f49e8b649243767aae0f43c1a8f109a69a251993dcbd6a0c38",
-      "size": 4093414,
+      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.1/knope-x86_64-unknown-linux-musl.tgz",
+      "sha256": "e98e022f9528408a98028b454cdc46bc727b3197b6c3c0c71e647c2f17349ac7",
+      "size": 4203923,
       "format": "tar.gz",
-      "releaseTag": "knope/v0.24.0",
+      "releaseTag": "knope/v0.24.1",
       "binaries": {
         "knope": {
           "path": "knope-x86_64-unknown-linux-musl/knope",
-          "sha256": "3f57dc68fc8e65b1352a7933e26ae94c445c040da2ca52e1a5c57811bc7bd7e8"
+          "sha256": "950912ee4274d0d2899420eb648e05f458753ac24a6f0ce1add2708cc92db800"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.0/knope-aarch64-unknown-linux-musl.tgz",
-      "sha256": "255b5c5174acd8387321e7ffb4e16e251fcbef4ac6f9e64bf3b6fcb39c596aac",
-      "size": 3723602,
+      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.1/knope-aarch64-unknown-linux-musl.tgz",
+      "sha256": "422f302423288a32bc75b84df3bdd6bd7af8b5387f4ea3203986f4365dbc144d",
+      "size": 3822068,
       "format": "tar.gz",
-      "releaseTag": "knope/v0.24.0",
+      "releaseTag": "knope/v0.24.1",
       "binaries": {
         "knope": {
           "path": "knope-aarch64-unknown-linux-musl/knope",
-          "sha256": "0e566b239a31c864103b4846e046681386ca50d2a5ab71dea7562814a762e6c3"
+          "sha256": "4029e27b742edd1be3c979cbaadbffbcb8d78962c82a44e0737cd44e106e0f1b"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.0/knope-x86_64-apple-darwin.tgz",
-      "sha256": "7d0a8a556624b6ef0802a7cfd5b6c05ab6668b040fb09ab98bf7855f7405db90",
-      "size": 3812915,
+      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.1/knope-x86_64-apple-darwin.tgz",
+      "sha256": "f7be9f3038483d0be0c30ebb1e90d295591fe138273f1bb6ca9951ebd6dae421",
+      "size": 3907503,
       "format": "tar.gz",
-      "releaseTag": "knope/v0.24.0",
+      "releaseTag": "knope/v0.24.1",
       "binaries": {
         "knope": {
           "path": "knope-x86_64-apple-darwin/knope",
-          "sha256": "d6b83c43c2125b9b1404111dcb791c3fb33e3a47d40d2940fa41d5e79aa74755"
+          "sha256": "8683f457e0800f716518654ad71fbe3cc85cbd93dcdffdcae275d90dedf55a5d"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.0/knope-aarch64-apple-darwin.tgz",
-      "sha256": "f4ec9c215b4e6647df0eb664633a8b5b7118d394619e435c24d9a2e993279536",
-      "size": 3457457,
+      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.1/knope-aarch64-apple-darwin.tgz",
+      "sha256": "039af13ea1daae93aa622159b96bbbdc4fbcb9b16958ef3eee86470c2ad22935",
+      "size": 3537682,
       "format": "tar.gz",
-      "releaseTag": "knope/v0.24.0",
+      "releaseTag": "knope/v0.24.1",
       "binaries": {
         "knope": {
           "path": "knope-aarch64-apple-darwin/knope",
-          "sha256": "7ca69a5be604693d67e20cd66bdaa2aa5a27e2b160c6e9c584f9bd5d410d91c4"
+          "sha256": "5236b90a9f57fec77cc58e09bf717d86fd7952a5d521e5d472e16dc3811440e3"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.0/knope-x86_64-pc-windows-msvc.tgz",
-      "sha256": "3d95be772e1f54a0c5c20a32e51e6535f883262a55b8e3648fc16673e8e66520",
-      "size": 3711198,
+      "url": "https://github.com/knope-dev/knope/releases/download/knope/v0.24.1/knope-x86_64-pc-windows-msvc.tgz",
+      "sha256": "8402b09fccdfc7516762029c3fdd44dd97983399d1ecabbe9aa633dd1be4f314",
+      "size": 3683115,
       "format": "tar.gz",
-      "releaseTag": "knope/v0.24.0",
+      "releaseTag": "knope/v0.24.1",
       "binaries": {
         "knope.exe": {
           "path": "knope-x86_64-pc-windows-msvc/knope.exe",
-          "sha256": "1a1eb460e4dfcf0592183d69ff4e086712069ae0ee5ec881bcee5de93c71615a"
+          "sha256": "800c1adaafda5610409c2972384c69294116fa16117adccea568f1cee32548e9"
         }
       }
     }
