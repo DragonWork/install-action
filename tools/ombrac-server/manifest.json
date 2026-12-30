@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "ombrac-server",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "repository": "ombrac/ombrac",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/ombrac/ombrac/releases/download/v0.10.0/ombrac-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "0fbb9483269ea9e02a9e9ebe0d3aaf71f5fa811744c5b734ef047a44857c3dc0",
-      "size": 8068385,
+      "url": "https://github.com/ombrac/ombrac/releases/download/v0.11.0/ombrac-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "f471fa209eb70562897099a5c33d87f9a66a796ccf1083a06b2a0209238eeb5d",
+      "size": 8075953,
       "format": "tar.gz",
-      "releaseTag": "v0.10.0",
+      "releaseTag": "v0.11.0",
       "binaries": {
         "ombrac-server": {
           "path": "./ombrac-server",
-          "sha256": "61a726239be057437d1e9080facdb517995466e3058eb85cedfeedd26fe4109a"
+          "sha256": "dd09c7434e591ef4429419ade093fbff92256e1c293bb6d64edb2027351d09b3"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/ombrac/ombrac/releases/download/v0.10.0/ombrac-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "36e241f47c000859eb0a2f1534e6c96b261244428caa7c2128d0ac3d6637673f",
-      "size": 7570435,
+      "url": "https://github.com/ombrac/ombrac/releases/download/v0.11.0/ombrac-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "b2f752e4ce06f57bdc5d9dbf8ab6d45125e36e7838d959649a7e149c17b50c75",
+      "size": 7576868,
       "format": "tar.gz",
-      "releaseTag": "v0.10.0",
+      "releaseTag": "v0.11.0",
       "binaries": {
         "ombrac-server": {
           "path": "./ombrac-server",
-          "sha256": "260a7033249f3817175b0627669ac095eb5486ed3faec20440d134db4c4e0daa"
+          "sha256": "a2d952b13f895d198afa27f125944c3ec23cde5e4b3cde4bf9dbf05ba56b7ecf"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/ombrac/ombrac/releases/download/v0.10.0/ombrac-x86_64-apple-darwin.tar.gz",
-      "sha256": "77483acb6db6dfbf83a41c351a08acbc31dd149c342d4e80c22490d69ffafd37",
-      "size": 7231078,
+      "url": "https://github.com/ombrac/ombrac/releases/download/v0.11.0/ombrac-x86_64-apple-darwin.tar.gz",
+      "sha256": "a1b038d6f3659113782d7fece4856d5520889f8f974f8db7455eaa135eb6e34b",
+      "size": 7234152,
       "format": "tar.gz",
-      "releaseTag": "v0.10.0",
+      "releaseTag": "v0.11.0",
       "binaries": {
         "ombrac-server": {
           "path": "./ombrac-server",
-          "sha256": "726a8c44bdccbb2993295f763616ba642a056d13509b58d9f44c852837d61e90"
+          "sha256": "8abe46a77df9e574083baa3a2072334a7e98209ffaa18e27fcefc71a0243198c"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/ombrac/ombrac/releases/download/v0.10.0/ombrac-aarch64-apple-darwin.tar.gz",
-      "sha256": "6e3a46e37835bc53e904d82601a94d8650de7ff64d06209edb4bddc78df168ee",
-      "size": 6786956,
+      "url": "https://github.com/ombrac/ombrac/releases/download/v0.11.0/ombrac-aarch64-apple-darwin.tar.gz",
+      "sha256": "b6283b563949461f182803ee85b13debfff27a969e55d0bfe45671c133b97d97",
+      "size": 6789433,
       "format": "tar.gz",
-      "releaseTag": "v0.10.0",
+      "releaseTag": "v0.11.0",
       "binaries": {
         "ombrac-server": {
           "path": "./ombrac-server",
-          "sha256": "a8678a3e5c5c6eb53958481d15e092f037f2bbf8e8a43a08638992c01ff01367"
+          "sha256": "5c65a31d88987b1076684d9540511943777fd28b82d0f139e34976f8df6e275c"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/ombrac/ombrac/releases/download/v0.10.0/ombrac-x86_64-pc-windows-msvc.tar.gz",
-      "sha256": "05da78553e7ef1e77f445bb597f3bef0ba3ca11f14c7587f8ee5ed3ecd96a7e6",
-      "size": 6345864,
+      "url": "https://github.com/ombrac/ombrac/releases/download/v0.11.0/ombrac-x86_64-pc-windows-msvc.tar.gz",
+      "sha256": "d1ebe6fb4832f64b347f911dd0d94bcfab59b6c0077ae6ca3e4fea31b2e84754",
+      "size": 6345911,
       "format": "tar.gz",
-      "releaseTag": "v0.10.0",
+      "releaseTag": "v0.11.0",
       "binaries": {
         "ombrac-server.exe": {
           "path": "./ombrac-server.exe",
-          "sha256": "19ff081f2d945c03fb9436aa767824fa528706b467b363f282d57bd93cbdf679"
+          "sha256": "75312a82b612cac25739536db6e7381bca180b7d0589515514312f9d95e16331"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/ombrac/ombrac/releases/download/v0.10.0/ombrac-aarch64-pc-windows-msvc.tar.gz",
-      "sha256": "c18b902523aa7bf4e51cb081f43f75290f40055b7694bef3b1eabdf5f752bbc7",
-      "size": 6265434,
+      "url": "https://github.com/ombrac/ombrac/releases/download/v0.11.0/ombrac-aarch64-pc-windows-msvc.tar.gz",
+      "sha256": "d643720440d289b5e69e88c77f82f7dd05395280a2708764d4349de902835835",
+      "size": 6262686,
       "format": "tar.gz",
-      "releaseTag": "v0.10.0",
+      "releaseTag": "v0.11.0",
       "binaries": {
         "ombrac-server.exe": {
           "path": "./ombrac-server.exe",
-          "sha256": "49c38747550b402f1214049ae6e3415e0000917eb0cf975c4c25c475e041eab5"
+          "sha256": "c9d9ba889cc85669db5aeb63afcaf32fea9ead266dcaf99754b3907eb5b2a014"
         }
       }
     }
