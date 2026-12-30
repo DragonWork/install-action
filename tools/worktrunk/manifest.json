@@ -1,91 +1,91 @@
 {
   "schema": 1,
   "name": "worktrunk",
-  "version": "0.85.1",
+  "version": "0.86.0",
   "repository": "max-sixty/worktrunk",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-unknown-linux-musl.tar.xz",
-      "sha256": "abda9cc2e5f1193d3634def3c4da0bddcfe00c5c223bd79824f3b4122c9b8122",
-      "size": 8553620,
+      "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "e04548e77d62be50afccf9117acbac1daf51f0f882e1b2718b5bf9def84488a2",
+      "size": 8738844,
       "format": "tar.xz",
-      "releaseTag": "v0.85.1",
+      "releaseTag": "v0.86.0",
       "binaries": {
         "git-wt": {
           "path": "worktrunk-x86_64-unknown-linux-musl/git-wt",
-          "sha256": "5562e55bc19dab47dad1b9b85b735d168994681418f04c7d0405466b8362304a"
+          "sha256": "4d64b76af5a2c9dd5cd3cd2cebb0e7e108684cecd26cd52f451a133fcf016bfa"
         },
         "wt": {
           "path": "worktrunk-x86_64-unknown-linux-musl/wt",
-          "sha256": "064e3c8aaedfa993c151e3b061636a04e4076043151995f968b39c4e8362a337"
+          "sha256": "94c54ab98d280c481e1ce7e2c43137817f127b1f262c701be80232d4f891b82b"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-aarch64-unknown-linux-musl.tar.xz",
-      "sha256": "359e36e01b95b9ae4d52fef8ecc53d91b628a4e133a231dc636c990dd20c25fb",
-      "size": 7696624,
+      "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-aarch64-unknown-linux-musl.tar.xz",
+      "sha256": "143575ff24b92fed3b77b2be5ff15e78f407331d219df5abf66e13b02f783f23",
+      "size": 7810112,
       "format": "tar.xz",
-      "releaseTag": "v0.85.1",
+      "releaseTag": "v0.86.0",
       "binaries": {
         "git-wt": {
           "path": "worktrunk-aarch64-unknown-linux-musl/git-wt",
-          "sha256": "845b32cfdc691e72563f9ae7e4a2761451f50520775264a80b42e5cc30c98984"
+          "sha256": "7baee31f44cae34c28bf43474d6d211dd2d5871181fe2a367d61945a72ab73f0"
         },
         "wt": {
           "path": "worktrunk-aarch64-unknown-linux-musl/wt",
-          "sha256": "a870dde6ef4d1c7709f39b6af8fd67496e471552e626676cdc13a396fbe4e7c7"
+          "sha256": "1dec3f35d1be96e61226c00882544cc969a681ecd3dc6918fcc0e5f4d6381c4c"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-apple-darwin.tar.xz",
-      "sha256": "b861f3e28ad3eda738bcef6b8e352718ee722d38ee13103c4701688a079a25ab",
-      "size": 7575252,
+      "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-apple-darwin.tar.xz",
+      "sha256": "285df2f8e4a3455b7787dee45cff99ffef722cbcd92a1bcd9a2a506606d72327",
+      "size": 7597696,
       "format": "tar.xz",
-      "releaseTag": "v0.85.1",
+      "releaseTag": "v0.86.0",
       "binaries": {
         "git-wt": {
           "path": "worktrunk-x86_64-apple-darwin/git-wt",
-          "sha256": "e7950bd960245210b6c182952a002cf4a10d174a661d2110547ebf6c96b58440"
+          "sha256": "83cd2d3253f1546bf8dc26ff0fd8b12b4822d0f994ab05b14771165a6bd96acc"
         },
         "wt": {
           "path": "worktrunk-x86_64-apple-darwin/wt",
-          "sha256": "59a9c48e1c0288244a06a44bf3133c0f2d8218ea8b7247d6c7de0dbb2146c5a6"
+          "sha256": "6c6e1a3e6b213d42088387fae6619fcc572321c218fd170c4b1c6e142a724ef8"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-aarch64-apple-darwin.tar.xz",
-      "sha256": "58e5182d116be12fd9b2d7a7b2393a8de06154ef03e3fa2aa9b3e9619995eb53",
-      "size": 6949336,
+      "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-aarch64-apple-darwin.tar.xz",
+      "sha256": "9b61e91fc8258e7128e3a16a78d97e5c4563ef27cd3b53e3724939c0b637847e",
+      "size": 7054048,
       "format": "tar.xz",
-      "releaseTag": "v0.85.1",
+      "releaseTag": "v0.86.0",
       "binaries": {
         "git-wt": {
           "path": "worktrunk-aarch64-apple-darwin/git-wt",
-          "sha256": "90e979f784bd3cfde7d9f941b7b74d6b43f9e2d97a34e2e527b8e88540921328"
+          "sha256": "205ba19c764ac06bb03a9c3468e839d3c20e81043e82856552233a29607e475f"
         },
         "wt": {
           "path": "worktrunk-aarch64-apple-darwin/wt",
-          "sha256": "5b461404b4527234f391f98f9783754c424bf311f1f412543ce531e4caee48e8"
+          "sha256": "d0ee4fa6877f6a48f95d5eeb35ba21784554981814f6ce316f5905000975ed25"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-pc-windows-msvc.zip",
-      "sha256": "eca646c420de77942c64680aeb66a361ef70304530bf853ae573f7ba5a46c893",
-      "size": 18384203,
+      "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-pc-windows-msvc.zip",
+      "sha256": "4bf8be329a6d61b73f2b35c90f13d0fee8628772293d9ffd64203d25e992799d",
+      "size": 18648497,
       "format": "zip",
-      "releaseTag": "v0.85.1",
+      "releaseTag": "v0.86.0",
       "binaries": {
         "git-wt.exe": {
           "path": "git-wt.exe",
-          "sha256": "9fb7b2fbcf56b034a2176edc52ab0fb7e7e15c7e4d72272d8fbb27a13242d4b1"
+          "sha256": "d51b811ab24ed148fcbda943ef7b66a609947b6fc07704cee3d059b7c02d02f8"
         },
         "wt.exe": {
           "path": "wt.exe",
-          "sha256": "fe9db4709c93dec62c747f730ff2a5ffbfc658a3a052e81dc76df80c8c5281db"
+          "sha256": "ab1123384e8136c325b46ef3539207186fa13281a793fd1cb869f301f7662729"
         }
       }
     }
