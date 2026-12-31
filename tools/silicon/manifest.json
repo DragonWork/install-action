@@ -1,45 +1,71 @@
 {
   "schema": 1,
   "name": "silicon",
-  "version": "0.5.2",
+  "version": "0.6.0",
   "repository": "Aloxaf/silicon",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/Aloxaf/silicon/releases/download/v0.5.2/silicon-v0.5.2-x86_64-unknown-linux-gnu.tar.gz",
-      "releaseTag": "v0.5.2",
-      "sha256": "3f382c758d69ee2d508f7f75ed76051437a043c2f03b7fd34ecae5ff3d063086",
-      "size": 5058911,
+      "url": "https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "fbc28cb02c69b67d72391ce26815e9d76eb4502d7b923e7b160e6d38cbe01a93",
+      "size": 5554274,
       "format": "tar.gz",
+      "releaseTag": "v0.6.0",
       "binaries": {
         "silicon": {
           "path": "silicon",
-          "sha256": "41808820e194ec6d175500dcb7f5bc476c60d3acb63d9a37f33369735d53899c"
+          "sha256": "9d30f065989d17fb46bf34c0ca1233ba466858f95929c0498924cf0c7e9d573e"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "078ec325d48894edb438c6a54ff34969ae1f614dbcea5eec07bd7c78087dfa8c",
+      "size": 5232698,
+      "format": "tar.gz",
+      "releaseTag": "v0.6.0",
+      "binaries": {
+        "silicon": {
+          "path": "silicon",
+          "sha256": "f6861d528c51622f4918e3e4ddfb220ba5f38cc5e21971c44ffabc08dff37965"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/Aloxaf/silicon/releases/download/v0.5.2/silicon-v0.5.2-x86_64-apple-darwin.tar.gz",
-      "releaseTag": "v0.5.2",
-      "sha256": "a679e02f9e0aa662edc50848ad50e5adbcee78980ac074c1cdf3f02679892b5d",
-      "size": 3977279,
+      "url": "https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "a2d6809352e479130bf8ec49771aaa0f870888b36000f83e93f498d84b01d5e7",
+      "size": 4975772,
       "format": "tar.gz",
+      "releaseTag": "v0.6.0",
       "binaries": {
         "silicon": {
           "path": "silicon",
-          "sha256": "fd940e892935f4a52eba5a8be641b029dd1166e342ff00075de192ff6197a897"
+          "sha256": "6926392ee98f457e6c722d9331ed20816766de332b13575a4e2264d4ad831ed2"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "160004eb6b13764ef1f19e62d97e7987ebf9cdb0d47151f417fbb1b6a720dd30",
+      "size": 4707538,
+      "format": "tar.gz",
+      "releaseTag": "v0.6.0",
+      "binaries": {
+        "silicon": {
+          "path": "silicon",
+          "sha256": "b2d1f0e53367e283fbed7823c6e6d2387724a2d8564180bec5cf2ce43f98976c"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/Aloxaf/silicon/releases/download/v0.5.2/silicon-v0.5.2-x86_64-pc-windows-msvc.tar.gz",
-      "releaseTag": "v0.5.2",
-      "sha256": "2e42234ad2dc5d9c9467c975432f5e44e330b98e620b829f29ab95ee229cd88b",
-      "size": 3686211,
+      "url": "https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-x86_64-pc-windows-msvc.tar.gz",
+      "sha256": "ddba04b5ad80a74c80b9dcadb813dc2799749dbb53712f3863097cba2b8de8e3",
+      "size": 4432147,
       "format": "tar.gz",
+      "releaseTag": "v0.6.0",
       "binaries": {
         "silicon.exe": {
           "path": "silicon.exe",
-          "sha256": "1e5be40014ed2a52a04ee88500e5acc3405b00202cb2b31b9b9da210b2b7c210"
+          "sha256": "b879b836391cf297bbbefe9451151f7dea9625f8ee400f79a24195c10988f8d8"
         }
       }
     }
