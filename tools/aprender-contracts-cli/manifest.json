@@ -1,40 +1,36 @@
 {
   "schema": 1,
   "name": "aprender-contracts-cli",
-  "version": "0.83.1",
+  "version": "0.83.2",
   "repository": "paiml/aprender",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/paiml/aprender/releases/download/v0.83.1/pv-v0.83.1-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "8e33c920b3fa9f31654addf5dab25e7af222cf8c190588b3cef05ea7d73c7eea",
-      "size": 8533866,
+      "url": "https://github.com/paiml/aprender/releases/download/v0.83.2/aprender-roadmap-v0.83.2-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "9155c1df5069c30ce21a82457316877d5be49fbe222ab762479b2b0e6fd9e601",
+      "size": 182101,
       "format": "tar.gz",
-      "releaseTag": "v0.83.1",
+      "releaseTag": "v0.83.2",
       "binaries": {
-        "pv": {
-          "path": "pv-v0.83.1-x86_64-unknown-linux-musl/pv",
-          "sha256": "a75b833bb3f9892597103ca6c9599e33a4430518195abaef601983662f8d3be6"
-        },
-        "pv-readme": {
-          "path": "pv-v0.83.1-x86_64-unknown-linux-musl/pv-readme",
-          "sha256": "df7d2a491a8e43e7587f04e6d24e0123a44c9014bbfea841ca6536af1f1716bf"
+        "aprender-roadmap": {
+          "path": "aprender-roadmap-v0.83.2-x86_64-unknown-linux-gnu/aprender-roadmap",
+          "sha256": "ad44cd70b9b4f0a41c0a2ca9854fdd556f10c3a2524f1927aee41c82993b7699"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/paiml/aprender/releases/download/v0.83.1/pv-v0.83.1-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "6b417fbb6847627c9e7c72c805964db7d80c1f6dfc4db2122a11a38c49ec0d7a",
-      "size": 7549228,
+      "url": "https://github.com/paiml/aprender/releases/download/v0.83.2/pv-v0.83.2-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "1ff4ada1acf85ceb9d3fce3079b70ee23afa32e69febf6f6b55fba02e03c3792",
+      "size": 7926205,
       "format": "tar.gz",
-      "releaseTag": "v0.83.1",
+      "releaseTag": "v0.83.2",
       "binaries": {
         "pv": {
-          "path": "pv-v0.83.1-aarch64-unknown-linux-musl/pv",
-          "sha256": "64f557785b20971855519692d0d24ee54b7a4e69a5c3aeba5233afba60cc8aae"
+          "path": "pv-v0.83.2-aarch64-unknown-linux-musl/pv",
+          "sha256": "e9232757f9a0752edda3fcce522c2a490b61daf9ea4b0ec0e32e28d957d380ee"
         },
         "pv-readme": {
-          "path": "pv-v0.83.1-aarch64-unknown-linux-musl/pv-readme",
-          "sha256": "f46351e765402fb970575835618c151144f9a86af3f30f27577a29b497ddccc3"
+          "path": "pv-v0.83.2-aarch64-unknown-linux-musl/pv-readme",
+          "sha256": "8c4caaf818711068bb8fc49d8feafc3442b732c4423d7a53d2dbe7e05176162f"
         }
       }
     }
