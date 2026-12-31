@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "name": "puressh",
+  "version": "0.2.10",
+  "repository": "KarpelesLab/puressh",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/KarpelesLab/puressh/releases/download/v0.2.10/puressh-v0.2.10-linux-x86_64.tar.gz",
+      "sha256": "acad0b29aa71d123287e6da4050deb9957df8ae8ae575b967da4b46c5ba9b478",
+      "size": 22251164,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.10",
+      "binaries": {
+        "ssh": {
+          "path": "./bin/ssh",
+          "sha256": "a91cc3445ff1832c1e873d1174e00171fbd4377098391e77d22f53b8b5c9acc2"
+        },
+        "sshd": {
+          "path": "./bin/sshd",
+          "sha256": "745a478f430cf4804c5b18548de774f99ad99791a9347f5e86cd8aff1eee6910"
+        },
+        "ssh-keygen": {
+          "path": "./bin/ssh-keygen",
+          "sha256": "e6bf044df39cda544681833c00f94cd5621ecd852be183943730daa98bc4dfa8"
+        },
+        "ssh-add": {
+          "path": "./bin/ssh-add",
+          "sha256": "60f1c0310f8a415157a72035370a62c8ece3e1bf168b9a7860b98312cae57553"
+        },
+        "ssh-agent": {
+          "path": "./bin/ssh-agent",
+          "sha256": "8fb7b8f58ceb24111d4beca8a48171b49189892877a4103e32dcd54104704832"
+        },
+        "ssh-keyscan": {
+          "path": "./bin/ssh-keyscan",
+          "sha256": "145976815b3c3a8331d8c8784e1f991e2fa8f723eb6c5dc7a7bd5e72f28151d3"
+        },
+        "sftp": {
+          "path": "./bin/sftp",
+          "sha256": "80b48675139f5636e262e97f901e3f5ac8d1cddcd72d682f81fdcef611de50f7"
+        },
+        "scp": {
+          "path": "./bin/scp",
+          "sha256": "ddf57a1abcb339bd8e99f100fed264f5ef7ed2a425ce1ebd8cad939e54db3965"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/KarpelesLab/puressh/releases/download/v0.2.10/puressh-v0.2.10-linux-aarch64.tar.gz",
+      "sha256": "d909940c71cee2a7b4a38d2ee7171dd66d5ae58af4996fb957012f6b819d972f",
+      "size": 19306655,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.10",
+      "binaries": {
+        "ssh": {
+          "path": "./bin/ssh",
+          "sha256": "2f58afb9e18bc7b4e14945d0ebf6627490dae5cd67a30f5118b779ceeafe2444"
+        },
+        "sshd": {
+          "path": "./bin/sshd",
+          "sha256": "fc68b3120ea610e889280609097875fb91bb3245820984b92682be9ba8b7ae62"
+        },
+        "ssh-keygen": {
+          "path": "./bin/ssh-keygen",
+          "sha256": "84a97aee9a72c7c351e11831ff0c92c18cd1479318d3faf3e562600467f565c3"
+        },
+        "ssh-add": {
+          "path": "./bin/ssh-add",
+          "sha256": "f4c86cf6b6c1e2b2bc4e4fee31131065872ac239aabdeaac11499fa6fb1f9e4b"
+        },
+        "ssh-agent": {
+          "path": "./bin/ssh-agent",
+          "sha256": "9e9bbb84d708742320e8cd261c6ddfab23c9bfb110de02669c59d89bbffd173e"
+        },
+        "ssh-keyscan": {
+          "path": "./bin/ssh-keyscan",
+          "sha256": "a60b631a7bdc8e42ec11cf6a51642cc94e704a52cf5c50ac1389f816ceda46ca"
+        },
+        "sftp": {
+          "path": "./bin/sftp",
+          "sha256": "b37a19b09e918330a6958e3658e6f324a42697c30ea1554f65b2012faeee55b1"
+        },
+        "scp": {
+          "path": "./bin/scp",
+          "sha256": "f2da847d9e88f2775fba0866dfe61d650df32955c8256b21e41f894764605e96"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/KarpelesLab/puressh/releases/download/v0.2.10/puressh-v0.2.10-macos-universal.tar.gz",
+      "sha256": "fabf0f8baf9c33c7ced64e1dd4fdf82fb1f9decff72d0653a47c9346183e2e6e",
+      "size": 28298285,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.10",
+      "binaries": {
+        "ssh": {
+          "path": "./bin/ssh",
+          "sha256": "286ad4a73b4bb97f3cb1d880b49c25956465fbedd76d5c4f962eca323768bdad"
+        },
+        "sshd": {
+          "path": "./bin/sshd",
+          "sha256": "202f0531e0571240b5ce1c77fb0e05712b4659ed4fbc4d3b9cb5e664b03e3bde"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/KarpelesLab/puressh/releases/download/v0.2.10/puressh-v0.2.10-macos-universal.tar.gz",
+      "sha256": "fabf0f8baf9c33c7ced64e1dd4fdf82fb1f9decff72d0653a47c9346183e2e6e",
+      "size": 28298285,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.10",
+      "binaries": {
+        "ssh": {
+          "path": "./bin/ssh",
+          "sha256": "286ad4a73b4bb97f3cb1d880b49c25956465fbedd76d5c4f962eca323768bdad"
+        },
+        "sshd": {
+          "path": "./bin/sshd",
+          "sha256": "202f0531e0571240b5ce1c77fb0e05712b4659ed4fbc4d3b9cb5e664b03e3bde"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/KarpelesLab/puressh/releases/download/v0.2.10/puressh-v0.2.10-windows-x86_64.zip",
+      "sha256": "d276b48072f63200b5ab4016973e3264cec3473c03ea41f65a1d27ada6ae4834",
+      "size": 10528622,
+      "format": "zip",
+      "releaseTag": "v0.2.10",
+      "binaries": {
+        "ssh.exe": {
+          "path": "bin/ssh.exe",
+          "sha256": "df81cf37b4eedb6c7bba88458c7507c568caa4a6f99d5341c3c9ae5656164b75"
+        },
+        "sshd.exe": {
+          "path": "bin/sshd.exe",
+          "sha256": "d82bbdb4547f26d722d652879f05f3750ebf937cad9c835384533d9e951d66e5"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/KarpelesLab/puressh/releases/download/v0.2.10/puressh-v0.2.10-windows-aarch64.zip",
+      "sha256": "bdb0f820d8e5db8f0ed29aa5c7582fa87a73acadec2fb16e2ede52576b6c37a3",
+      "size": 9267823,
+      "format": "zip",
+      "releaseTag": "v0.2.10",
+      "binaries": {
+        "ssh.exe": {
+          "path": "bin/ssh.exe",
+          "sha256": "4e4a82349af101528a9c0b28400bf526ac7e8a72206470d44d965876bb58607d"
+        },
+        "sshd.exe": {
+          "path": "bin/sshd.exe",
+          "sha256": "43c5f7f451f21d909d36ee9976f2743966e8c22031eee7cc185377510ad60a23"
+        }
+      }
+    }
+  }
+}
