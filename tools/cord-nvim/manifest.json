@@ -1,32 +1,84 @@
 {
   "schema": 1,
   "name": "cord-nvim",
-  "version": "2.3.29",
+  "version": "2.3.30",
   "repository": "vyfor/cord.nvim",
   "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/vyfor/cord.nvim/releases/download/v2.3.30/x86_64-linux-cord",
+      "sha256": "ba223172c23156e07e4f522e767624eb0001ed4fc25b44c4117d2d42f418e97d",
+      "size": 1050168,
+      "format": "binary",
+      "releaseTag": "v2.3.30",
+      "binaries": {
+        "cord": {
+          "path": "x86_64-linux-cord",
+          "sha256": "ba223172c23156e07e4f522e767624eb0001ed4fc25b44c4117d2d42f418e97d"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/vyfor/cord.nvim/releases/download/v2.3.30/aarch64-linux-cord",
+      "sha256": "d0c4310b0b0d85ab49d9a2791a61c2db36af27e5aebeefa800554bd9cd919908",
+      "size": 1066800,
+      "format": "binary",
+      "releaseTag": "v2.3.30",
+      "binaries": {
+        "cord": {
+          "path": "aarch64-linux-cord",
+          "sha256": "d0c4310b0b0d85ab49d9a2791a61c2db36af27e5aebeefa800554bd9cd919908"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/vyfor/cord.nvim/releases/download/v2.3.30/x86_64-darwin-cord",
+      "sha256": "41a6852d9fc0361cbe78e237c2a686a4110c6f59900a05ce08203122fde8befe",
+      "size": 855384,
+      "format": "binary",
+      "releaseTag": "v2.3.30",
+      "binaries": {
+        "cord": {
+          "path": "x86_64-darwin-cord",
+          "sha256": "41a6852d9fc0361cbe78e237c2a686a4110c6f59900a05ce08203122fde8befe"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/vyfor/cord.nvim/releases/download/v2.3.30/aarch64-darwin-cord",
+      "sha256": "4aec79751c5626da51a0a55d103b0f2cb840f0bf7b9a79a806cd2481bb6c1b92",
+      "size": 853584,
+      "format": "binary",
+      "releaseTag": "v2.3.30",
+      "binaries": {
+        "cord": {
+          "path": "aarch64-darwin-cord",
+          "sha256": "4aec79751c5626da51a0a55d103b0f2cb840f0bf7b9a79a806cd2481bb6c1b92"
+        }
+      }
+    },
     "win32-x64": {
-      "url": "https://github.com/vyfor/cord.nvim/releases/download/v2.3.29/x86_64-windows-cord.exe",
-      "releaseTag": "v2.3.29",
-      "sha256": "82c545a956d2111e11b544e07f9a224299af26d3fb1ddfc14118466ffe26eff9",
+      "url": "https://github.com/vyfor/cord.nvim/releases/download/v2.3.30/x86_64-windows-cord.exe",
+      "sha256": "64b1ba350f45b7f835cf715377d116f0943d85915c8bfaa4b48c32ce52cfb87b",
       "size": 581632,
       "format": "binary",
+      "releaseTag": "v2.3.30",
       "binaries": {
         "cord.exe": {
           "path": "x86_64-windows-cord.exe",
-          "sha256": "82c545a956d2111e11b544e07f9a224299af26d3fb1ddfc14118466ffe26eff9"
+          "sha256": "64b1ba350f45b7f835cf715377d116f0943d85915c8bfaa4b48c32ce52cfb87b"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/vyfor/cord.nvim/releases/download/v2.3.29/aarch64-windows-cord.exe",
-      "releaseTag": "v2.3.29",
-      "sha256": "013c2e35d7b4b59c2ad3571ce453b1a9ca28c2ca8a31a20870663b8a414a35e6",
-      "size": 531456,
+      "url": "https://github.com/vyfor/cord.nvim/releases/download/v2.3.30/aarch64-windows-cord.exe",
+      "sha256": "6673e2578310b9e4c95f5114c6e6ded774907ce5951e13a967ffedca01c9dcec",
+      "size": 532480,
       "format": "binary",
+      "releaseTag": "v2.3.30",
       "binaries": {
         "cord.exe": {
           "path": "aarch64-windows-cord.exe",
-          "sha256": "013c2e35d7b4b59c2ad3571ce453b1a9ca28c2ca8a31a20870663b8a414a35e6"
+          "sha256": "6673e2578310b9e4c95f5114c6e6ded774907ce5951e13a967ffedca01c9dcec"
         }
       }
     }
