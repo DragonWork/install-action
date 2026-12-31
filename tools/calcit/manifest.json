@@ -1,19 +1,32 @@
 {
   "schema": 1,
   "name": "calcit",
-  "version": "0.80.8",
+  "version": "0.82.0",
   "repository": "calcit-lang/calcit",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/calcit-lang/calcit/releases/download/0.80.8/calcit",
-      "sha256": "602ef39a5eac36a942d0d94a1a2a00ac99348f0c70eac7d0105062393d799914",
-      "size": 49819616,
+      "url": "https://github.com/calcit-lang/calcit/releases/download/0.82.0/calcit",
+      "sha256": "c4cdd3e89880eef8fc34dbf7a76405ac7644055ab32584a18d3f371c02f635a4",
+      "size": 49832728,
       "format": "binary",
-      "releaseTag": "0.80.8",
+      "releaseTag": "0.82.0",
       "binaries": {
         "calcit": {
           "path": "calcit",
-          "sha256": "602ef39a5eac36a942d0d94a1a2a00ac99348f0c70eac7d0105062393d799914"
+          "sha256": "c4cdd3e89880eef8fc34dbf7a76405ac7644055ab32584a18d3f371c02f635a4"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/calcit-lang/calcit/releases/download/0.82.0/calcit-linux-aarch64",
+      "sha256": "66b4928e345b07751cb14aae9399dc2722f6c175b7fb83912e32054b38619692",
+      "size": 48084408,
+      "format": "binary",
+      "releaseTag": "0.82.0",
+      "binaries": {
+        "calcit": {
+          "path": "calcit-linux-aarch64",
+          "sha256": "66b4928e345b07751cb14aae9399dc2722f6c175b7fb83912e32054b38619692"
         }
       }
     }
