@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "md-tui",
-  "version": "0.13.1",
+  "version": "0.13.2",
   "repository": "henriklovhaug/md-tui",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.1/md-tui-x86_64-unknown-linux-musl.tar.xz",
-      "sha256": "8e49f053f92b4a25845b375b78ea976bf341ef19b79e63604228c3369e6b6742",
-      "size": 5129292,
+      "url": "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.2/md-tui-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "fb72955a3430e4d5170116aca7f06b5cb3005eb9e4b8d910ee76c471a5e6dc7f",
+      "size": 5144168,
       "format": "tar.xz",
-      "releaseTag": "v0.13.1",
+      "releaseTag": "v0.13.2",
       "binaries": {
         "mdt": {
           "path": "md-tui-x86_64-unknown-linux-musl/mdt",
-          "sha256": "65383457945f674d10613808f7611653691356a0b1077bf2d3755c6216d26e4e"
+          "sha256": "b156e8dbb0535326fb9bad26066db36004675641b9a5e299f07996479ad73333"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.1/md-tui-aarch64-unknown-linux-gnu.tar.xz",
-      "sha256": "870ef236a9d138c4fed43f79ca1c6f1d164f507d2d6dae4e9e4d1d43af8f7d73",
-      "size": 4551440,
+      "url": "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.2/md-tui-aarch64-unknown-linux-gnu.tar.xz",
+      "sha256": "6e97a304452260f4739c3ed3008ec0b38f9b1498b09c4dfa40a78d89a1f35a8b",
+      "size": 4558844,
       "format": "tar.xz",
-      "releaseTag": "v0.13.1",
+      "releaseTag": "v0.13.2",
       "binaries": {
         "mdt": {
           "path": "md-tui-aarch64-unknown-linux-gnu/mdt",
-          "sha256": "8df9e094c122c19c3ea0221c0c871d55f06b2e4390f2e34a705035d227e8499f"
+          "sha256": "6488f4bceaf88a13d123c16aaa3a4e982ef457baf5d97fe00887d898c60e6e29"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.1/md-tui-x86_64-apple-darwin.tar.xz",
-      "sha256": "fd506aa4a5ea987750d0e110eb33035589ebacad42fed61c14326405122b5119",
-      "size": 4892052,
+      "url": "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.2/md-tui-x86_64-apple-darwin.tar.xz",
+      "sha256": "19eaa9ef82cb7cfde365cfdbac15cb3ee313fdb94a196aa25c28367f662ff495",
+      "size": 4908356,
       "format": "tar.xz",
-      "releaseTag": "v0.13.1",
+      "releaseTag": "v0.13.2",
       "binaries": {
         "mdt": {
           "path": "md-tui-x86_64-apple-darwin/mdt",
-          "sha256": "5748125b492996e48b3fcfbe7f5e9d2a869b9cd44b6d601dfc7479aea1508432"
+          "sha256": "41b4aaad68daadc9f053141c2e82c746c84440b38da9464ac7d51f01f745bafc"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.1/md-tui-aarch64-apple-darwin.tar.xz",
-      "sha256": "8dbc401bc4bd34cdb027000b8ce9dc4d8ba11a3e013c21a9bfa6fa6fde1a1172",
-      "size": 4627084,
+      "url": "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.2/md-tui-aarch64-apple-darwin.tar.xz",
+      "sha256": "101076879605ba43fae89b1814bb3a0d279be677b1804fc8051a8625b6f40709",
+      "size": 4637796,
       "format": "tar.xz",
-      "releaseTag": "v0.13.1",
+      "releaseTag": "v0.13.2",
       "binaries": {
         "mdt": {
           "path": "md-tui-aarch64-apple-darwin/mdt",
-          "sha256": "83ced85f5951a7d4dc91301ef0bb469a5a9ddafc2a2ae1c5f61af0214d6a1b80"
+          "sha256": "e9f5828bc976ea833f39168a6a65450fe5d0d6572ee26a386435d95018e225db"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.1/md-tui-x86_64-pc-windows-msvc.zip",
-      "sha256": "236f5d07eb2796a3f0eac319641e7333b1135583de22e5c002dabc9e55a248c7",
-      "size": 7318496,
+      "url": "https://github.com/henriklovhaug/md-tui/releases/download/v0.13.2/md-tui-x86_64-pc-windows-msvc.zip",
+      "sha256": "d62a34075dac29cd915c2af1288adc25c7ccd9439854867b1204900f06b2667d",
+      "size": 7340728,
       "format": "zip",
-      "releaseTag": "v0.13.1",
+      "releaseTag": "v0.13.2",
       "binaries": {
         "mdt.exe": {
           "path": "mdt.exe",
-          "sha256": "c8d805bb42433a47d9b0ef19869672e3a680cc87b1ea44a4a4a57f1c719eca1e"
+          "sha256": "767bc0c4e9f5efbaf3a1c8e53eb8febe56befbb447db777e0bc41173891da29f"
         }
       }
     }
