@@ -1,19 +1,32 @@
 {
   "schema": 1,
   "name": "aprender-simulate",
-  "version": "0.83.1",
+  "version": "0.83.2",
   "repository": "paiml/aprender",
   "artifacts": {
-    "linux-arm64": {
-      "url": "https://github.com/paiml/aprender/releases/download/v0.83.1/aprender-simulate-v0.83.1-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "ab75e36e217a79c2a29dbb55ae31ca8f08893ea605d527ad00d1444767528710",
-      "size": 1532022,
+    "linux-x64": {
+      "url": "https://github.com/paiml/aprender/releases/download/v0.83.2/aprender-simulate-v0.83.2-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "5dca1919e4b70f48d71b453a91ce91e4b872901743029d05dacf1068367cc677",
+      "size": 1653389,
       "format": "tar.gz",
-      "releaseTag": "v0.83.1",
+      "releaseTag": "v0.83.2",
       "binaries": {
         "aprender-simulate": {
-          "path": "aprender-simulate-v0.83.1-aarch64-unknown-linux-gnu/aprender-simulate",
-          "sha256": "907944cfe3fa64464fb5ee346a7a0ee09367f9f3881075de1656e2024c1e0e28"
+          "path": "aprender-simulate-v0.83.2-x86_64-unknown-linux-gnu/aprender-simulate",
+          "sha256": "e39a7303d9e9c85a79209899adf64d36bbf34d57be0a1c1345f63b7d352d8070"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/paiml/aprender/releases/download/v0.83.2/aprender-simulate-v0.83.2-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "5f4b1b8555458abd71d6c630b5d6a59e05094df28fa9ced36ea6c66eed2bdd46",
+      "size": 1532966,
+      "format": "tar.gz",
+      "releaseTag": "v0.83.2",
+      "binaries": {
+        "aprender-simulate": {
+          "path": "aprender-simulate-v0.83.2-aarch64-unknown-linux-gnu/aprender-simulate",
+          "sha256": "d873adda232655a0669514f53c5e109e05a944af8d0437c8a496fbb3e39c914b"
         }
       }
     }
