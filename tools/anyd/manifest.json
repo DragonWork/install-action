@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "name": "anyd",
+  "version": "0.3.1",
+  "repository": "KarpelesLab/anydcode",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/KarpelesLab/anydcode/releases/download/v0.3.1/anyd-v0.3.1-linux-x86_64.tar.gz",
+      "sha256": "e22407416651fb48363961aa5391d3532eab97a5428235f20ba9feda202d4717",
+      "size": 2178365,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.1",
+      "binaries": {
+        "anyd": {
+          "path": "./anyd",
+          "sha256": "20efdee99d18b93fa4f61c291152d494564700f26a13775f0dccfc1435e87b90"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/KarpelesLab/anydcode/releases/download/v0.3.1/anyd-v0.3.1-linux-aarch64.tar.gz",
+      "sha256": "c5ee68f9db4f7e7021eed318742642934ffb43ff925c5cdf8a0c7d34a76607c6",
+      "size": 2091288,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.1",
+      "binaries": {
+        "anyd": {
+          "path": "./anyd",
+          "sha256": "721c1923256d0d1b1e744fec950c8ff57f5442150aebbc418418878e99bca546"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/KarpelesLab/anydcode/releases/download/v0.3.1/anyd-v0.3.1-macos-universal.tar.gz",
+      "sha256": "6a5384b413616b41a8ece3af9127be79a25669a8ba335e5ad368e10002b89a77",
+      "size": 4211143,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.1",
+      "binaries": {
+        "anyd": {
+          "path": "./anyd",
+          "sha256": "85c19184638e5191dde471e90b30d6c4e5b98be9563c06ab90104286e26cf634"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/KarpelesLab/anydcode/releases/download/v0.3.1/anyd-v0.3.1-macos-universal.tar.gz",
+      "sha256": "6a5384b413616b41a8ece3af9127be79a25669a8ba335e5ad368e10002b89a77",
+      "size": 4211143,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.1",
+      "binaries": {
+        "anyd": {
+          "path": "./anyd",
+          "sha256": "85c19184638e5191dde471e90b30d6c4e5b98be9563c06ab90104286e26cf634"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/KarpelesLab/anydcode/releases/download/v0.3.1/anyd-v0.3.1-windows-x86_64.zip",
+      "sha256": "24afa1af63e2a7c16fb5073cd2336f420bacf9180042ef99b13d18d550316e34",
+      "size": 2028275,
+      "format": "zip",
+      "releaseTag": "v0.3.1",
+      "binaries": {
+        "anyd.exe": {
+          "path": "anyd.exe",
+          "sha256": "2e5960c029980e1cb3104ed6ba028cbc323ef3377e7618f833f53186eae5391e"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/KarpelesLab/anydcode/releases/download/v0.3.1/anyd-v0.3.1-windows-aarch64.zip",
+      "sha256": "3fb2b30ad60b1d011a08df12e2e1969726726a01f69553782610b1992c7e71e0",
+      "size": 1928163,
+      "format": "zip",
+      "releaseTag": "v0.3.1",
+      "binaries": {
+        "anyd.exe": {
+          "path": "anyd.exe",
+          "sha256": "f7f4ddc522ab1e9c6d460f59b5aa0c9c815c32ae833ffbb273fb02a09e22dd00"
+        }
+      }
+    }
+  }
+}
