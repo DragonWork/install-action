@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "name": "rhoella",
+  "version": "0.3.76",
+  "repository": "rhoella/rhoella-rs",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/rhoella/rhoella-rs/releases/download/v0.3.76/rhoella-0.3.76-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "b53a8273c641c95bd2d5ddfcc7050f3843b8318ca0b83e48009dbb85cf83da45",
+      "size": 481468,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.76",
+      "binaries": {
+        "rhoella": {
+          "path": "rhoella-0.3.76-x86_64-unknown-linux-musl/rhoella",
+          "sha256": "f1acf5140b8d3c4a02d321abf7c51dd291fd528bfe2a41ba93354d634a9421f9"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/rhoella/rhoella-rs/releases/download/v0.3.76/rhoella-0.3.76-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "cc93199ca846b6d21d127fb43d494b527230ef4dde3bcbdff39f82742157b97c",
+      "size": 466114,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.76",
+      "binaries": {
+        "rhoella": {
+          "path": "rhoella-0.3.76-aarch64-unknown-linux-musl/rhoella",
+          "sha256": "5a6f0240f5140cdb028f9144139f8f5da5db17ad76d86fff361f29ab647ae35f"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/rhoella/rhoella-rs/releases/download/v0.3.76/rhoella-0.3.76-x86_64-apple-darwin.tar.gz",
+      "sha256": "ac48e1cd29d6bb2921c74cbb3d00e059d6c98ee59a6bec1e587560d6ebfa67c4",
+      "size": 407608,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.76",
+      "binaries": {
+        "rhoella": {
+          "path": "rhoella-0.3.76-x86_64-apple-darwin/rhoella",
+          "sha256": "bedefcb7696e0cc13e1094d44e37d8ab43f50888ec5fcddce592fe5f69b149f6"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/rhoella/rhoella-rs/releases/download/v0.3.76/rhoella-0.3.76-aarch64-apple-darwin.tar.gz",
+      "sha256": "2351ae16398ecc7aff7ab61ad114231ff9181f4bc547daa2a79119d6f047abb8",
+      "size": 395300,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.76",
+      "binaries": {
+        "rhoella": {
+          "path": "rhoella-0.3.76-aarch64-apple-darwin/rhoella",
+          "sha256": "2e10762133714fe5865332cccd58eea16682adc837a3ce26821a3420da343b4f"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/rhoella/rhoella-rs/releases/download/v0.3.76/rhoella-0.3.76-x86_64-pc-windows-msvc.tar.gz",
+      "sha256": "569bcf8c4d78867a98a9c60766c353c20b72aead923b32ed6b3109331ccb14e6",
+      "size": 293720,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.76",
+      "binaries": {
+        "rhoella.exe": {
+          "path": "rhoella-0.3.76-x86_64-pc-windows-msvc/rhoella.exe",
+          "sha256": "c0b8c3709ab83295a5f56eabeabd5e7c12aaefdb1084f6326bb6697cf0cb0e55"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/rhoella/rhoella-rs/releases/download/v0.3.76/rhoella-0.3.76-aarch64-pc-windows-msvc.tar.gz",
+      "sha256": "02106743bc813979c79d0b24f374918861d06f4acf5590a9e5d045c08e0b7c92",
+      "size": 281076,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.76",
+      "binaries": {
+        "rhoella.exe": {
+          "path": "rhoella-0.3.76-aarch64-pc-windows-msvc/rhoella.exe",
+          "sha256": "406ff3df44d25bb919f338e2a0645380f0691ac54e60b058488a5e1b152ad35b"
+        }
+      }
+    }
+  }
+}
