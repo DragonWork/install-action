@@ -1,32 +1,58 @@
 {
   "schema": 1,
   "name": "broot",
-  "version": "1.63.0",
+  "version": "1.64.0",
   "repository": "Canop/broot",
   "artifacts": {
-    "darwin-arm64": {
-      "url": "https://github.com/Canop/broot/releases/download/v1.63.0/broot_1.63.0.zip",
-      "sha256": "f13dfbfbeb4069afda24ca336b8869b87266bc3ff439361d02da45d3c5be5d2e",
-      "size": 69202354,
-      "format": "zip",
-      "releaseTag": "v1.63.0",
+    "linux-x64": {
+      "url": "https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "df6c6ce292636532929b07108a86058e24ff8c47e4f8a450334a4bacdc6cd0fb",
+      "size": 7589493,
+      "format": "tar.gz",
+      "releaseTag": "v1.64.0",
       "binaries": {
         "broot": {
-          "path": "aarch64-apple-darwin/broot",
-          "sha256": "b1f9a885413b4627820f38b96d840a051d569e23958a68f8708ab3d5ca45224b"
+          "path": "broot-v1.64.0-x86_64-unknown-linux-musl/broot",
+          "sha256": "bf7e582224b3a886da977ee1679514421981d79315acf571bc50e95f1d9215a7"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "f17f8142576cb63decf69089fa10d5ecd90f3f7b23bf2b0e3e3e8386600c22bf",
+      "size": 7064596,
+      "format": "tar.gz",
+      "releaseTag": "v1.64.0",
+      "binaries": {
+        "broot": {
+          "path": "broot-v1.64.0-aarch64-unknown-linux-musl/broot",
+          "sha256": "f787959076132a9a8e34f72457d97e4abccd046ea94ded21b55ec1fd7c89a9f0"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "8ebedaa74029bbece3b7a0f039bc2d497dff3eddef7f0a98685d9846153537e8",
+      "size": 6658886,
+      "format": "tar.gz",
+      "releaseTag": "v1.64.0",
+      "binaries": {
+        "broot": {
+          "path": "broot-v1.64.0-aarch64-apple-darwin/broot",
+          "sha256": "6e483d1441a5be62142abed4e3993500454bccca585141c8d7deb50288ac20e2"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/Canop/broot/releases/download/v1.63.0/broot_1.63.0.zip",
-      "sha256": "f13dfbfbeb4069afda24ca336b8869b87266bc3ff439361d02da45d3c5be5d2e",
-      "size": 69202354,
+      "url": "https://github.com/Canop/broot/releases/download/v1.64.0/broot-v1.64.0-x86_64-pc-windows-gnu.zip",
+      "sha256": "432d2b591fc6cda11f282e1158c76c7dc85b32f6d0ab066065897f517ccb45d7",
+      "size": 7234073,
       "format": "zip",
-      "releaseTag": "v1.63.0",
+      "releaseTag": "v1.64.0",
       "binaries": {
         "broot.exe": {
-          "path": "x86_64-pc-windows-gnu/broot.exe",
-          "sha256": "2265d3f6646e3e25294094ece88b10804eee9ac2ce6537c1825c7d84f38f7147"
+          "path": "broot-v1.64.0-x86_64-pc-windows-gnu/broot.exe",
+          "sha256": "62959a72f0bdc50e96f1428d0218911e52d8ec89f9b4986a42fe89b3ca623077"
         }
       }
     }
