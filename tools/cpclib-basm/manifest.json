@@ -1,58 +1,58 @@
 {
   "schema": 1,
   "name": "cpclib-basm",
-  "version": "0.12.0",
+  "version": "0.14.0",
   "repository": "cpcsdk/rust.cpclib",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.12.0/cpclib-linux-x86_64.tar.gz",
-      "sha256": "63b28c95c8973ec2b4064007686f29cd6b0088563eb50f74fe060ebd3278acc4",
-      "size": 97154334,
+      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.14.0/cpclib-linux-x86_64.tar.gz",
+      "sha256": "5af29d964f9e62eea9c8c63dfc240ab36ddc09552e4f60984e2f60cf4af3ab43",
+      "size": 89060880,
       "format": "tar.gz",
-      "releaseTag": "v0.12.0",
+      "releaseTag": "v0.14.0",
       "binaries": {
         "basm": {
           "path": "cpclib-linux-x86_64/basm",
-          "sha256": "d46643259c74333d72347982c82a94e2fc7b08deb4c6db76d8bcb19f5e0d1cad"
+          "sha256": "8d0e8bfc59cbe140a4a54fcb016228ca7e099f72491f7758a79eeedc5bf63039"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.12.0/cpclib-linux-aarch64.tar.gz",
-      "sha256": "f6b3095835a068dc8095b944ed9532a368ebf96cc90f04c42ae840d2999406cf",
-      "size": 93410589,
+      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.14.0/cpclib-linux-aarch64.tar.gz",
+      "sha256": "ce4f7e8e57f7de7d9532b02241406d3551b746c19924d4a97096c94e1b9f738c",
+      "size": 85662669,
       "format": "tar.gz",
-      "releaseTag": "v0.12.0",
+      "releaseTag": "v0.14.0",
       "binaries": {
         "basm": {
           "path": "cpclib-linux-aarch64/basm",
-          "sha256": "9c44dba7c0b59f189a4438cb45eb70987fff55fc13b419e347f998bb67608dcc"
+          "sha256": "e9d51b432f9108ab2cc3a848b1d84cd1960a2b0c3645d19e92faa7566eab933e"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.12.0/cpclib-windows-x86_64.zip",
-      "sha256": "6930e0fe100d754927c8c378302ac4c24e46e9d0aedbb449a16fb33d94dfd50c",
-      "size": 82246630,
+      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.14.0/cpclib-windows-x86_64.zip",
+      "sha256": "033c05261338cca35c1f9ff44ecd1c609fa4673c1196c6ca0d0fc7edfa4eacbc",
+      "size": 75125692,
       "format": "zip",
-      "releaseTag": "v0.12.0",
+      "releaseTag": "v0.14.0",
       "binaries": {
         "basm.exe": {
           "path": "cpclib-windows-x86_64/basm.exe",
-          "sha256": "1c0bbf2a0a550fd40d577e07307a171ecc64987b94ff20ec8c2d86abc41210bb"
+          "sha256": "fdeeb5cfd86e75ee8c77b871097d8cb8e80fae15ce46725e808fae2cc369db51"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.12.0/cpclib-windows-aarch64.zip",
-      "sha256": "b1b9b99a0fbd4da07eeab96cf8527050bc789913df6326af110fbd271d72fbf1",
-      "size": 78452144,
+      "url": "https://github.com/cpcsdk/rust.cpclib/releases/download/v0.14.0/cpclib-windows-aarch64.zip",
+      "sha256": "df4aac516e3d2d77950d24aa76c9904bed6d77c440cf11328d49562dfe567249",
+      "size": 71720503,
       "format": "zip",
-      "releaseTag": "v0.12.0",
+      "releaseTag": "v0.14.0",
       "binaries": {
         "basm.exe": {
           "path": "cpclib-windows-aarch64/basm.exe",
-          "sha256": "9d0e39b2243e662aa2b640594a3d928450454dffc0625673d9890ebd97b5ac33"
+          "sha256": "83d27b5a1e8ad3a27f17d9d62b0b15be8eec77aef5887069e470a32a03cf7b86"
         }
       }
     }
