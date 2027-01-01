@@ -1,84 +1,84 @@
 {
   "schema": 1,
   "name": "typos-cli",
-  "version": "1.53.0",
+  "version": "1.54.0",
   "repository": "crate-ci/typos",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "e9f7ad767336661a22b4977e929bdb8fef3d3d1ddb630e0cace651058e762681",
-      "size": 8315447,
+      "url": "https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "12111285386a5aac0785547f4472f20d82194b95fe0db5bdf525eae20bb9c52b",
+      "size": 8127353,
       "format": "tar.gz",
-      "releaseTag": "v1.53.0",
+      "releaseTag": "v1.54.0",
       "binaries": {
         "typos": {
           "path": "./typos",
-          "sha256": "7feec1b7d60d435cd5413fb1fe96990647a57294084d0ab6f9a2f49da9a51727"
+          "sha256": "f5be25a1afbb8273c135a7b1feffc6704d5b51a11ad35554b32d8df79f8fed88"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "836dc050ba38f728ec8ed35ecb6d47d2959a8a6a9f22003c2dac0e08e605f7e6",
-      "size": 7248393,
+      "url": "https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "a3a39e4f0c108e27ec38a984f9b0c7fab28f2beca5152b764c9df7e77b3c9242",
+      "size": 7108520,
       "format": "tar.gz",
-      "releaseTag": "v1.53.0",
+      "releaseTag": "v1.54.0",
       "binaries": {
         "typos": {
           "path": "./typos",
-          "sha256": "c77973e55eacb0c5a90f4f3c6d89f6153d94451e5309e9ab0461715c58ceafda"
+          "sha256": "6ced6496154112528d2802d83a8ab0a0bf41ca91ef026c51030a4665c644f6cb"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-apple-darwin.tar.gz",
-      "sha256": "5324d78ad8e0ee0579e515fdfb473c5730b5c76ebbc3da99832f5c48bd08e3b2",
-      "size": 3495240,
+      "url": "https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "519380682edb203636deb7636b17c1afc328544f213f4ca6e136ba4368df0616",
+      "size": 3451645,
       "format": "tar.gz",
-      "releaseTag": "v1.53.0",
+      "releaseTag": "v1.54.0",
       "binaries": {
         "typos": {
           "path": "./typos",
-          "sha256": "199f1e923071e6b1d96ebde6b321bb17c95f8693eb796bb2dc003f73515b41ea"
+          "sha256": "0f8a0fd61d8eb4be03826ebcfdead268b5cf108835646a9eafa72c7daf8f434a"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-apple-darwin.tar.gz",
-      "sha256": "a4877e9ec7062dcd4115a65184c31452dbdc59f06e42c81e13a2230710d92717",
-      "size": 3379649,
+      "url": "https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "eecafd50439ba793156a847aaef03595e8b9f3484229a903f7f9052eb9151687",
+      "size": 3348013,
       "format": "tar.gz",
-      "releaseTag": "v1.53.0",
+      "releaseTag": "v1.54.0",
       "binaries": {
         "typos": {
           "path": "./typos",
-          "sha256": "76322c2b2c572360fa366cf442e979392e1763b2c67d594421e08c3b79e9aa69"
+          "sha256": "375339ae54dae1d3192ee57c104f8d3aaf38fd3ed3511e462b6a8c3b5a0a7a75"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "275d91f4f695cd26a1f296154e4073ff1efbbe7ebbdd6d041ed5cd5dd96ebf1b",
-      "size": 3277960,
+      "url": "https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "37c04ce3b64345871fe12f13702cb060db609b6d7b9aa7ce617630da293a5dea",
+      "size": 3247198,
       "format": "zip",
-      "releaseTag": "v1.53.0",
+      "releaseTag": "v1.54.0",
       "binaries": {
         "typos.exe": {
           "path": "typos.exe",
-          "sha256": "cc23163b983dc2434d2c6fb1e98ef7f2a7601d1057f3c2d6395a148c4c997ed6"
+          "sha256": "f153a2e4efa4bd816cfe6c12ded7a35712850c92f7b15f08a51ecc35332c1c0a"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-aarch64-pc-windows-msvc.zip",
-      "sha256": "0f9b02f7f239fd09bcf0dca56fea07a23aec82d1cbd0f2d2b2eb1320de38eb48",
-      "size": 3108626,
+      "url": "https://github.com/crate-ci/typos/releases/download/v1.54.0/typos-v1.54.0-aarch64-pc-windows-msvc.zip",
+      "sha256": "f4a11db7e8d547657efe246eed0a5faaf648f8301cba2ba24f32551871d90ad7",
+      "size": 3086144,
       "format": "zip",
-      "releaseTag": "v1.53.0",
+      "releaseTag": "v1.54.0",
       "binaries": {
         "typos.exe": {
           "path": "typos.exe",
-          "sha256": "46a67881e6fcdcb12e6b4a78552141ad05d84612f6a46712e4a7844dca498580"
+          "sha256": "62c1371995509417c63af58ccd7f7424f5fd39f6196ac2a11273d4e78c84968f"
         }
       }
     }
