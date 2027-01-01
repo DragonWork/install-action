@@ -1,58 +1,84 @@
 {
   "schema": 1,
   "name": "puremp",
-  "version": "0.3.15",
+  "version": "0.3.16",
   "repository": "KarpelesLab/puremp",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/KarpelesLab/puremp/releases/download/v0.3.15/puremp-v0.3.15-linux-x86_64.tar.gz",
-      "sha256": "edb28569932c92929deb9e5bd98f6c03aba9e111541c623d0b510f686d9da19d",
-      "size": 10222593,
+      "url": "https://github.com/KarpelesLab/puremp/releases/download/v0.3.16/puremp-v0.3.16-linux-x86_64.tar.gz",
+      "sha256": "40aa946f88c14ef99f2ce108be8d43a2be40127f915526cf5a23570e362a667a",
+      "size": 11709752,
       "format": "tar.gz",
-      "releaseTag": "v0.3.15",
+      "releaseTag": "v0.3.16",
       "binaries": {
         "puremp": {
           "path": "./bin/puremp",
-          "sha256": "4982c3a7c44c260446a4c5e22f15d2ddcd49c5f10c1bfdc0d62a97dbb580cea5"
+          "sha256": "75042eeb422e88551e35b2eed73426e59649ccee3589f42bfc8f6d2ef5389260"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/KarpelesLab/puremp/releases/download/v0.3.15/puremp-v0.3.15-linux-aarch64.tar.gz",
-      "sha256": "a896efc3e47e1edb26fc35f949106e66dc46c93abaf50a8cef211a90cda69307",
-      "size": 9965414,
+      "url": "https://github.com/KarpelesLab/puremp/releases/download/v0.3.16/puremp-v0.3.16-linux-aarch64.tar.gz",
+      "sha256": "feb87fead6006adf347813c01bd732557aa34660b1aaffbb34fa5de29764773b",
+      "size": 11364582,
       "format": "tar.gz",
-      "releaseTag": "v0.3.15",
+      "releaseTag": "v0.3.16",
       "binaries": {
         "puremp": {
           "path": "./bin/puremp",
-          "sha256": "699b3e23e9b96254c2d71c7213bd712d8abbe3e79c177e031954b94e2acb2954"
+          "sha256": "28d139bc35360738c1f411e90a0a0d44a7ad84a1255fbbd47c6e546f53c4a5ed"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/KarpelesLab/puremp/releases/download/v0.3.16/puremp-v0.3.16-macos-universal.tar.gz",
+      "sha256": "761ac74fcbaf61ef441ce11627b46fc8c29c64fda467d2468db308eea8cf0473",
+      "size": 21547713,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.16",
+      "binaries": {
+        "puremp": {
+          "path": "./bin/puremp",
+          "sha256": "f5667c0f5acb8471f84e3249291c237e0b921dd1599488ef325e5d1c6071a0a4"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/KarpelesLab/puremp/releases/download/v0.3.16/puremp-v0.3.16-macos-universal.tar.gz",
+      "sha256": "761ac74fcbaf61ef441ce11627b46fc8c29c64fda467d2468db308eea8cf0473",
+      "size": 21547713,
+      "format": "tar.gz",
+      "releaseTag": "v0.3.16",
+      "binaries": {
+        "puremp": {
+          "path": "./bin/puremp",
+          "sha256": "f5667c0f5acb8471f84e3249291c237e0b921dd1599488ef325e5d1c6071a0a4"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/KarpelesLab/puremp/releases/download/v0.3.15/puremp-v0.3.15-windows-x86_64.zip",
-      "sha256": "d565c78fdc68267d9eaa436ecc81447606216e7c79619c050d358309e62a44b4",
-      "size": 10233436,
+      "url": "https://github.com/KarpelesLab/puremp/releases/download/v0.3.16/puremp-v0.3.16-windows-x86_64.zip",
+      "sha256": "2d9a8b380a3bc699bd606b9a21609f593387e04e165d86f9ecd21eff702ae080",
+      "size": 11988570,
       "format": "zip",
-      "releaseTag": "v0.3.15",
+      "releaseTag": "v0.3.16",
       "binaries": {
         "puremp.exe": {
           "path": "bin/puremp.exe",
-          "sha256": "c4dd834028b3513d3c907247a0b8330a25dbe95d9dc35cf631492f005bf1f8e1"
+          "sha256": "695b6831e8c574ec544e3febee49f5661ec69f3e2b2e60724f659052dc56996b"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/KarpelesLab/puremp/releases/download/v0.3.15/puremp-v0.3.15-windows-aarch64.zip",
-      "sha256": "d641c6b69c64cf675459b2f68c08d0eb5af49fd5f3cf6f20885c89219c760085",
-      "size": 9833812,
+      "url": "https://github.com/KarpelesLab/puremp/releases/download/v0.3.16/puremp-v0.3.16-windows-aarch64.zip",
+      "sha256": "aa147a955c89105eff5e9fce385ad83273e806e8227f39e40bf55ff23be1fdd3",
+      "size": 11540673,
       "format": "zip",
-      "releaseTag": "v0.3.15",
+      "releaseTag": "v0.3.16",
       "binaries": {
         "puremp.exe": {
           "path": "bin/puremp.exe",
-          "sha256": "3d28d21d1c6ef36550faa9d3260b990548f5e80541c9f835722c00b82e70290d"
+          "sha256": "1ec051d42d97913dd57472f8756a9ea26ee5d50fff3e0a8d1a27d73fccf788bf"
         }
       }
     }
