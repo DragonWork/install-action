@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "name": "lcov-util",
+  "version": "0.2.3",
+  "repository": "gifnksm/lcov",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/gifnksm/lcov/releases/download/v0.2.3/lcov-util-v0.2.3-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "9c6479d0b9bc5ebfb5c89d8ca46d567a22233e294b9e72ab7d632aa39b9af00e",
+      "size": 1838415,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.3",
+      "binaries": {
+        "lcov-filter": {
+          "path": "lcov-filter",
+          "sha256": "959ff86da6be8157c1ec1a23484670dcc27cd37aa940222fad6ccad4e0fda56c"
+        },
+        "lcov-merge": {
+          "path": "lcov-merge",
+          "sha256": "31890ca164395556e1d891d2eba7334612d4f1ebc334dbf547017559cc694c9f"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/gifnksm/lcov/releases/download/v0.2.3/lcov-util-v0.2.3-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "398d8c98597bea8288190f640cb18a1a5924c4a3aa6e18f2f436ee27e0dc9f46",
+      "size": 1637165,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.3",
+      "binaries": {
+        "lcov-filter": {
+          "path": "lcov-filter",
+          "sha256": "a6c07d2730cbdab8d8ef16e5e4d020223ea6243544c2b1c9586e3f488e46dccd"
+        },
+        "lcov-merge": {
+          "path": "lcov-merge",
+          "sha256": "33381da08e06ec426cd45380caacb841601b20dbd36cf068e2979907703c8666"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/gifnksm/lcov/releases/download/v0.2.3/lcov-util-v0.2.3-aarch64-apple-darwin.tar.gz",
+      "sha256": "e18c3967fb11cc5f0b66b8eeb7ea1defa65af800ece3568aea6b46bc57fef468",
+      "size": 1547990,
+      "format": "tar.gz",
+      "releaseTag": "v0.2.3",
+      "binaries": {
+        "lcov-filter": {
+          "path": "lcov-filter",
+          "sha256": "57fe6907be1b7ea63628dcf810a4041f988b8d0214f3332059546bbb5715adce"
+        },
+        "lcov-merge": {
+          "path": "lcov-merge",
+          "sha256": "67dae91c8f094cc9745faf7b4dd8f942c28cb7106be9765de84ea678104cacc6"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/gifnksm/lcov/releases/download/v0.2.3/lcov-util-v0.2.3-x86_64-pc-windows-msvc.zip",
+      "sha256": "fcfff223b28e16c60acaf9e1393991d81daf1968bf9c5624fdd18b3ba2465672",
+      "size": 1564972,
+      "format": "zip",
+      "releaseTag": "v0.2.3",
+      "binaries": {
+        "lcov-filter.exe": {
+          "path": "lcov-filter.exe",
+          "sha256": "57f8ef207ca920bd555c7c5da3d40c1672fd60d0d35eab39cc05ddabb38e59d2"
+        },
+        "lcov-merge.exe": {
+          "path": "lcov-merge.exe",
+          "sha256": "0c731969bc03385bd5b52f1cbfbb64c62c8d7ef6655c28c4a2647a3630fc014d"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/gifnksm/lcov/releases/download/v0.2.3/lcov-util-v0.2.3-aarch64-pc-windows-msvc.zip",
+      "sha256": "f99329771f8d6c0123ace4d8823c715f507df5f72f4d94ac14a437208672652f",
+      "size": 1454672,
+      "format": "zip",
+      "releaseTag": "v0.2.3",
+      "binaries": {
+        "lcov-filter.exe": {
+          "path": "lcov-filter.exe",
+          "sha256": "c25773bb683d924dc74145e716d120e1d333da7ec0954b9c960812be47b75df6"
+        },
+        "lcov-merge.exe": {
+          "path": "lcov-merge.exe",
+          "sha256": "4898831e9c0fb6b66a77d2a4e5b529b5778e38aa64356a7f764c58a96f8fdd5e"
+        }
+      }
+    }
+  }
+}
