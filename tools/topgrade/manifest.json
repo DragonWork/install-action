@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "topgrade",
-  "version": "18.0.0",
+  "version": "18.1.1",
   "repository": "topgrade-rs/topgrade",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "5a9e9f1157aad97183a6f82face87ce59c2a297405ccc621eef940cb61aafbb3",
-      "size": 7077456,
+      "url": "https://github.com/topgrade-rs/topgrade/releases/download/v18.1.1/topgrade-v18.1.1-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "0cdbc7249341ba519e6d6b544eed14381e6c7800a9900c2255acff35f979822e",
+      "size": 7124368,
       "format": "tar.gz",
-      "releaseTag": "v18.0.0",
+      "releaseTag": "v18.1.1",
       "binaries": {
         "topgrade": {
           "path": "topgrade",
-          "sha256": "fb4f021e2cb454badd512a2cef5f99be3ed8ad38093b3274828405be016977d2"
+          "sha256": "05df63bb85c0c980bd7fa0214ac9add52064c591da895ebf8783b93b184ab871"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "dcdac31c1ab0855a7bc086e9b5b3ad04b911e3796bf3bb8316279a218643f897",
-      "size": 6470368,
+      "url": "https://github.com/topgrade-rs/topgrade/releases/download/v18.1.1/topgrade-v18.1.1-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "bded03a32fcce567ebdcaf69a84f589e0267e0ad71440f87afcc0be41d8ad9ab",
+      "size": 6518576,
       "format": "tar.gz",
-      "releaseTag": "v18.0.0",
+      "releaseTag": "v18.1.1",
       "binaries": {
         "topgrade": {
           "path": "topgrade",
-          "sha256": "5fa34f610e0d56d1dc950e830a69e593f0464f49d2f0cfe350f0e291a5e0fb75"
+          "sha256": "c04efb9a715434ce80d24ba7173c3832074ff358fb7aca8b518452eed0110504"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-x86_64-apple-darwin.tar.gz",
-      "sha256": "9c1416558c7e903ef16634c27b5e1be62e21ef78de7a8a256ddb307dc215cac6",
-      "size": 5539449,
+      "url": "https://github.com/topgrade-rs/topgrade/releases/download/v18.1.1/topgrade-v18.1.1-x86_64-apple-darwin.tar.gz",
+      "sha256": "53ccac58ebe849284247781f5283388502dfe8e35f24a60d18c81ab5cebeffc2",
+      "size": 5567316,
       "format": "tar.gz",
-      "releaseTag": "v18.0.0",
+      "releaseTag": "v18.1.1",
       "binaries": {
         "topgrade": {
           "path": "topgrade",
-          "sha256": "fafdd1118d7684c1f73205096d97f67d3e7c150735138a9b7d7bd8743c562fd3"
+          "sha256": "3e891b32da9391cd441102b1da88bdf2f478ff83a33dc0f4e3b07a11bdd469b9"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-aarch64-apple-darwin.tar.gz",
-      "sha256": "a6776a3e7ec4446d182982a0cd05fb517bf809d96b1bb7cfcb96d4d13bd0986e",
-      "size": 5072264,
+      "url": "https://github.com/topgrade-rs/topgrade/releases/download/v18.1.1/topgrade-v18.1.1-aarch64-apple-darwin.tar.gz",
+      "sha256": "ffe4d9498a6b39ac4940517a6f029e2f4417854fd989943140dd1098613188d6",
+      "size": 5105090,
       "format": "tar.gz",
-      "releaseTag": "v18.0.0",
+      "releaseTag": "v18.1.1",
       "binaries": {
         "topgrade": {
           "path": "topgrade",
-          "sha256": "b3dcc883cebc0f9f27a9fb56abbe8a5350e5b97ac14c3b80ff7e1de888e5cd98"
+          "sha256": "f9db263af10e6db8f2d01a72d153836bd2afa219d2b6355a8b102b647f03cd43"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "05f047dcf655a21f3caaa7021202af7a8bf1306a8c8e97de0187be646a027973",
-      "size": 5152635,
+      "url": "https://github.com/topgrade-rs/topgrade/releases/download/v18.1.1/topgrade-v18.1.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "649510119ba3b708c9aa67c6ee672b71b756470ddf258380bf041ccb0afabd6c",
+      "size": 5151716,
       "format": "zip",
-      "releaseTag": "v18.0.0",
+      "releaseTag": "v18.1.1",
       "binaries": {
         "topgrade.exe": {
           "path": "topgrade.exe",
-          "sha256": "b6541b4bac5f63e367c6be7193c27163d0fab083fa0cf8f7a612a7681180e3ad"
+          "sha256": "799a861af268dd4bbd46424f31a45294096703347c26964de828d319cdc37ff4"
         }
       }
     }
