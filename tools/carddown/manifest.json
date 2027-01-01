@@ -1,32 +1,45 @@
 {
   "schema": 1,
   "name": "carddown",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "repository": "martintrojer/carddown",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/martintrojer/carddown/releases/download/v0.4.1/carddown-v0.4.1-x86_64-unknown-linux-gnu.tar.gz",
-      "releaseTag": "v0.4.1",
-      "sha256": "0792306c0291c091ae6042d88fa82b9ead1af33b6d0eb74b70aba009527c7116",
-      "size": 2834638,
+      "url": "https://github.com/martintrojer/carddown/releases/download/v0.4.2/carddown-v0.4.2-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "56dc89543bc87b6b46f89fb58a5041ab7f449c50d68604122021b04264864d0f",
+      "size": 2867879,
       "format": "tar.gz",
+      "releaseTag": "v0.4.2",
       "binaries": {
         "carddown": {
-          "path": "carddown",
-          "sha256": "0f08dd6446cf53a936b6906ccc8caceb2ed84d846bec604f95985f094ba46f39"
+          "path": "carddown-v0.4.2-x86_64-unknown-linux-musl/carddown",
+          "sha256": "5f3164e3736a67fc21f56ef1e10aa250038b755ab8cc929bdbf8ac0916576a7b"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/martintrojer/carddown/releases/download/v0.4.2/carddown-v0.4.2-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "5f6bcc8f4f1edee97327f105ee2ff2dc358b72ea2b97d40a9999dfda4e8eeb30",
+      "size": 2727423,
+      "format": "tar.gz",
+      "releaseTag": "v0.4.2",
+      "binaries": {
+        "carddown": {
+          "path": "carddown-v0.4.2-aarch64-unknown-linux-musl/carddown",
+          "sha256": "f26000b65823a97012cc5ba21c6a559ba59421aafc383b3ddfdc2fac8e26a0f8"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/martintrojer/carddown/releases/download/v0.4.1/carddown-v0.4.1-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v0.4.1",
-      "sha256": "e2def1663c080f217fdc2b53b818904d4c3c7fc20b06664afab5c8166b625efb",
-      "size": 2478510,
+      "url": "https://github.com/martintrojer/carddown/releases/download/v0.4.2/carddown-v0.4.2-aarch64-apple-darwin.tar.gz",
+      "sha256": "f8439b3456cd737aab63259f67bbfcc483b3c93188886ae9e1e91ae57d368466",
+      "size": 2434611,
       "format": "tar.gz",
+      "releaseTag": "v0.4.2",
       "binaries": {
         "carddown": {
-          "path": "carddown",
-          "sha256": "886b53def5c98746caeecdd6da3a152a046bc6d6d0cd92d8af110c485c28a882"
+          "path": "carddown-v0.4.2-aarch64-apple-darwin/carddown",
+          "sha256": "a4568e11cd5790baa268fa761a11bf4073dcdcc355ffa7be5d28b2bd7ec72cd9"
         }
       }
     }
