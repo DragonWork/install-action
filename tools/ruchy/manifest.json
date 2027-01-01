@@ -1,19 +1,32 @@
 {
   "schema": 1,
   "name": "ruchy",
-  "version": "4.2.1",
+  "version": "5.23.0",
   "repository": "paiml/ruchy",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/paiml/ruchy/releases/download/v4.2.1/ruchy-v4.2.1-x86_64-unknown-linux-gnu.tar.gz",
-      "releaseTag": "v4.2.1",
-      "sha256": "90037268a02f5fc568041cf3d20cc586257c2b57cbd67ec4edc5d8cb8b57b5e7",
-      "size": 3311653,
+      "url": "https://github.com/paiml/ruchy/releases/download/v5.23.0/ruchy-v5.23.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "fe933f11ff0733118b4600617c02009cb7c2addf71f5833e0f02d876c966f615",
+      "size": 2008964,
       "format": "tar.gz",
+      "releaseTag": "v5.23.0",
       "binaries": {
         "ruchy": {
           "path": "ruchy",
-          "sha256": "c8f52f5adb3f05b59ec672e3f725e22a2ef22b641bc7045ae2a1595c20481b66"
+          "sha256": "a8b81e4b3272347debaedc137d7ab426a312b9027c7ec28d368e39e5ab865088"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/paiml/ruchy/releases/download/v5.23.0/ruchy-v5.23.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "6252b9beb8ccb986c75c241f744a67109384590bbd109e8807c926e68863b1d0",
+      "size": 1859261,
+      "format": "tar.gz",
+      "releaseTag": "v5.23.0",
+      "binaries": {
+        "ruchy": {
+          "path": "ruchy",
+          "sha256": "6444d6df391fb4e72df7d870be1edf5e4fb775fad029fd68017ed2d25227c88a"
         }
       }
     }
