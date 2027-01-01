@@ -1,45 +1,58 @@
 {
   "schema": 1,
   "name": "bugbite-cli",
-  "version": "0.0.18",
+  "version": "0.0.19",
   "repository": "radhermit/bugbite",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/radhermit/bugbite/releases/download/bugbite-cli-0.0.18/bugbite-cli-0.0.18-x86_64-unknown-linux-musl.tar.xz",
-      "sha256": "fef23c9eff407acc2b7c926d8bf2af7bcb922f4eff6c6224ea052d07c9edeeb6",
-      "size": 3850488,
-      "format": "tar.xz",
-      "releaseTag": "bugbite-cli-0.0.18",
+      "url": "https://github.com/radhermit/bugbite/releases/download/bugbite-cli-0.0.19/bugbite-cli-0.0.19-x86_64-unknown-linux-musl.tar.zst",
+      "sha256": "5a599b8c228dba4f3d50622fb621586057f409ec2a697b9f673c00840da0c9af",
+      "size": 4425166,
+      "format": "tar.zst",
+      "releaseTag": "bugbite-cli-0.0.19",
       "binaries": {
         "bite": {
           "path": "bite",
-          "sha256": "f181628712d139a78d6f66f05eb5378ee3e40a1faa1cd90ea215aa662f0f72b1"
+          "sha256": "263db4529b9b19af9174c06962957ee185166db5696130cd716a630f6619a74d"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/radhermit/bugbite/releases/download/bugbite-cli-0.0.18/bugbite-cli-0.0.18-aarch64-unknown-linux-musl.tar.xz",
-      "sha256": "7b9d430c41df944f99e3657e2f3b26e2e76c1de0ee0f8f1d9a024e3fa39e2b2c",
-      "size": 3333292,
-      "format": "tar.xz",
-      "releaseTag": "bugbite-cli-0.0.18",
+      "url": "https://github.com/radhermit/bugbite/releases/download/bugbite-cli-0.0.19/bugbite-cli-0.0.19-aarch64-unknown-linux-musl.tar.zst",
+      "sha256": "34cb4204a8cfbb723b6f100c42603dcdcc8147b66cc295723090f3035aa19158",
+      "size": 4190408,
+      "format": "tar.zst",
+      "releaseTag": "bugbite-cli-0.0.19",
       "binaries": {
         "bite": {
           "path": "bite",
-          "sha256": "ee035e819fbe1cfb1053d7af7f6f7eddec902ac788b0676eaacd60fcfaa49470"
+          "sha256": "f5c85fb8045ac149de465e79660dd5ffc7dcd653dada8ffa310aff0bd0bd5e06"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/radhermit/bugbite/releases/download/bugbite-cli-0.0.18/bugbite-cli-0.0.18-macos.zip",
-      "sha256": "47a7d7f5e0f0eaac2edcbd742bdf0230205d5d40f30c7f83b26a2d232a8a933c",
-      "size": 4815839,
-      "format": "zip",
-      "releaseTag": "bugbite-cli-0.0.18",
+      "url": "https://github.com/radhermit/bugbite/releases/download/bugbite-cli-0.0.19/bugbite-cli-0.0.19-macos.tar.zst",
+      "sha256": "2b2580d3398e1dec22583bf2431221dd2814a3434874cd61ab4f307d797c5b32",
+      "size": 4087469,
+      "format": "tar.zst",
+      "releaseTag": "bugbite-cli-0.0.19",
       "binaries": {
         "bite": {
-          "path": "bite",
-          "sha256": "9bcd8ba76188876eeed6d21081b01b3fe260b945045f003ffc09ea5220b6a2b3"
+          "path": "bugbite-cli-0.0.19/bite",
+          "sha256": "a6b5a0e0604172cb0dd33fa0245174af884f8953b0b8361ce3f014ebbde739a4"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/radhermit/bugbite/releases/download/bugbite-cli-0.0.19/bugbite-cli-0.0.19-windows-x86_64.zip",
+      "sha256": "a04c1d7fab1e7112cfdb650673e5b20196a88f8a014e4ddcd9e76bf74c1db81c",
+      "size": 5346913,
+      "format": "zip",
+      "releaseTag": "bugbite-cli-0.0.19",
+      "binaries": {
+        "bite.exe": {
+          "path": "bugbite-cli-0.0.19/bite.exe",
+          "sha256": "e90dd4a6694eab3901b586d9ecacfbc0e620add4d62cd864ee12b9daa2a7014e"
         }
       }
     }
