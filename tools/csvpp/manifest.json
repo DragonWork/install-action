@@ -1,71 +1,71 @@
 {
   "schema": 1,
   "name": "csvpp",
-  "version": "0.8.0",
+  "version": "0.10.0",
   "repository": "patrickomatic/csv-plus-plus",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/patrickomatic/csv-plus-plus/releases/download/v0.8.0/csvpp-v0.8.0-x86_64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v0.8.0",
-      "sha256": "85515118bc70421d6bbc5bd7e12bda6860356e3c0f67866fad9ae7584b1945ce",
-      "size": 13118725,
-      "format": "tar.gz",
+      "url": "https://github.com/patrickomatic/csv-plus-plus/releases/download/v0.10.0/csvpp-x86_64-unknown-linux-gnu.tar.xz",
+      "sha256": "50fc5cfaae2e7a3e4e1aec0a5c07c351dfd8dea0fc1a3a5c6682b8fa8d023cdd",
+      "size": 4594608,
+      "format": "tar.xz",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "csvpp": {
-          "path": "csvpp-v0.8.0-x86_64-unknown-linux-musl/csvpp",
-          "sha256": "f6ae1b58a3fb2ff0ebcb544da3644658c98bb98eb61b3e84494dfcbacfd566c9"
+          "path": "csvpp-x86_64-unknown-linux-gnu/csvpp",
+          "sha256": "5b57a5e91046e09f7089d51d8e98e0b8a64e3c4185da90485bc772a19a44c220"
         }
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/patrickomatic/csv-plus-plus/releases/download/v0.8.0/csvpp-v0.8.0-aarch64-unknown-linux-musl.tar.gz",
-      "releaseTag": "v0.8.0",
-      "sha256": "1b911f7038d5685a485643c9d12c9926ba91b35440485d353386cf0f2a3ac084",
-      "size": 12570446,
-      "format": "tar.gz",
+      "url": "https://github.com/patrickomatic/csv-plus-plus/releases/download/v0.10.0/csvpp-aarch64-unknown-linux-gnu.tar.xz",
+      "sha256": "7399a9c6db0b430391f46557101b9165e66b030c63e849927386e03e047d8b21",
+      "size": 4281168,
+      "format": "tar.xz",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "csvpp": {
-          "path": "csvpp-v0.8.0-aarch64-unknown-linux-musl/csvpp",
-          "sha256": "15c6802eb77354432a5ce1cfce7480b825af82ec9faf4330aba169c5971ca496"
+          "path": "csvpp-aarch64-unknown-linux-gnu/csvpp",
+          "sha256": "b41142ac7ce85172a067a8ab642dc063bdf3836f039678a386350f11850006ce"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/patrickomatic/csv-plus-plus/releases/download/v0.8.0/csvpp-v0.8.0-x86_64-apple-darwin.tar.gz",
-      "releaseTag": "v0.8.0",
-      "sha256": "638300cb1b925b54bdcab394a899bbd1eacbec4a5f4f907f65786003ac8dec11",
-      "size": 12114258,
-      "format": "tar.gz",
+      "url": "https://github.com/patrickomatic/csv-plus-plus/releases/download/v0.10.0/csvpp-x86_64-apple-darwin.tar.xz",
+      "sha256": "4b5fe305f1acea0dadd4a6e51e2f4195b34f2dd2b9dedfcc8ac7e850c774c64d",
+      "size": 4398488,
+      "format": "tar.xz",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "csvpp": {
-          "path": "csvpp-v0.8.0-x86_64-apple-darwin/csvpp",
-          "sha256": "342bc6e2d412a3be1a9510de4bf5b9e20cfb95906b243fd9bd4bc3e73030efee"
+          "path": "csvpp-x86_64-apple-darwin/csvpp",
+          "sha256": "a52485cf5737907e9c6892473622795648a8c9261b7c98a9572a6b9984c6a063"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/patrickomatic/csv-plus-plus/releases/download/v0.8.0/csvpp-v0.8.0-aarch64-apple-darwin.tar.gz",
-      "releaseTag": "v0.8.0",
-      "sha256": "e18ac83f83e04a5909370f71dacab629e614681fe6aa69423e7c979d55d4e470",
-      "size": 11762196,
-      "format": "tar.gz",
+      "url": "https://github.com/patrickomatic/csv-plus-plus/releases/download/v0.10.0/csvpp-aarch64-apple-darwin.tar.xz",
+      "sha256": "5b60a3c77cda33e8a8c7decbc21a1cc51071dca5ff16dde2381c55de808751c7",
+      "size": 4040168,
+      "format": "tar.xz",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "csvpp": {
-          "path": "csvpp-v0.8.0-aarch64-apple-darwin/csvpp",
-          "sha256": "c551de9f78de0dd3c57cb2021eb88780cc8e87ac7262fe40921d85b021428ccb"
+          "path": "csvpp-aarch64-apple-darwin/csvpp",
+          "sha256": "346ba95377c55859de2747e4a1d897d6a7f74be275a8e8bfe8560ad3dfc5ef58"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/patrickomatic/csv-plus-plus/releases/download/v0.8.0/csvpp-v0.8.0-x86_64-pc-windows-gnu.tar.gz",
-      "releaseTag": "v0.8.0",
-      "sha256": "c390191b3ef9701c180b58770e103fcabf2e9e3d1e743882dc29b7076eea365f",
-      "size": 11850298,
-      "format": "tar.gz",
+      "url": "https://github.com/patrickomatic/csv-plus-plus/releases/download/v0.10.0/csvpp-x86_64-pc-windows-msvc.zip",
+      "sha256": "c1a5e3ad7476d3f8910979e2898825a76f49456ab417d2e26076ae999f0b5782",
+      "size": 5987541,
+      "format": "zip",
+      "releaseTag": "v0.10.0",
       "binaries": {
         "csvpp.exe": {
-          "path": "csvpp-v0.8.0-x86_64-pc-windows-gnu/csvpp.exe",
-          "sha256": "e02eb44e651f2e2a9258c306f7e723ff2bbcd2da139c550911b6f7eda660a98e"
+          "path": "csvpp.exe",
+          "sha256": "a2f84966016991b4ea51c5561017bf906ecc8b10eb7889aee58a6ae5586d67f4"
         }
       }
     }
