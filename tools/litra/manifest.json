@@ -1,32 +1,84 @@
 {
   "schema": 1,
   "name": "litra",
-  "version": "3.3.0",
+  "version": "3.4.0",
   "repository": "timrogers/litra-rs",
   "artifacts": {
-    "win32-x64": {
-      "url": "https://github.com/timrogers/litra-rs/releases/download/v3.3.0/litra_v3.3.0_windows-amd64.exe",
-      "releaseTag": "v3.3.0",
-      "sha256": "4024567efadd7fb54611a865be784012059e322221c0356150184dcb60283bdb",
-      "size": 6917120,
+    "linux-x64": {
+      "url": "https://github.com/timrogers/litra-rs/releases/download/v3.4.0/litra_v3.4.0_linux-amd64",
+      "sha256": "68036e2822dd16b19efc61964b3bf7683ebdddebb242d90e8996ceb6d778c25c",
+      "size": 9772192,
       "format": "binary",
+      "releaseTag": "v3.4.0",
+      "binaries": {
+        "litra": {
+          "path": "litra_v3.4.0_linux-amd64",
+          "sha256": "68036e2822dd16b19efc61964b3bf7683ebdddebb242d90e8996ceb6d778c25c"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/timrogers/litra-rs/releases/download/v3.4.0/litra_v3.4.0_linux-aarch64",
+      "sha256": "0639770ab4c660c2b014d5cff1636b6a80c5a48d51b09be5152ccbc72e40b131",
+      "size": 9341424,
+      "format": "binary",
+      "releaseTag": "v3.4.0",
+      "binaries": {
+        "litra": {
+          "path": "litra_v3.4.0_linux-aarch64",
+          "sha256": "0639770ab4c660c2b014d5cff1636b6a80c5a48d51b09be5152ccbc72e40b131"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/timrogers/litra-rs/releases/download/v3.4.0/litra_v3.4.0_darwin-amd64",
+      "sha256": "c2ae93d74c064e6ee8dc4095266f7dc7ecab09e4e78806ec146f2ee309e4e92e",
+      "size": 8644832,
+      "format": "binary",
+      "releaseTag": "v3.4.0",
+      "binaries": {
+        "litra": {
+          "path": "litra_v3.4.0_darwin-amd64",
+          "sha256": "c2ae93d74c064e6ee8dc4095266f7dc7ecab09e4e78806ec146f2ee309e4e92e"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/timrogers/litra-rs/releases/download/v3.4.0/litra_v3.4.0_darwin-aarch64",
+      "sha256": "3f0f602ac523df682d0d8192fd45158c33c4a61108ac3578a3813db5c42375b6",
+      "size": 8369920,
+      "format": "binary",
+      "releaseTag": "v3.4.0",
+      "binaries": {
+        "litra": {
+          "path": "litra_v3.4.0_darwin-aarch64",
+          "sha256": "3f0f602ac523df682d0d8192fd45158c33c4a61108ac3578a3813db5c42375b6"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/timrogers/litra-rs/releases/download/v3.4.0/litra_v3.4.0_windows-amd64.exe",
+      "sha256": "c370842cf5950ece52fff03323a0b18e74e8d65ccaf9d0b2fd2264526ba3d869",
+      "size": 7238656,
+      "format": "binary",
+      "releaseTag": "v3.4.0",
       "binaries": {
         "litra.exe": {
-          "path": "litra_v3.3.0_windows-amd64.exe",
-          "sha256": "4024567efadd7fb54611a865be784012059e322221c0356150184dcb60283bdb"
+          "path": "litra_v3.4.0_windows-amd64.exe",
+          "sha256": "c370842cf5950ece52fff03323a0b18e74e8d65ccaf9d0b2fd2264526ba3d869"
         }
       }
     },
     "win32-arm64": {
-      "url": "https://github.com/timrogers/litra-rs/releases/download/v3.3.0/litra_v3.3.0_windows-arm64.exe",
-      "releaseTag": "v3.3.0",
-      "sha256": "8a6942cd6e69856037201ab13ab4b6923ab6b8b2363b4031b43e086bc207db6b",
-      "size": 5902336,
+      "url": "https://github.com/timrogers/litra-rs/releases/download/v3.4.0/litra_v3.4.0_windows-arm64.exe",
+      "sha256": "52f778dab06dab90515c10ef24b71a71674bb8606ff0cc5e90981ba5f7e6a3ed",
+      "size": 6302208,
       "format": "binary",
+      "releaseTag": "v3.4.0",
       "binaries": {
         "litra.exe": {
-          "path": "litra_v3.3.0_windows-arm64.exe",
-          "sha256": "8a6942cd6e69856037201ab13ab4b6923ab6b8b2363b4031b43e086bc207db6b"
+          "path": "litra_v3.4.0_windows-arm64.exe",
+          "sha256": "52f778dab06dab90515c10ef24b71a71674bb8606ff0cc5e90981ba5f7e6a3ed"
         }
       }
     }
