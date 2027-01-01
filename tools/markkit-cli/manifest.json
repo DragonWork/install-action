@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "name": "markkit-cli",
+  "version": "0.5.0",
+  "repository": "everruns/markkit",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/everruns/markkit/releases/download/v0.5.0/markkit-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "746cbac5eefc01a1b98db0cd90f08b6ef9bf18bf292501afc50feccfe20dd879",
+      "size": 15207685,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "markkit": {
+          "path": "markkit",
+          "sha256": "66f6df31caa1e60e2f90a5371c2e18c3777fa73925a23d92290f3e00f7053ad9"
+        },
+        "mk": {
+          "path": "mk",
+          "sha256": "ec72ad8eb0ff67a8d64512797afacd016cf8402ffdc9eb684d813b47cebe4cb3"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/everruns/markkit/releases/download/v0.5.0/markkit-x86_64-apple-darwin.tar.gz",
+      "sha256": "93acaf5ee65a215c535a53b8381c3738eeaf9a45bd9d273266a9572b51e4a415",
+      "size": 14788049,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "markkit": {
+          "path": "markkit",
+          "sha256": "83bb625b55b3961071bf4434515005caf73bdd4374adc44f1cfc4710e6525fd8"
+        },
+        "mk": {
+          "path": "mk",
+          "sha256": "a173e04a7b824cc9972b6e0f795704b5692c2eb31305e058a2f41f5565e8a479"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/everruns/markkit/releases/download/v0.5.0/markkit-aarch64-apple-darwin.tar.gz",
+      "sha256": "70994f2da2f7b7d1092c62ef6b286b2d7528ad55af22b9672c59626433224415",
+      "size": 13346597,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "markkit": {
+          "path": "markkit",
+          "sha256": "411d0be90dcdcf44ba0680a7622fed430faf6d03446ad180cdec215d86503ebf"
+        },
+        "mk": {
+          "path": "mk",
+          "sha256": "4bc0b5fc0b06016aa2022c6b4322d639df447694db6d575f66c9d1af0dd0bc40"
+        }
+      }
+    }
+  }
+}
