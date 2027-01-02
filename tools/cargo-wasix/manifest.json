@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "name": "cargo-wasix",
+  "version": "0.1.35",
+  "repository": "wasix-org/cargo-wasix",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/wasix-org/cargo-wasix/releases/download/v0.1.35/cargo-wasix-x86_64-unknown-linux-gnu.tar.xz",
+      "sha256": "9ace150595bfd518cc617a8a68a57ee355ba691b131cee65320956c1ad2388ef",
+      "size": 2213920,
+      "format": "tar.xz",
+      "releaseTag": "v0.1.35",
+      "binaries": {
+        "cargo-wasix": {
+          "path": "cargo-wasix-x86_64-unknown-linux-gnu/cargo-wasix",
+          "sha256": "dbd4dbd0975286facf20d1112732ee56dbf170cb087f2b7e53a02a60211451fc"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/wasix-org/cargo-wasix/releases/download/v0.1.35/cargo-wasix-x86_64-apple-darwin.tar.xz",
+      "sha256": "272ee410d91b6e9d3fe2749308bede115c335df828a87dbc50af2de79da4f231",
+      "size": 2142904,
+      "format": "tar.xz",
+      "releaseTag": "v0.1.35",
+      "binaries": {
+        "cargo-wasix": {
+          "path": "cargo-wasix-x86_64-apple-darwin/cargo-wasix",
+          "sha256": "450cbfedb213a8566562fedcca4596c0a35abda4c0a3b478c9787745e0e41d2b"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/wasix-org/cargo-wasix/releases/download/v0.1.35/cargo-wasix-aarch64-apple-darwin.tar.xz",
+      "sha256": "161325f26317c60f0664e6ba5378ed53dc75c2288b0a2c06e0e141dcc9456099",
+      "size": 1968200,
+      "format": "tar.xz",
+      "releaseTag": "v0.1.35",
+      "binaries": {
+        "cargo-wasix": {
+          "path": "cargo-wasix-aarch64-apple-darwin/cargo-wasix",
+          "sha256": "38da259d31835b65d7447d226c2eb1def132fbcf04dabd1cdda8b3157e0df9b7"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/wasix-org/cargo-wasix/releases/download/v0.1.35/cargo-wasix-x86_64-pc-windows-msvc.zip",
+      "sha256": "7c7810136585d97deee8bc284672c053f3df6a595359e3b6cc2f7bcf1b4ee9e8",
+      "size": 5927195,
+      "format": "zip",
+      "releaseTag": "v0.1.35",
+      "binaries": {
+        "cargo-wasix.exe": {
+          "path": "cargo-wasix.exe",
+          "sha256": "6528cf02e3f7f2af3ff1a579c5e320186d8cdca03a974cc1637a2a7a6810115f"
+        }
+      }
+    }
+  }
+}
