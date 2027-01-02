@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "name": "qrc",
+  "version": "0.0.9",
+  "repository": "beonux/beonux-qr",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/beonux/beonux-qr/releases/download/v0.0.9/x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "8577ab47df4a69924c31a7b1cf8b1ae2585f9dc574dd6bf143ec6402f8853714",
+      "size": 337837,
+      "format": "tar.gz",
+      "releaseTag": "v0.0.9",
+      "binaries": {
+        "qrc": {
+          "path": "qrc-x86_64-unknown-linux-musl/qrc",
+          "sha256": "0c07008999528b4fcfb34f528ecdd238076693b66fa4f39be823db08b42b5957"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/beonux/beonux-qr/releases/download/v0.0.9/aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "8d888eb0f7f1e0f59092d0a2df80dbb51aa9f4bf742bb4de79a6204873377b18",
+      "size": 318716,
+      "format": "tar.gz",
+      "releaseTag": "v0.0.9",
+      "binaries": {
+        "qrc": {
+          "path": "qrc-aarch64-unknown-linux-musl/qrc",
+          "sha256": "036df3fa9c930a06f7ae6531cc31acc188bdbf3c991047ccb5f64be95143653d"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/beonux/beonux-qr/releases/download/v0.0.9/x86_64-apple-darwin.tar.gz",
+      "sha256": "456337bc6d970674ee52e390dcd60cb552cf92875ffc517cbd41805345ccb4c4",
+      "size": 280591,
+      "format": "tar.gz",
+      "releaseTag": "v0.0.9",
+      "binaries": {
+        "qrc": {
+          "path": "qrc-x86_64-apple-darwin/qrc",
+          "sha256": "300995dfc26fa5ef093cebade4aa4f160035dcd00d5f13144fcb1dff7e6df2d6"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/beonux/beonux-qr/releases/download/v0.0.9/aarch64-apple-darwin.tar.gz",
+      "sha256": "9e4bc77a17de0b6b42a99564256194640590b8f5c44f921afccf296409bee7ae",
+      "size": 263482,
+      "format": "tar.gz",
+      "releaseTag": "v0.0.9",
+      "binaries": {
+        "qrc": {
+          "path": "qrc-aarch64-apple-darwin/qrc",
+          "sha256": "912c9e62cc615201ecd52d43575d0ded0b4fd587e13ca8556c764cd0b444d249"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/beonux/beonux-qr/releases/download/v0.0.9/x86_64-pc-windows-msvc.tar.gz",
+      "sha256": "99183929c398b75bf4d575813685490775c4665d34ac648c6134e6b30423a933",
+      "size": 201896,
+      "format": "tar.gz",
+      "releaseTag": "v0.0.9",
+      "binaries": {
+        "qrc.exe": {
+          "path": "qrc-x86_64-pc-windows-msvc/qrc.exe",
+          "sha256": "8a46a6b1fbf6b272ef9c4840b87ddd5615d75eb3afe2542cdcfb1f46456293ee"
+        }
+      }
+    },
+    "win32-arm64": {
+      "url": "https://github.com/beonux/beonux-qr/releases/download/v0.0.9/aarch64-pc-windows-msvc.tar.gz",
+      "sha256": "c30bd763ac602cdd469b1eb0f34f8740fc1f085e62e773b913909f15a146dfbf",
+      "size": 191075,
+      "format": "tar.gz",
+      "releaseTag": "v0.0.9",
+      "binaries": {
+        "qrc.exe": {
+          "path": "qrc-aarch64-pc-windows-msvc/qrc.exe",
+          "sha256": "721633f3d2954c875bc0c08c4224e055f62a508411cbbedc57708a9d2beda933"
+        }
+      }
+    }
+  }
+}
