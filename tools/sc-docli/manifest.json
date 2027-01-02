@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "name": "sc-docli",
+  "version": "0.5.0",
+  "repository": "randlee/docli",
+  "artifacts": {
+    "linux-x64": {
+      "url": "https://github.com/randlee/docli/releases/download/v0.5.0/docli_0.5.0_x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "1f08fafd53d1cd53a3f937e06f847881e9a3965f8fb9ee8c5a0b3a705c0596ed",
+      "size": 8830911,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "cargo-docli": {
+          "path": "docli_0.5.0_x86_64-unknown-linux-gnu/bin/cargo-docli",
+          "sha256": "91aef105d958fc278560dcfb6d2a2f21f86f07c124e7c630589a3d6c81492671"
+        },
+        "docli": {
+          "path": "docli_0.5.0_x86_64-unknown-linux-gnu/bin/docli",
+          "sha256": "27238ac33b8e5df241f8abc0e70068559ce44dcae74b407a58439f14b258f3f6"
+        }
+      }
+    },
+    "linux-arm64": {
+      "url": "https://github.com/randlee/docli/releases/download/v0.5.0/docli_0.5.0_aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "7472f480a1199b844c7a80064b1bdbfab7b700d700903e7091829acec5c7ba25",
+      "size": 8355933,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "cargo-docli": {
+          "path": "docli_0.5.0_aarch64-unknown-linux-gnu/bin/cargo-docli",
+          "sha256": "ae9293de330b8c7ca7292ba159e8a9232a9f8575c4b07a0486ea7824cc4133da"
+        },
+        "docli": {
+          "path": "docli_0.5.0_aarch64-unknown-linux-gnu/bin/docli",
+          "sha256": "0c6221e228d0302b27e73ad762dc77a02fc843234e3b4c42f64a0f021234b36b"
+        }
+      }
+    },
+    "darwin-x64": {
+      "url": "https://github.com/randlee/docli/releases/download/v0.5.0/docli_0.5.0_x86_64-apple-darwin.tar.gz",
+      "sha256": "7f8c31f0ba899bc692618b0164dc4ff9e62a70216e219ac61bad786c2eb7235d",
+      "size": 8559450,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "cargo-docli": {
+          "path": "docli_0.5.0_x86_64-apple-darwin/bin/cargo-docli",
+          "sha256": "efea23eacf3a604cca8c41cfcb36f57417128124eee38a5b3fe4e7be7cfe774d"
+        },
+        "docli": {
+          "path": "docli_0.5.0_x86_64-apple-darwin/bin/docli",
+          "sha256": "512d7880d266413ad19abd2015dbc4b6ee46591ac4a52ee8baf1091ea0cada1d"
+        }
+      }
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/randlee/docli/releases/download/v0.5.0/docli_0.5.0_aarch64-apple-darwin.tar.gz",
+      "sha256": "7ac34c7ac54ecf0580b34aaf97e4786b1a9c1eec4b997d25fb0bb06425ced83b",
+      "size": 7981095,
+      "format": "tar.gz",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "cargo-docli": {
+          "path": "docli_0.5.0_aarch64-apple-darwin/bin/cargo-docli",
+          "sha256": "4f7ad56963ad5585d2a1f774d1cad4e0399ac3c78a675815dc213c5213c0ad7f"
+        },
+        "docli": {
+          "path": "docli_0.5.0_aarch64-apple-darwin/bin/docli",
+          "sha256": "af7d69cdd05625fdf7a6a59625d7917587e8a5f2cdab9b54189284e72995a3c2"
+        }
+      }
+    },
+    "win32-x64": {
+      "url": "https://github.com/randlee/docli/releases/download/v0.5.0/docli_0.5.0_x86_64-pc-windows-msvc.zip",
+      "sha256": "748cacb4f55e666cdbf4d35c60e79720dbce64ea0a556d531b053919f4c4e916",
+      "size": 7718918,
+      "format": "zip",
+      "releaseTag": "v0.5.0",
+      "binaries": {
+        "cargo-docli.exe": {
+          "path": "docli_0.5.0_x86_64-pc-windows-msvc/bin/cargo-docli.exe",
+          "sha256": "6dc789bb768ec0b858aa7e813822af79b2b7b0d87f13d00d462aae8776580e2d"
+        },
+        "docli.exe": {
+          "path": "docli_0.5.0_x86_64-pc-windows-msvc/bin/docli.exe",
+          "sha256": "2d800ddd0fb9a6039801049e653b953566ea110a8a99d3889c181db9af44012f"
+        }
+      }
+    }
+  }
+}
