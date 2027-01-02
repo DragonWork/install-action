@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "name": "harn-cli",
-  "version": "0.10.205",
+  "version": "0.10.207",
   "repository": "burin-labs/harn",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/burin-labs/harn/releases/download/v0.10.205/harn-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "f9369a04e85cdc487261b5ed1061c42a6c2b1a03944f42172ce0c9f2872c0650",
-      "size": 89496258,
+      "url": "https://github.com/burin-labs/harn/releases/download/v0.10.207/harn-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "88e735ab97e6200fab82978949694eaf0b98010f784619c4e3c74c9a0a5d5646",
+      "size": 90278307,
       "format": "tar.gz",
-      "releaseTag": "v0.10.205",
+      "releaseTag": "v0.10.207",
       "binaries": {
         "harn": {
           "path": "harn",
-          "sha256": "d87bbf3b0434ec128c91d26f1e21be12e028a8794f53238cb1aaff4d17575850"
+          "sha256": "7f690bec85ae0e2bd9e94dee118cd621896257ebb7fae98f55fe20e973522833"
         },
         "harn-container-probe": {
           "path": "harn-container-probe",
@@ -22,58 +22,58 @@
       }
     },
     "linux-arm64": {
-      "url": "https://github.com/burin-labs/harn/releases/download/v0.10.205/harn-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "dd6f1bb65f2ab0d5b7c28a0c5baac337a915e15c038008d7a063af35a7803d2c",
-      "size": 97754401,
+      "url": "https://github.com/burin-labs/harn/releases/download/v0.10.207/harn-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "d693331180da61ba76db5efdd1d0d2d9396656370227930b0647f2855325c092",
+      "size": 98560809,
       "format": "tar.gz",
-      "releaseTag": "v0.10.205",
+      "releaseTag": "v0.10.207",
       "binaries": {
         "harn": {
           "path": "harn",
-          "sha256": "abc31efe847d6849f4791939edee7517e09006d8061214de13c8f7e0af55d016"
+          "sha256": "8af044e3129780ca2adbda8b6a491368d524112870ef68adb3a1023afa23f250"
         },
         "harn-container-probe": {
           "path": "harn-container-probe",
-          "sha256": "3045cc0166727493b419996b27d8a91f17a11bd1e4c88f7a43731b820126475a"
+          "sha256": "fb5ea0d384c728e3e370a1006914749291b27a3ef97940c9759618a3e5c8858b"
         }
       }
     },
     "darwin-x64": {
-      "url": "https://github.com/burin-labs/harn/releases/download/v0.10.205/harn-x86_64-apple-darwin.tar.gz",
-      "sha256": "4a834bcc09d239088c9194af7ebf3263fe7420e5c74624843bf5ca78ca450fc4",
-      "size": 102820008,
+      "url": "https://github.com/burin-labs/harn/releases/download/v0.10.207/harn-x86_64-apple-darwin.tar.gz",
+      "sha256": "1314ff591cd066cc287d76fa06dc60a5c7c28101096c6fc78a4a8f5b47e182cd",
+      "size": 103914299,
       "format": "tar.gz",
-      "releaseTag": "v0.10.205",
+      "releaseTag": "v0.10.207",
       "binaries": {
         "harn": {
           "path": "harn",
-          "sha256": "525c734104f4822337f7b7b96086494f7eb13782981b226a32c9011f728a3e38"
+          "sha256": "709707d56bd045471eac9e9e0ea695880dade795abab607490e88091b5122003"
         }
       }
     },
     "darwin-arm64": {
-      "url": "https://github.com/burin-labs/harn/releases/download/v0.10.205/harn-aarch64-apple-darwin.tar.gz",
-      "sha256": "2e1dd7b678d35eb2a33eb8f43fad968bbfe2aa7bc74881797ec756770b35eb25",
-      "size": 93437753,
+      "url": "https://github.com/burin-labs/harn/releases/download/v0.10.207/harn-aarch64-apple-darwin.tar.gz",
+      "sha256": "447b32600907e24c957314be54812b76816828e13d366fcdff59a15e90325460",
+      "size": 94305914,
       "format": "tar.gz",
-      "releaseTag": "v0.10.205",
+      "releaseTag": "v0.10.207",
       "binaries": {
         "harn": {
           "path": "harn",
-          "sha256": "9c16884abe4ff97d90dc1f5201e799a9ff5e17d3d6ebbce5450956915064a31d"
+          "sha256": "40758b22016aa311be21317c38700e34da3f36727459128b53a5ac4426284afb"
         }
       }
     },
     "win32-x64": {
-      "url": "https://github.com/burin-labs/harn/releases/download/v0.10.205/harn-x86_64-pc-windows-msvc.zip",
-      "sha256": "43cf06ba4bdb6c32d0626b189b05b417306cf538bc9840d097f97624fb79b7f2",
-      "size": 89810463,
+      "url": "https://github.com/burin-labs/harn/releases/download/v0.10.207/harn-x86_64-pc-windows-msvc.zip",
+      "sha256": "a82d30cd24246e6b22af84e7ffa0ba1f46ed072e06481cbfd3af861066ae4650",
+      "size": 90699863,
       "format": "zip",
-      "releaseTag": "v0.10.205",
+      "releaseTag": "v0.10.207",
       "binaries": {
         "harn.exe": {
           "path": "harn.exe",
-          "sha256": "8ce779a8c88fe62edb3a3e500b78e4781d36608a68cdc253d917d37035393e2c"
+          "sha256": "3a0c4330ecf7c25f2e9cf18c82da1453730cfb6498d72805a0a3a1bd55647887"
         }
       }
     }
